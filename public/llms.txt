@@ -1,0 +1,33 @@
+# Bioresonanca Futura
+
+> Center za bioresonanco in zdravljenje na Šlandrovem trgu 40 v Žalcu (Slovenija).
+> Izvaja bioresonančne obravnave z napravo BICOM Optima za obiskovalce iz Savinjske
+> doline, Celja, Velenja in okolice.
+
+## O podjetju
+- Naslov: Šlandrov trg 40, 3310 Žalec, Slovenija
+- Telefon: 051 395 360
+- E-pošta: bioresonanca.futura@gmail.com
+- Naprava: BICOM Optima (proizvajalec Regumed, Nemčija)
+- Območje: Žalec, Celje, Velenje, Laško, Šentjur, Šempeter, Braslovče, Polzela, Prebold
+
+## Storitve
+- Alergije in seneni nahod: /terapije/alergije/
+- Intolerance na hrano: /terapije/intolerance-na-hrano/
+- Odvajanje od kajenja: /terapije/odvajanje-od-kajenja/
+- Bioresonanca za otroke: /terapije/otroci/
+- Kronična utrujenost in izgorelost: /terapije/utrujenost-in-izgorelost/
+- Glavoboli in migrene: /terapije/migrene-in-glavoboli/
+
+## Ključne strani
+- Cenik: /cenik/
+- Kako poteka obisk: /kako-poteka/
+- Kaj je bioresonanca: /bioresonanca/
+- Pogosta vprašanja: /pogosta-vprasanja/
+- Naročanje: /narocanje/
+- Kontakt: /kontakt/
+
+## Pomembno
+Bioresonanca je dopolnilna metoda in ni del uradne medicine. Obravnava ne nadomešča
+obiska pri zdravniku, ne predstavlja medicinske diagnoze in ni razlog za opustitev
+predpisane terapije. Storitve so samoplačniške.
