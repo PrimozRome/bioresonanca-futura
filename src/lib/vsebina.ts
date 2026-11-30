@@ -546,8 +546,8 @@ export type Postavka = {
 };
 
 // Cene potrdila naročnica 30. 11. 2026. Ni zavezanka za DDV, zato so končne.
-// Paketi (5 × 240 €, 10 × 480 €) in 10 % popust za upokojence in študente
-// SO ŠE V PRESOJI — dokler jih ne potrdi, jih tu ni.
+// Paketa sta začasna in se bosta še spreminjala.
+// 10 % popust za upokojence in študente še ni potrjen, zato ga tu ni.
 export const cenik: { skupina: string; postavke: Postavka[] }[] = [
   {
     skupina: "Obravnave",
@@ -582,6 +582,23 @@ export const cenik: { skupina: string; postavke: Postavka[] }[] = [
         opis: "Prilagojena obravnava v spremstvu staršev.",
         trajanje: "60 min",
         cena: 45,
+      },
+    ],
+  },
+  {
+    skupina: "Paketi",
+    postavke: [
+      {
+        naslov: "Paket 5 obravnav",
+        opis: "Nadaljnje obravnave, plačane vnaprej — 48 € na obravnavo namesto 50 €.",
+        trajanje: "5 × 60 min",
+        cena: 240,
+      },
+      {
+        naslov: "Paket 10 obravnav",
+        opis: "Za daljše načrte obravnav — 48 € na obravnavo namesto 50 €.",
+        trajanje: "10 × 60 min",
+        cena: 480,
       },
     ],
   },

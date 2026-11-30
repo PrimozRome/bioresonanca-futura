@@ -201,6 +201,11 @@ export default function Cenik() {
               razporejenih čez več tednov. Natančnejšo oceno — in oceno skupnega
               stroška — dobite po prvem obisku, ne prej.
             </Telo>
+            <Telo>
+              Paketa sta namenjena prav temu: če se že po prvem obisku ve, da bo
+              obravnav več, je vnaprejšnje plačilo nekoliko ugodnejše. Ni pa
+              pogoj — obravnave lahko plačujete tudi sproti.
+            </Telo>
             <HStack gap="3" flexWrap="wrap" mt="2">
               <Button asChild variant="outline" colorPalette="hmelj" borderRadius="polno">
                 <NextLink href="/kako-poteka">Kako poteka obisk</NextLink>
