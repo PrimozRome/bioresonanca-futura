@@ -274,6 +274,26 @@ export function SchemaOseba() {
         jobTitle: "Bioresonančna terapevtka",
         url: `${site.url}/o-terapevtki/`,
         worksFor: { "@id": `${site.url}/#podjetje` },
+        alumniOf: {
+          "@type": "EducationalOrganization",
+          name: site.terapevtkaUsposabljanje,
+        },
+        hasCredential: [
+          {
+            "@type": "EducationalOccupationalCredential",
+            name: `Licenca za zdravilsko dejavnost št. ${site.licenca.stevilka}`,
+            credentialCategory: "license",
+            recognizedBy: { "@type": "GovernmentOrganization", name: site.dovoljenje.izdajatelj },
+            validFrom: "2024-09-05",
+            expires: "2031-09-04",
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            name: `Dovoljenje za opravljanje zdravilske dejavnosti št. ${site.dovoljenje.stevilka}`,
+            credentialCategory: "license",
+            recognizedBy: { "@type": "GovernmentOrganization", name: site.dovoljenje.izdajatelj },
+          },
+        ],
         knowsLanguage: ["sl"],
         knowsAbout: [
           "Bioresonanca",

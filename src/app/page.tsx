@@ -122,7 +122,7 @@ export default function Domov() {
               <HStack gap="2" flexWrap="wrap" css={{ "& > *": { px: "2.5", fontSize: "0.72rem" } }}>
                 <Znacka>Brez vbodov</Znacka>
                 <Znacka>Brez odvzema krvi</Znacka>
-                <Znacka vrsta="voda">Brezplačen posvet</Znacka>
+                <Znacka vrsta="voda">Izkušnje od {site.terapevtkaOdLeta}</Znacka>
                 <Znacka vrsta="nevtralna">{site.aparat}</Znacka>
               </HStack>
               <HStack gap="3" flexWrap="wrap">

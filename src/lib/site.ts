@@ -26,15 +26,39 @@ export const site = {
     lng: 15.1653067,
   },
 
-  // --- Ekipa ---
+  // --- Ekipa --- (potrjeno 30. 11. 2026)
   terapevtka: "Dijana Tratnik",
   asistentka: "Barbara Pirh",
+  /** Formalna izobrazba terapevtke */
+  terapevtkaIzobrazba: "srednja medicinska sestra",
+  /** Leto, ko je začela delati z bioresonanco */
+  terapevtkaOdLeta: 2012,
+  terapevtkaUsposabljanje: "Institut za bioresonanco in regulativno medicino",
+
+  // --- Dovoljenje in licenca --- (odločba MZ RS, 23. 9. 2026)
+  // Na strani objavimo samo številke. Skenirana odločba vsebuje datum
+  // rojstva in domači naslov terapevtke in NE sme na splet.
+  dovoljenje: {
+    stevilka: "1612-142/2026-2711-2",
+    datum: "23. 9. 2026",
+    izdajatelj: "Ministrstvo za zdravje Republike Slovenije",
+    dejavnost: "zdravilska metoda — bioresonančna metoda",
+  },
+  licenca: {
+    stevilka: "1612-120/2024-2711-4",
+    veljaOd: "5. 9. 2024",
+    veljaDo: "4. 9. 2031",
+  },
+  /** Dejavnost po SKD */
+  skd: "86.960 — Dejavnost tradicionalne, dopolnilne ali alternativne medicine",
 
   // --- Pravni podatki --- (potrjeno 11. 9. 2026, vir bizi.si)
   firma: "Dijana Tratnik s.p.",
   pravniPodatkiPotrjeni: true,
   maticna: "7575548000",
   davcna: "95684395",
+  /** Ni zavezanec za DDV — cene so končne (potrjeno 30. 11. 2026) */
+  zavezanecZaDDV: false,
 
   // --- Odpiralni čas --- (potrjeno 11. 9. 2026)
   odpiralniCasPotrjen: true,

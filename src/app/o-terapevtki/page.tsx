@@ -60,18 +60,37 @@ export default function OTerapevtki() {
                 pripravljenem paketu.
               </Telo>
 
+              <Naslov raven="h2" mt="4">
+                Izobrazba in usposobljenost
+              </Naslov>
+              <Telo>
+                Dijana Tratnik je po izobrazbi {site.terapevtkaIzobrazba}. Z
+                bioresonanco dela od leta {site.terapevtkaOdLeta}, usposabljala
+                pa se je na ustanovi {site.terapevtkaUsposabljanje}.
+              </Telo>
+              <Telo>
+                Za opravljanje zdravilske dejavnosti ima veljavno licenco in
+                dovoljenje {site.dovoljenje.izdajatelj}. Številki sta navedeni
+                desno; izvirnik je na vpogled v salonu.
+              </Telo>
+
+              <Obvestilo naslov="Kaj to pomeni in česa ne">
+                Zdravilska dejavnost je v Sloveniji urejena z Zakonom o
+                zdravilstvu in je ločena od zdravstvene dejavnosti. Licenca
+                potrjuje, da terapevtka izpolnjuje predpisane pogoje za
+                bioresonančno metodo — ni pa dovoljenje za postavljanje
+                diagnoz ali za zdravljenje bolezni.
+              </Obvestilo>
+
               <Todo>
-                Za to stran še potrebujemo: <b>1.</b> formalno izobrazbo Dijane
-                Tratnik · <b>2.</b> leto, ko je začela delati z bioresonanco ·{" "}
-                <b>3.</b> opravljena usposabljanja (kje, kdaj, pri kom) ·{" "}
-                <b>4.</b> licenco oziroma dovoljenje za zdravilsko dejavnost
-                (skenirano) · <b>5.</b> BICOM certifikat · <b>6.</b> portretno
-                fotografijo.
+                Še manjka: <b>1.</b> portretna fotografija ·{" "}
+                <b>2.</b> skeniran BICOM certifikat ·{" "}
+                <b>3.</b> približno število opravljenih obravnav.
                 <br />
                 <br />
-                Google pri zdravstvenih temah močno upošteva E-E-A-T, obiskovalec
-                pa se odloča prav na tej podlagi. To je najpomembnejša manjkajoča
-                vsebina na celotni strani.
+                Skenirane odločbe Ministrstva za zdravje <b>ne objavljamo</b> —
+                vsebuje datum rojstva in domači naslov terapevtke. Objavljeni
+                sta samo številki.
               </Todo>
             </Stack>
 
@@ -86,6 +105,27 @@ export default function OTerapevtki() {
                     vloga={`Terapevtka · obravnave z napravo ${site.aparat}`}
                   />
                   <Oseba ime={site.asistentka} vloga="Asistentka · naročanje in sprejem" zadnja />
+                </Box>
+              </Card.Root>
+
+              <Card.Root layerStyle="panel" p={{ base: "6", md: "8" }} gap="4">
+                <Naslov raven="h2" fontSize="1.25rem">
+                  Dovoljenje in licenca
+                </Naslov>
+                <Box>
+                  <Oseba
+                    ime={`Dovoljenje št. ${site.dovoljenje.stevilka}`}
+                    vloga={`${site.dovoljenje.izdajatelj}, ${site.dovoljenje.datum}`}
+                  />
+                  <Oseba
+                    ime={`Licenca št. ${site.licenca.stevilka}`}
+                    vloga={`Veljavna od ${site.licenca.veljaOd} do ${site.licenca.veljaDo}`}
+                  />
+                  <Oseba
+                    ime="Področje"
+                    vloga={site.dovoljenje.dejavnost}
+                    zadnja
+                  />
                 </Box>
               </Card.Root>
 

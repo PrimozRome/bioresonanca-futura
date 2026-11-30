@@ -533,61 +533,66 @@ export const neprevzemamo = {
 // Dokler je `cenePotrjene` false, se na strani izpiše pošteno obvestilo
 // namesto izmišljenih zneskov.
 
-export const cenePotrjene = false;
+export const cenePotrjene = true;
 
 export type Postavka = {
   naslov: string;
   opis: string;
   trajanje: string;
+  /** null pomeni, da cena še ni določena */
   cena: number | null;
+  /** Vizualno poudarjena postavka (prvi obisk) */
   poudarjeno?: boolean;
 };
 
+// Cene potrdila naročnica 30. 11. 2026. Ni zavezanka za DDV, zato so končne.
+// Paketi (5 × 240 €, 10 × 480 €) in 10 % popust za upokojence in študente
+// SO ŠE V PRESOJI — dokler jih ne potrdi, jih tu ni.
 export const cenik: { skupina: string; postavke: Postavka[] }[] = [
   {
-    skupina: "Osnovne obravnave",
+    skupina: "Obravnave",
     postavke: [
       {
         naslov: "Prvi obisk z diagnostiko",
         opis: "Pogovor in anamneza, neboleče testiranje, prva terapija in pisna priporočila.",
-        trajanje: "60–90 min",
-        cena: null,
+        trajanje: "90 min",
+        cena: 70,
         poudarjeno: true,
       },
       {
         naslov: "Nadaljnja terapija",
         opis: "Obravnava po individualnem terapevtskem načrtu.",
-        trajanje: "30 min",
-        cena: null,
+        trajanje: "60 min",
+        cena: 50,
       },
       {
         naslov: "Kontrolni pregled",
         opis: "Pregled napredka in prilagoditev načrta.",
         trajanje: "30 min",
-        cena: null,
-      },
-    ],
-  },
-  {
-    skupina: "Posebne obravnave",
-    postavke: [
-      {
-        naslov: "Testiranje intoleranc na hrano",
-        opis: "Testiranje živil in pisni seznam ugotovitev.",
-        trajanje: "60 min",
-        cena: null,
+        cena: 50,
       },
       {
         naslov: "Odvajanje od kajenja",
         opis: "Enkratna obravnava z navodili za prve dni.",
-        trajanje: "40 min",
-        cena: null,
+        trajanje: "60 min",
+        cena: 50,
       },
       {
-        naslov: "Obravnava otrok do 15 let",
+        naslov: "Obravnava dojenčkov in otrok",
         opis: "Prilagojena obravnava v spremstvu staršev.",
-        trajanje: "45 min",
-        cena: null,
+        trajanje: "60 min",
+        cena: 45,
+      },
+    ],
+  },
+  {
+    skupina: "Dodatno",
+    postavke: [
+      {
+        naslov: "BICOM čip ali kapljice",
+        opis: "Nosilec, ki ga po potrebi dobite za uporabo doma. Ni zdravilo in ni prehransko dopolnilo.",
+        trajanje: "ob obravnavi",
+        cena: 10,
       },
     ],
   },

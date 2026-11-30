@@ -147,7 +147,9 @@ export default function Cenik() {
             )}
             <Telo>
               Bioresonanca je samoplačniška storitev in ni krita iz obveznega
-              ali dopolnilnega zdravstvenega zavarovanja.
+              ali dopolnilnega zdravstvenega zavarovanja. Navedene cene so
+              končne — {site.firma} ni zavezanec za DDV, zato se ta ne
+              obračunava.
             </Telo>
           </Stack>
         </Ovoj>
@@ -173,6 +175,11 @@ export default function Cenik() {
               <Obvestilo naslov="Samoplačniška storitev" vrsta="jantar">
                 Obravnave niso krite iz obveznega ali dopolnilnega zdravstvenega
                 zavarovanja. Računa pri zavarovalnici ni mogoče uveljavljati.
+              </Obvestilo>
+              <Obvestilo naslov="Darilni bon">
+                Obravnavo lahko podarite. Darilni bon dobite v salonu ali po
+                dogovoru po telefonu — izdamo ga za znesek ali za posamezno
+                obravnavo.
               </Obvestilo>
               <Obvestilo naslov="Odpoved termina">
                 Če se termina ne morete udeležiti, se javite vsaj en delovni dan
