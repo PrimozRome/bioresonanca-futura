@@ -615,6 +615,15 @@ export const cenik: { skupina: string; postavke: Postavka[] }[] = [
   },
 ];
 
+/** Poudarjena postavka cenika (prvi obisk) — za prikaz cene na drugih straneh */
+export const prviObisk = cenik
+  .flatMap((s) => s.postavke)
+  .find((p) => p.poudarjeno);
+
+/** Cena prvega obiska, zapisana po slovensko: "70 €" */
+export const cenaPrvegaObiska =
+  prviObisk?.cena != null ? `${prviObisk.cena} €` : null;
+
 // Tržni okvir — uporabljeno v pojasnilu, dokler cene niso potrjene.
 export const trzniOkvir = {
   prviObisk: "90–170 €",

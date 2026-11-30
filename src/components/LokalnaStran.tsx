@@ -10,7 +10,7 @@ import {
 } from "@chakra-ui/react";
 import NextLink from "next/link";
 import { Cta, Drobtine, Faq, Kartica, NaslovStrani, Obvestilo, Znacka } from "./Deli";
-import { ikone, IkonaLokacija, IkonaTelefon, IkonaUra } from "./Ikone";
+import { ikone, IkonaLokacija, IkonaCena, IkonaTelefon, IkonaUra } from "./Ikone";
 import {
   GlavaSekcije,
   Kljukice,
@@ -24,6 +24,7 @@ import {
 import { SchemaDrobtine, SchemaFaq } from "./Schema";
 import type { Lokacija } from "@/lib/lokacije";
 import { site } from "@/lib/site";
+import { cenaPrvegaObiska } from "@/lib/vsebina";
 import { terapije } from "@/lib/vsebina";
 
 export default function LokalnaStran({ l }: { l: Lokacija }) {
@@ -91,6 +92,22 @@ export default function LokalnaStran({ l }: { l: Lokacija }) {
                     </Text>
                     <Text fontSize="0.9rem" color="tekstMehko">
                       {site.odpiralniCasKratko}
+                    </Text>
+                  </Box>
+                </HStack>
+
+                <HStack align="flex-start" gap="3" py="3">
+                  <Box color="hmelj.fg" flexShrink="0" mt="1">
+                    <IkonaCena width={21} height={21} />
+                  </Box>
+                  <Box>
+                    <Text fontWeight="700" fontSize="0.97rem">
+                      <ChakraLink asChild color="primarna">
+                        <NextLink href="/cenik">Prvi obisk {cenaPrvegaObiska}</NextLink>
+                      </ChakraLink>
+                    </Text>
+                    <Text fontSize="0.9rem" color="tekstMehko">
+                      Celoten cenik obravnav
                     </Text>
                   </Box>
                 </HStack>

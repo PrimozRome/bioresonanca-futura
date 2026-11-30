@@ -14,6 +14,7 @@ import NextLink from "next/link";
 import { Cta, Faq, Kartica, Obvestilo, Znacka } from "@/components/Deli";
 import {
   ikone,
+  IkonaCena,
   IkonaLokacija,
   IkonaNaprava,
   IkonaTelefon,
@@ -33,7 +34,7 @@ import MrezaLokacij from "@/components/MrezaLokacij";
 import Mnenja from "@/components/Mnenja";
 import { SchemaFaq } from "@/components/Schema";
 import { site } from "@/lib/site";
-import { faq, koraki, terapije } from "@/lib/vsebina";
+import { cenaPrvegaObiska, faq, koraki, terapije } from "@/lib/vsebina";
 
 export const metadata: Metadata = {
   title: {
@@ -165,6 +166,15 @@ export default function Domov() {
                   ikona={IkonaUra}
                   naslov="Odpiralni čas"
                   opis={site.odpiralniCasKratko}
+                />
+                <Podatek
+                  ikona={IkonaCena}
+                  naslov={
+                    <ChakraLink asChild color="primarna">
+                      <NextLink href="/cenik">Prvi obisk {cenaPrvegaObiska}</NextLink>
+                    </ChakraLink>
+                  }
+                  opis="90 minut · celoten cenik obravnav"
                 />
                 <Podatek
                   ikona={IkonaNaprava}

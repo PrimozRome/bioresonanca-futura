@@ -120,9 +120,13 @@ export const navigacija: NavPostavka[] = [
     opis: "Pri katerih težavah bioresonanca pomaga",
     podmeni: [
       { naslov: "Vse terapije", pot: "/terapije" },
-      { naslov: "Cenik", pot: "/cenik", opis: "Cene obravnav in kaj vključujejo" },
       { naslov: "Kako poteka obisk", pot: "/kako-poteka", opis: "Korak za korakom" },
     ],
+  },
+  {
+    naslov: "Cenik",
+    pot: "/cenik",
+    opis: "Cene obravnav in kaj vključujejo",
   },
   {
     naslov: "Bioresonanca",

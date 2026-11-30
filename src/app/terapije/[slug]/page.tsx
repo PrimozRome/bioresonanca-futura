@@ -14,7 +14,7 @@ import {
 import { ikone } from "@/components/Ikone";
 import { Kljukice, Naslov, Ovoj, Sekcija, Telo } from "@/components/Osnove";
 import { SchemaDrobtine, SchemaFaq, SchemaStoritev } from "@/components/Schema";
-import { faq, terapije } from "@/lib/vsebina";
+import { cenaPrvegaObiska, faq, terapije } from "@/lib/vsebina";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -106,16 +106,31 @@ export default async function Terapija({ params }: Props) {
                   Obravnava traja {t.trajanje}. Prvi obisk vključuje pogovor,
                   testiranje in prvo terapijo.
                 </Text>
-                <Button
-                  asChild
-                  variant="outline"
-                  colorPalette="hmelj"
-                  borderRadius="polno"
-                  alignSelf="flex-start"
+                <Box
                   mt="3"
+                  pt="4"
+                  borderTopWidth="1px"
+                  borderColor="obroba"
+                  w="full"
                 >
-                  <NextLink href="/cenik">Poglejte cenik</NextLink>
-                </Button>
+                  <HStack justify="space-between" align="baseline" gap="3" flexWrap="wrap">
+                    <Text fontSize="0.95rem" color="tekstMehko">
+                      Prvi obisk z diagnostiko
+                    </Text>
+                    <Text textStyle="cena" color="poudarek">
+                      {cenaPrvegaObiska}
+                    </Text>
+                  </HStack>
+                  <Button
+                    asChild
+                    colorPalette="hmelj"
+                    borderRadius="polno"
+                    w="full"
+                    mt="3"
+                  >
+                    <NextLink href="/cenik">Celoten cenik</NextLink>
+                  </Button>
+                </Box>
               </Kartica>
             </Stack>
           </SimpleGrid>

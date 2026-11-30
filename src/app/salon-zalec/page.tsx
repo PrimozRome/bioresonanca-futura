@@ -12,11 +12,12 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import NextLink from "next/link";
 import { Cta, Drobtine, NaslovStrani, Obvestilo, Todo } from "@/components/Deli";
-import { IkonaLokacija, IkonaNaprava, IkonaTelefon, IkonaUra } from "@/components/Ikone";
+import { IkonaCena, IkonaLokacija, IkonaNaprava, IkonaTelefon, IkonaUra } from "@/components/Ikone";
 import { GlavaSekcije, Kljukice, Naslov, Ovoj, Sekcija, Telo } from "@/components/Osnove";
 import MrezaLokacij from "@/components/MrezaLokacij";
 import { SchemaDrobtine } from "@/components/Schema";
 import { site } from "@/lib/site";
+import { cenaPrvegaObiska } from "@/lib/vsebina";
 
 export const metadata: Metadata = {
   title: "Salon Žalec — Šlandrov trg 40",
@@ -155,6 +156,15 @@ export default function SalonZalec() {
                   ikona={IkonaUra}
                   naslov="Odpiralni čas"
                   opis={site.odpiralniCasKratko}
+                />
+                <Vrstica
+                  ikona={IkonaCena}
+                  naslov={
+                    <ChakraLink asChild color="primarna">
+                      <NextLink href="/cenik">Prvi obisk {cenaPrvegaObiska}</NextLink>
+                    </ChakraLink>
+                  }
+                  opis="Celoten cenik obravnav"
                 />
                 <Vrstica
                   ikona={IkonaNaprava}

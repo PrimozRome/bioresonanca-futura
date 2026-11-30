@@ -23,7 +23,6 @@ import { navigacija, site, type NavPostavka } from "@/lib/site";
 
 // V predalu logotip ni v ospredju, zato je tam Domov naveden izrecno.
 const mobilneDodatne = [
-  { naslov: "Cenik", pot: "/cenik" },
   { naslov: "Kako poteka obisk", pot: "/kako-poteka" },
   { naslov: "Pogosta vprašanja", pot: "/pogosta-vprasanja" },
   { naslov: "O terapevtki", pot: "/o-terapevtki" },
