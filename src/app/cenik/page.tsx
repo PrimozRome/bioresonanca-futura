@@ -47,6 +47,24 @@ export default function Cenik() {
               </Todo>
             ) : null}
 
+            <Todo>
+              V ceniku sta <b>dve neskladji</b> med vašim PDF-jem in odgovori v
+              vprašalniku. Prosimo, potrdite, kaj velja:
+              <br />
+              <b>1.</b> Kontrolna terapija — v PDF-ju 40 €, v vprašalniku ste
+              napisali 50 €. Zaenkrat je na strani <b>40 €</b>.
+              <br />
+              <b>2.</b> Čip — v PDF-ju 5 €, v vprašalniku 10 €. Deset evrov so
+              po PDF-ju velike informirane kapljice, zato sta postavki ločeni.
+              <br />
+              <br />
+              Prav tako: v PDF-ju ni <b>trajanja</b> pri testiranju brez
+              terapije in pri kontrolni terapiji — zaenkrat piše „po dogovoru".
+              In: vaš PDF se glasi na <b>Janez Tratnik s.p.</b> z davčno
+              številko SI20786255. Ta cenik je treba izdati na novo, na Dijana
+              Tratnik s.p., matična 7575548000, davčna 95684395.
+            </Todo>
+
             {cenik.map((skupina) => (
               <Box
                 key={skupina.skupina}
@@ -177,9 +195,11 @@ export default function Cenik() {
                 zavarovanja. Računa pri zavarovalnici ni mogoče uveljavljati.
               </Obvestilo>
               <Obvestilo naslov="Darilni bon">
-                Obravnavo lahko podarite. Darilni bon dobite v salonu ali po
-                dogovoru po telefonu — izdamo ga za znesek ali za posamezno
-                obravnavo.
+                Obravnavo lahko podarite. Bon se glasi na poljubno vrednost in
+                velja <b>dvanajst mesecev</b> od dneva nakupa; na izrecno
+                željo imetnika ga je mogoče podaljšati za en mesec. Unovči se v
+                celotnem znesku naenkrat, za gotovino ga ni mogoče zamenjati.
+                Dobite ga v salonu ali po dogovoru po telefonu.
               </Obvestilo>
               <Obvestilo naslov="Odpoved termina">
                 Če se termina ne morete udeležiti, se javite vsaj en delovni dan

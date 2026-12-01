@@ -545,43 +545,74 @@ export type Postavka = {
   poudarjeno?: boolean;
 };
 
-// Cene potrdila naročnica 30. 11. 2026. Ni zavezanka za DDV, zato so končne.
+// Cenik po uradnem ceniku naročnice (velja od 1. 7. 2025), dopolnjen z
+// njenimi odgovori iz vprašalnika 30. 11. 2026.
+//
+// DVE NESKLADJI, ki ju mora naročnica razrešiti:
+//   1. Kontrolna terapija — v ceniku 40 €, v vprašalniku je napisala 50 €.
+//      Tu je 40 €, ker je cenik njen uradni dokument.
+//   2. Čip — v ceniku 5 €, v vprašalniku 10 €. Deset evrov so velike
+//      informirane kapljice, zato sta postavki tu ločeni.
+//
 // Paketa sta začasna in se bosta še spreminjala.
 // 10 % popust za upokojence in študente še ni potrjen, zato ga tu ni.
 export const cenik: { skupina: string; postavke: Postavka[] }[] = [
   {
-    skupina: "Obravnave",
+    skupina: "Testiranje in uvodna terapija",
     postavke: [
       {
-        naslov: "Prvi obisk z diagnostiko",
+        naslov: "Testiranje in uvodna terapija — odrasli",
         opis: "Pogovor in anamneza, neboleče testiranje, prva terapija in pisna priporočila.",
         trajanje: "90 min",
         cena: 70,
         poudarjeno: true,
       },
       {
-        naslov: "Nadaljnja terapija",
+        naslov: "Testiranje in uvodna terapija — otroci",
+        opis: "Enak potek, prilagojen otroku in v spremstvu staršev.",
+        trajanje: "90 min",
+        cena: 60,
+      },
+      {
+        naslov: "Testiranje brez terapije",
+        opis: "Samo testiranje odzivov, brez obravnave. Odrasli ali otroci.",
+        trajanje: "po dogovoru",
+        cena: 50,
+      },
+    ],
+  },
+  {
+    skupina: "Nadaljnje obravnave",
+    postavke: [
+      {
+        naslov: "Terapija — odrasli ali otroci",
         opis: "Obravnava po individualnem terapevtskem načrtu.",
         trajanje: "60 min",
         cena: 50,
       },
       {
-        naslov: "Kontrolni pregled",
-        opis: "Pregled napredka in prilagoditev načrta.",
+        naslov: "Krajša terapija — odrasli ali otroci",
+        opis: "Krajša obravnava, kadar načrt tega ne zahteva v celoti.",
         trajanje: "30 min",
-        cena: 50,
+        cena: 30,
+      },
+      {
+        naslov: "Terapija — dojenčki",
+        opis: "Prilagojena obravnava dojenčka v spremstvu staršev.",
+        trajanje: "60 min",
+        cena: 45,
+      },
+      {
+        naslov: "Kontrolna terapija",
+        opis: "Pregled napredka in prilagoditev načrta.",
+        trajanje: "po dogovoru",
+        cena: 40,
       },
       {
         naslov: "Odvajanje od kajenja",
         opis: "Enkratna obravnava z navodili za prve dni.",
         trajanje: "60 min",
         cena: 50,
-      },
-      {
-        naslov: "Obravnava dojenčkov in otrok",
-        opis: "Prilagojena obravnava v spremstvu staršev.",
-        trajanje: "60 min",
-        cena: 45,
       },
     ],
   },
@@ -606,10 +637,28 @@ export const cenik: { skupina: string; postavke: Postavka[] }[] = [
     skupina: "Dodatno",
     postavke: [
       {
-        naslov: "BICOM čip ali kapljice",
+        naslov: "Čip",
         opis: "Nosilec, ki ga po potrebi dobite za uporabo doma. Ni zdravilo in ni prehransko dopolnilo.",
         trajanje: "ob obravnavi",
+        cena: 5,
+      },
+      {
+        naslov: "Informirane kapljice — velike",
+        opis: "Ni zdravilo in ni prehransko dopolnilo.",
+        trajanje: "ob obravnavi",
         cena: 10,
+      },
+      {
+        naslov: "Informirane kapljice — male",
+        opis: "Ni zdravilo in ni prehransko dopolnilo.",
+        trajanje: "ob obravnavi",
+        cena: 5,
+      },
+      {
+        naslov: "Informirano masažno olje",
+        opis: "Ni zdravilo in ni kozmetični izdelek z zdravilnim učinkom.",
+        trajanje: "ob obravnavi",
+        cena: 5,
       },
     ],
   },
