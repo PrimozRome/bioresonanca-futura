@@ -29,6 +29,7 @@ import {
   Sekcija,
   Telo,
   Uvod,
+  ZAMIK_POD_NADNASLOV,
 } from "@/components/Osnove";
 import MrezaLokacij from "@/components/MrezaLokacij";
 import Mnenja from "@/components/Mnenja";
@@ -267,7 +268,7 @@ export default function Domov() {
                 Zamik je višina nadnaslova (0,75rem × 1,2 = 0,9rem) plus
                 razmik do naslova (0,5rem). Na mobilnem sta stolpca eden pod
                 drugim, zato zamika ni. */}
-            <Koraki koraki={koraki} mt={{ base: "0", md: "1.4rem" }} />
+            <Koraki koraki={koraki} mt={ZAMIK_POD_NADNASLOV} />
           </SimpleGrid>
         </Ovoj>
       </Sekcija>
@@ -297,7 +298,7 @@ export default function Domov() {
             </Stack>
 
             {/* Poravnano z NASLOVOM, ne z nadnaslovom — enako kot pri korakih. */}
-            <Stack gap="4" mt={{ base: "0", md: "1.4rem" }}>
+            <Stack gap="4" mt={ZAMIK_POD_NADNASLOV}>
               <Obvestilo naslov="Kdaj obravnave ne izvajamo">
                 Pri nosečnosti, pri osebah s srčnim spodbujevalnikom ali drugim
                 vsajenim elektronskim pripomočkom ter pri epilepsiji brez

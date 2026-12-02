@@ -140,6 +140,15 @@ export function Kljukice({ postavke, ...p }: StackProps & { postavke: string[] }
   );
 }
 
+/**
+ * Zamik desnega stolpca, kadar se levi začne z nadnaslovom.
+ * 1,4rem je višina nadnaslova z razmikom (0,75rem × 1,2 + 0,5rem),
+ * 0,5rem pa optični popravek: nad velikimi črkami naslova je prazen
+ * prostor, ki ga pisava nosi s seboj, zato bi se obroba sicer začela
+ * višje od črk.
+ */
+export const ZAMIK_POD_NADNASLOV = { base: "0", md: "1.9rem" } as const;
+
 /** Oštevilčeni koraki postopka */
 export function Koraki({
   koraki,
