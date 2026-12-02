@@ -548,11 +548,11 @@ export type Postavka = {
 // Cenik po uradnem ceniku naročnice (velja od 1. 7. 2025), dopolnjen z
 // njenimi odgovori iz vprašalnika 30. 11. 2026.
 //
-// DVE NESKLADJI, ki ju mora naročnica razrešiti:
-//   1. Kontrolna terapija — v ceniku 40 €, v vprašalniku je napisala 50 €.
-//      Tu je 40 €, ker je cenik njen uradni dokument.
-//   2. Čip — v ceniku 5 €, v vprašalniku 10 €. Deset evrov so velike
-//      informirane kapljice, zato sta postavki tu ločeni.
+// Popravki naročnice 2. 12. 2026, ki odstopajo od njenega PDF-ja:
+//   - Kontrolne terapije NIMA. Kdor pride čez čas, gre znova skozi
+//     testiranje, zato postavke ni.
+//   - Čip je 10 €, ne 5 € kot piše v PDF-ju.
+// Kapljic in olja ni potrdila posebej — ostajajo po PDF-ju.
 //
 // Paketa sta začasna in se bosta še spreminjala.
 // 10 % popust za upokojence in študente še ni potrjen, zato ga tu ni.
@@ -603,12 +603,6 @@ export const cenik: { skupina: string; postavke: Postavka[] }[] = [
         cena: 45,
       },
       {
-        naslov: "Kontrolna terapija",
-        opis: "Pregled napredka in prilagoditev načrta.",
-        trajanje: "po dogovoru",
-        cena: 40,
-      },
-      {
         naslov: "Odvajanje od kajenja",
         opis: "Enkratna obravnava z navodili za prve dni.",
         trajanje: "60 min",
@@ -640,7 +634,7 @@ export const cenik: { skupina: string; postavke: Postavka[] }[] = [
         naslov: "Čip",
         opis: "Nosilec, ki ga po potrebi dobite za uporabo doma. Ni zdravilo in ni prehransko dopolnilo.",
         trajanje: "ob obravnavi",
-        cena: 5,
+        cena: 10,
       },
       {
         naslov: "Informirane kapljice — velike",

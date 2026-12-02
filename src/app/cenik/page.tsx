@@ -40,11 +40,20 @@ export default function Cenik() {
           <Stack gap="5">
             {!cenePotrjene ? (
               <Todo>
-                Cene še niso vnesene. V datoteki <code>src/lib/vsebina.ts</code>{" "}
-                vpišite zneske pri posameznih postavkah in nastavite{" "}
-                <code>cenePotrjene = true</code>. Do takrat se namesto zneskov
-                izpisuje spodnje pojasnilo.
-              </Todo>
+              Vaš cenik v PDF-ju je iz <b>1. 7. 2025</b> in se glasi na{" "}
+              <b>Janez Tratnik s.p.</b> z davčno SI20786255. Izdati ga je treba
+              na novo, na Dijana Tratnik s.p., matična 7575548000, davčna
+              95684395, brez predpone SI.
+              <br />
+              <br />
+              Ob tem prosimo, da <b>preletite vse postavke</b> in potrdite, da
+              držijo. Od dveh, po katerih smo vprašali, sta bili obe napačni —
+              kontrolne terapije ni, čip ni 5 € ampak 10 €.
+              <br />
+              <br />
+              Manjka še <b>trajanje</b> pri testiranju brez terapije; zaenkrat
+              piše „po dogovoru".
+            </Todo>
             ) : null}
 
             <Todo>
