@@ -47,22 +47,6 @@ export default function Cenik() {
               </Todo>
             ) : null}
 
-            <Todo>
-              Vaš cenik v PDF-ju je iz <b>1. 7. 2025</b> in se glasi na{" "}
-              <b>Janez Tratnik s.p.</b> z davčno SI20786255. Izdati ga je treba
-              na novo, na Dijana Tratnik s.p., matična 7575548000, davčna
-              95684395, brez predpone SI.
-              <br />
-              <br />
-              Ob tem prosimo, da <b>preletite vse postavke</b> in potrdite, da
-              držijo. Od dveh, po katerih smo vprašali, sta bili obe napačni —
-              kontrolne terapije ni, čip ni 5 € ampak 10 €.
-              <br />
-              <br />
-              Manjka še <b>trajanje</b> pri testiranju brez terapije; zaenkrat
-              piše „po dogovoru".
-            </Todo>
-
             {cenik.map((skupina) => (
               <Box
                 key={skupina.skupina}
