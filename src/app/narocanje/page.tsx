@@ -83,12 +83,6 @@ export default function Narocanje() {
                 ]}
               />
 
-              <Obvestilo naslov="Raje po telefonu?">
-                Pokličite na <b>{site.telefon}</b> in se dogovoriva v nekaj
-                minutah. Če se ne oglasim, sem sredi obravnave — pustite
-                sporočilo in pokličem nazaj.
-              </Obvestilo>
-
               <Obvestilo naslov="Pred prvim obiskom" vrsta="opozorilo">
                 Povejte nam, če ste noseči, imate srčni spodbujevalnik ali drug
                 vsajen elektronski pripomoček, ali imate epilepsijo. V teh
