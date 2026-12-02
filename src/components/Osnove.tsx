@@ -48,8 +48,11 @@ export function Oznaka({ children, ...p }: BoxProps) {
 export function Naslov({
   raven = "h2",
   ...p
-}: React.ComponentProps<typeof Heading> & { raven?: "h1" | "h2" | "h3" | "h4" }) {
-  const slog = raven === "h1" ? "junak" : raven === "h2" ? "naslov2" : "naslov3";
+}: React.ComponentProps<typeof Heading> & {
+  raven?: "h1" | "h2" | "h3" | "h4";
+}) {
+  const slog =
+    raven === "h1" ? "junak" : raven === "h2" ? "naslov2" : "naslov3";
   return <Heading as={raven} textStyle={slog} color="tekst" {...p} />;
 }
 
@@ -95,7 +98,10 @@ export function GlavaSekcije({
 }
 
 /** Seznam s kljukicami */
-export function Kljukice({ postavke, ...p }: StackProps & { postavke: string[] }) {
+export function Kljukice({
+  postavke,
+  ...p
+}: StackProps & { postavke: string[] }) {
   return (
     <Stack as="ul" gap="3" listStyleType="none" {...p}>
       {postavke.map((t) => (
@@ -154,7 +160,13 @@ export function Koraki({
   koraki,
   ...p
 }: StackProps & {
-  koraki: { naslov: string; besedilo: string; trajanje?: string }[];
+  koraki: {
+    naslov: string;
+    besedilo: string;
+    trajanje?: string;
+    /** Poljubna vsebina pod korakom — na primer gumb */
+    otroci?: React.ReactNode;
+  }[];
 }) {
   return (
     <Stack gap="6" {...p}>
@@ -205,6 +217,7 @@ export function Koraki({
                 {k.trajanje}
               </Box>
             ) : null}
+            {k.otroci}
           </Stack>
         </Box>
       ))}

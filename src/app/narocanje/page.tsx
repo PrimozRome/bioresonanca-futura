@@ -49,6 +49,21 @@ export default function Narocanje() {
                   {
                     naslov: "Pokličite ali pišite",
                     besedilo: `Najhitreje je po telefonu na ${site.telefon}. Če se ne oglasim, sem sredi obravnave — pustite sporočilo ali izpolnite obrazec in vas pokličem nazaj.`,
+                    otroci: (
+                      <Button
+                        asChild
+                        colorPalette="hmelj"
+                        size="lg"
+                        borderRadius="polno"
+                        alignSelf="flex-start"
+                        mt="1"
+                      >
+                        <a href={site.telefonHref}>
+                          <IkonaTelefon width={19} height={19} />
+                          {site.telefon}
+                        </a>
+                      </Button>
+                    ),
                   },
                   {
                     naslov: "Povejte, kaj vas teži",
@@ -89,19 +104,6 @@ export default function Narocanje() {
                 </Naslov>
                 <Obrazec vrsta="narocanje" idPredpona="n" />
               </Card.Root>
-
-              <Button
-                asChild
-                colorPalette="hmelj"
-                size="lg"
-                borderRadius="polno"
-                w="full"
-              >
-                <a href={site.telefonHref}>
-                  <IkonaTelefon width={19} height={19} />
-                  {site.telefon}
-                </a>
-              </Button>
             </Stack>
           </SimpleGrid>
         </Ovoj>
