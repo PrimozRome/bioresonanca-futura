@@ -263,7 +263,11 @@ export default function Domov() {
                 <NextLink href="/kako-poteka">Podroben opis obiska</NextLink>
               </Button>
             </Stack>
-            <Koraki koraki={koraki} />
+            {/* Koraki se poravnajo z NASLOVOM, ne z nadnaslovom nad njim.
+                Zamik je višina nadnaslova (0,75rem × 1,2 = 0,9rem) plus
+                razmik do naslova (0,5rem). Na mobilnem sta stolpca eden pod
+                drugim, zato zamika ni. */}
+            <Koraki koraki={koraki} mt={{ base: "0", md: "1.4rem" }} />
           </SimpleGrid>
         </Ovoj>
       </Sekcija>
