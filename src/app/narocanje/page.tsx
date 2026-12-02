@@ -1,4 +1,12 @@
-import { Box, Button, Card, HStack, SimpleGrid, Stack, Text } from "@chakra-ui/react";
+import {
+  Box,
+  Button,
+  Card,
+  HStack,
+  SimpleGrid,
+  Stack,
+  Text,
+} from "@chakra-ui/react";
 import type { Metadata } from "next";
 import { Drobtine, NaslovStrani, Obvestilo } from "@/components/Deli";
 import { IkonaTelefon } from "@/components/Ikone";
@@ -14,7 +22,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/narocanje/" },
 };
 
-
 export default function Narocanje() {
   return (
     <>
@@ -28,7 +35,11 @@ export default function Narocanje() {
 
       <Sekcija ozja pt="0">
         <Ovoj>
-          <SimpleGrid columns={{ base: 1, lg: 2 }} gap={{ base: "10", lg: "16" }} alignItems="start">
+          <SimpleGrid
+            columns={{ base: 1, lg: 2 }}
+            gap={{ base: "10", lg: "16" }}
+            alignItems="start"
+          >
             <Stack gap="5">
               <Naslov raven="h2" fontSize="1.25rem">
                 Kako se naročite
@@ -37,8 +48,7 @@ export default function Narocanje() {
                 koraki={[
                   {
                     naslov: "Pokličite ali pišite",
-                    besedilo:
-                      `Najhitreje je po telefonu na ${site.telefon}. Če se ne oglasim, sem sredi obravnave — pustite sporočilo ali izpolnite obrazec in vas pokličem nazaj.`,
+                    besedilo: `Najhitreje je po telefonu na ${site.telefon}. Če se ne oglasim, sem sredi obravnave — pustite sporočilo ali izpolnite obrazec in vas pokličem nazaj.`,
                   },
                   {
                     naslov: "Povejte, kaj vas teži",
@@ -58,21 +68,6 @@ export default function Narocanje() {
                 ]}
               />
 
-              <Obvestilo naslov="Spletnega koledarja nimamo">
-                Terminov ni mogoče rezervirati samodejno. Naročanje poteka po
-                telefonu ali e-pošti — tako imate pred prvim obiskom vedno
-                priložnost vprašati, kar vas zanima.
-              </Obvestilo>
-            </Stack>
-
-            <Stack gap="5">
-              <Card.Root layerStyle="panel" p={{ base: "6", md: "8" }} gap="4">
-                <Naslov raven="h2" fontSize="1.25rem">
-                  Vaši podatki
-                </Naslov>
-                <Obrazec vrsta="narocanje" idPredpona="n" />
-              </Card.Root>
-
               <Obvestilo naslov="Raje po telefonu?">
                 Pokličite na <b>{site.telefon}</b> in se dogovoriva v nekaj
                 minutah. Če se ne oglasim, sem sredi obravnave — pustite
@@ -85,8 +80,23 @@ export default function Narocanje() {
                 primerih obravnave ne izvajamo oziroma je potreben predhoden
                 posvet z zdravnikom.
               </Obvestilo>
+            </Stack>
 
-              <Button asChild colorPalette="hmelj" size="lg" borderRadius="polno" w="full">
+            <Stack gap="5">
+              <Card.Root layerStyle="panel" p={{ base: "6", md: "8" }} gap="4">
+                <Naslov raven="h2" fontSize="1.25rem">
+                  Vaši podatki
+                </Naslov>
+                <Obrazec vrsta="narocanje" idPredpona="n" />
+              </Card.Root>
+
+              <Button
+                asChild
+                colorPalette="hmelj"
+                size="lg"
+                borderRadius="polno"
+                w="full"
+              >
                 <a href={site.telefonHref}>
                   <IkonaTelefon width={19} height={19} />
                   {site.telefon}
