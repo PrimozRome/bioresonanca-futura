@@ -8,7 +8,7 @@ import {
   Text,
 } from "@chakra-ui/react";
 import type { Metadata } from "next";
-import { Drobtine, NaslovStrani, Obvestilo } from "@/components/Deli";
+import { Drobtine, NaslovStrani } from "@/components/Deli";
 import { IkonaLokacija, IkonaPosta, IkonaTelefon, IkonaUra } from "@/components/Ikone";
 import Obrazec from "@/components/Obrazec";
 import { Naslov, Ovoj, Sekcija } from "@/components/Osnove";
@@ -139,12 +139,17 @@ export default function Kontakt() {
                 </Table.Body>
               </Table.Root>
 
-              <Box mt="auto">
-                <Obvestilo naslov="Obravnave potekajo po dogovoru">
+              {/* Namenoma brez okvirja in ikone — pod odpiralnim časom
+                  zadošča besedilo. */}
+              <Box mt="auto" pt="2">
+                <Text fontSize="0.9rem" color="tekstMehko" maxW="52ch">
+                  <Text as="b" display="block" mb="1" color="tekst">
+                    Obravnave potekajo po dogovoru
+                  </Text>
                   Vsak termin je rezerviran za eno osebo, zato prosimo, da se
                   naročite vnaprej. Brez najave ne moremo zagotoviti, da bo kdo
                   v salonu.
-                </Obvestilo>
+                </Text>
               </Box>
             </Card.Root>
 
