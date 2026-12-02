@@ -111,7 +111,10 @@ export default function Domov() {
             templateColumns={{ base: "1fr", lg: "1.1fr 0.9fr" }}
             gap={{ base: "10", lg: "16" }}
             alignItems="center"
-            py={{ base: "16", md: "20", lg: "28" }}
+            /* Na prenosniku s 13 palci je junak segal do roba zaslona.
+               Od lg naprej odmik raste z VIŠINO okna, ne s širino: najmanj
+               56 px, na visokem zaslonu spet 112 px kot prej. */
+            py={{ base: "3rem", md: "4rem", lg: "clamp(3.5rem, 9vh, 7rem)" }}
           >
             <Stack gap="6">
               <Naslov raven="h1">Bioresonanca v Savinjski dolini</Naslov>
