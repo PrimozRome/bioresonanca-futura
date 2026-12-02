@@ -6,7 +6,6 @@ import {
   Drobtine,
   Kartica,
   NaslovStrani,
-  Obvestilo,
   Znacka,
 } from "@/components/Deli";
 import { ikone } from "@/components/Ikone";
@@ -118,7 +117,7 @@ export default function Terapije() {
           {/* Opomba in gumbi spadajo k temu razdelku, zato sta v isti
               sekciji — ne v svoji, kjer je med njima nastala vrzel
               dveh sekcijskih odmikov. */}
-          <Stack gap={{ base: "10", lg: "14" }}>
+          <Stack gap={{ base: "12", lg: "20" }}>
             <SimpleGrid
               columns={{ base: 1, md: 2 }}
               gap={{ base: "8", lg: "16" }}
@@ -153,14 +152,21 @@ export default function Terapije() {
               </Stack>
             </SimpleGrid>
 
-            <Stack gap="5">
-              <Obvestilo naslov="Kako izbrati, kje začeti" vrsta="opozorilo">
+            {/* Samostojen razdelek z naslovom, ne opomba v okvirju —
+                vsebina je navodilo, ne stranska pripomba. */}
+            <Stack gap="4">
+              <Naslov raven="h2">Kako izbrati, kje začeti</Naslov>
+              <Telo>
                 Če imate več težav hkrati, se ne odločajte vnaprej. Prvi obisk
                 se vedno začne s pogovorom in testiranjem — šele iz tega nastane
-                načrt. Prinesite izvide, ki jih imate, tudi tiste, ki se vam
-                zdijo nepomembni.
-              </Obvestilo>
-              <HStack gap="3" flexWrap="wrap">
+                načrt obravnav.
+              </Telo>
+              <Telo>
+                Prinesite izvide, ki jih imate, tudi tiste, ki se vam zdijo
+                nepomembni. Pogosto se prav iz njih pokaže, kje je smiselno
+                začeti.
+              </Telo>
+              <HStack gap="3" flexWrap="wrap" mt="2">
                 <Button
                   asChild
                   variant="outline"
