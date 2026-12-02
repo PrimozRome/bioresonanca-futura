@@ -111,7 +111,13 @@ export default function Obrazec({
       {/* Past za robote — skrita pred ljudmi in pred bralniki zaslona */}
       <Box aria-hidden="true" position="absolute" left="-9999px">
         <label htmlFor={id("hp")}>Naslov podjetja</label>
-        <input id={id("hp")} name="naslov_podjetja" type="text" tabIndex={-1} autoComplete="off" />
+        <input
+          id={id("hp")}
+          name="naslov_podjetja"
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+        />
       </Box>
 
       {stanje.ok === false ? (
@@ -138,33 +144,50 @@ export default function Obrazec({
 
       <SimpleGrid columns={{ base: 1, sm: 2 }} gap="4">
         <Field.Root invalid={!!napaka("ime")}>
-          <Field.Label>Ime in priimek</Field.Label>
-          <Input id={id("ime")} name="ime" autoComplete="name" borderRadius="m" />
+          <Field.Label htmlFor={id("ime")}>Ime in priimek</Field.Label>
+          <Input
+            id={id("ime")}
+            name="ime"
+            autoComplete="name"
+            borderRadius="m"
+          />
           <Field.ErrorText>{napaka("ime")}</Field.ErrorText>
         </Field.Root>
 
         <Field.Root invalid={!!napaka("telefon")}>
-          <Field.Label>Telefon</Field.Label>
-          <Input id={id("telefon")} name="telefon" type="tel" autoComplete="tel" borderRadius="m" />
+          <Field.Label htmlFor={id("telefon")}>Telefon</Field.Label>
+          <Input
+            id={id("telefon")}
+            name="telefon"
+            type="tel"
+            autoComplete="tel"
+            borderRadius="m"
+          />
           <Field.ErrorText>{napaka("telefon")}</Field.ErrorText>
         </Field.Root>
       </SimpleGrid>
 
       <Field.Root invalid={!!napaka("email")}>
-        <Field.Label>
+        <Field.Label htmlFor={id("email")}>
           E-pošta{" "}
           <Text as="span" color="tekstTiho" fontWeight="400">
             — neobvezno
           </Text>
         </Field.Label>
-        <Input id={id("email")} name="email" type="email" autoComplete="email" borderRadius="m" />
+        <Input
+          id={id("email")}
+          name="email"
+          type="email"
+          autoComplete="email"
+          borderRadius="m"
+        />
         <Field.ErrorText>{napaka("email")}</Field.ErrorText>
       </Field.Root>
 
       {vrsta === "narocanje" ? (
         <>
           <Field.Root>
-            <Field.Label>Vrsta obravnave</Field.Label>
+            <Field.Label htmlFor={id("vrsta")}>Vrsta obravnave</Field.Label>
             <NativeSelect.Root borderRadius="m">
               <NativeSelect.Field
                 id={id("vrsta")}
@@ -182,7 +205,7 @@ export default function Obrazec({
           </Field.Root>
 
           <Field.Root>
-            <Field.Label>
+            <Field.Label htmlFor={id("termin")}>
               Kdaj vam ustreza{" "}
               <Text as="span" color="tekstTiho" fontWeight="400">
                 — neobvezno
@@ -199,7 +222,7 @@ export default function Obrazec({
       ) : null}
 
       <Field.Root invalid={!!napaka("sporocilo")}>
-        <Field.Label>
+        <Field.Label htmlFor={id("sporocilo")}>
           {vrsta === "narocanje" ? "Na kratko o vaših težavah" : "Sporočilo"}
         </Field.Label>
         <Textarea
@@ -213,10 +236,21 @@ export default function Obrazec({
       </Field.Root>
 
       <Field.Root invalid={!!napaka("privolitev")}>
-        <Checkbox.Root name="privolitev" value="da" colorPalette="hmelj" alignItems="flex-start">
-          <Checkbox.HiddenInput id={id("privolitev")} />
+        <Checkbox.Root
+          name="privolitev"
+          value="da"
+          colorPalette="hmelj"
+          alignItems="flex-start"
+          cursor="pointer"
+        >
+          <Checkbox.HiddenInput />
           <Checkbox.Control mt="0.5" />
-          <Checkbox.Label fontSize="0.88rem" fontWeight="400" color="tekstMehko" lineHeight="1.5">
+          <Checkbox.Label
+            fontSize="0.88rem"
+            fontWeight="400"
+            color="tekstMehko"
+            lineHeight="1.5"
+          >
             Strinjam se, da Bioresonanca Futura moje podatke uporabi za odgovor
             in dogovor o terminu. Podatkov ne posredujemo tretjim osebam.
           </Checkbox.Label>
@@ -226,7 +260,9 @@ export default function Obrazec({
 
       <Gumb
         napis={
-          vrsta === "narocanje" ? "Pošljite zahtevo za termin" : "Pošljite sporočilo"
+          vrsta === "narocanje"
+            ? "Pošljite zahtevo za termin"
+            : "Pošljite sporočilo"
         }
       />
     </chakra.form>
