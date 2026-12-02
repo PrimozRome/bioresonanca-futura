@@ -140,8 +140,10 @@ export default function Kontakt() {
               </Table.Root>
 
               {/* Namenoma brez okvirja in ikone — pod odpiralnim časom
-                  zadošča besedilo. */}
-              <Box mt="auto" pt="2">
+                  zadošča besedilo. Levi zamik 2 je enak vodoravnemu odmiku
+                  celic pri Table size="sm", zato se besedilo poravna z
+                  besedilom v tabeli nad njim. */}
+              <Box mt="auto" pt="2" pl="2">
                 <Text fontSize="0.9rem" color="tekstMehko" maxW="52ch">
                   <Text as="b" display="block" mb="1" color="tekst">
                     Obravnave potekajo po dogovoru
