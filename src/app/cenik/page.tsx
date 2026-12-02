@@ -40,6 +40,14 @@ export default function Cenik() {
           <Stack gap="5">
             {!cenePotrjene ? (
               <Todo>
+                Cene še niso vnesene. V datoteki <code>src/lib/vsebina.ts</code>{" "}
+                vpišite zneske pri posameznih postavkah in nastavite{" "}
+                <code>cenePotrjene = true</code>. Do takrat se namesto zneskov
+                izpisuje spodnje pojasnilo.
+              </Todo>
+            ) : null}
+
+            <Todo>
               Vaš cenik v PDF-ju je iz <b>1. 7. 2025</b> in se glasi na{" "}
               <b>Janez Tratnik s.p.</b> z davčno SI20786255. Izdati ga je treba
               na novo, na Dijana Tratnik s.p., matična 7575548000, davčna
@@ -53,25 +61,6 @@ export default function Cenik() {
               <br />
               Manjka še <b>trajanje</b> pri testiranju brez terapije; zaenkrat
               piše „po dogovoru".
-            </Todo>
-            ) : null}
-
-            <Todo>
-              V ceniku sta <b>dve neskladji</b> med vašim PDF-jem in odgovori v
-              vprašalniku. Prosimo, potrdite, kaj velja:
-              <br />
-              <b>1.</b> Kontrolna terapija — v PDF-ju 40 €, v vprašalniku ste
-              napisali 50 €. Zaenkrat je na strani <b>40 €</b>.
-              <br />
-              <b>2.</b> Čip — v PDF-ju 5 €, v vprašalniku 10 €. Deset evrov so
-              po PDF-ju velike informirane kapljice, zato sta postavki ločeni.
-              <br />
-              <br />
-              Prav tako: v PDF-ju ni <b>trajanja</b> pri testiranju brez
-              terapije in pri kontrolni terapiji — zaenkrat piše „po dogovoru".
-              In: vaš PDF se glasi na <b>Janez Tratnik s.p.</b> z davčno
-              številko SI20786255. Ta cenik je treba izdati na novo, na Dijana
-              Tratnik s.p., matična 7575548000, davčna 95684395.
             </Todo>
 
             {cenik.map((skupina) => (
