@@ -91,10 +91,17 @@ export default function Cenik() {
                       </Text>
                     </Box>
                     <Box textAlign="right" flexShrink="0">
-                      <Text textStyle="cena" color="poudarek">
-                        {p.cena !== null ? `${p.cena.toFixed(2).replace(".", ",")} €` : "—"}
+                      <Text textStyle="cena" color="poudarek" whiteSpace="nowrap">
+                        {p.cena !== null
+                          ? `${p.cena.toFixed(2).replace(".", ",")}\u00A0€`
+                          : "—"}
                       </Text>
-                      <Text fontSize="0.83rem" color="tekstTiho" fontVariantNumeric="tabular-nums">
+                      <Text
+                        fontSize="0.83rem"
+                        color="tekstTiho"
+                        fontVariantNumeric="tabular-nums"
+                        whiteSpace="nowrap"
+                      >
                         {p.trajanje}
                       </Text>
                     </Box>

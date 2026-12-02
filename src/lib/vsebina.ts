@@ -34,7 +34,7 @@ export const terapije: Terapija[] = [
     naslov: "Alergije in seneni nahod",
     kratko:
       "Testiranje preobčutljivosti brez vboda in terapija ob sezonskih težavah — cvetni prah, pršica, živalska dlaka, plesni.",
-    trajanje: "45–60 min",
+    trajanje: "45–60 min",
     skupina: "pogosto",
     ikona: "list",
     seoNaslov: "Bioresonanca za alergije — testiranje brez vboda",
@@ -87,7 +87,7 @@ export const terapije: Terapija[] = [
     naslov: "Intolerance na hrano",
     kratko:
       "Ugotavljanje živil, ki obremenjujejo prebavo, brez odvzema krvi. Testiramo laktozo, gluten, histamin, kvasovke in posamezna živila.",
-    trajanje: "60 min",
+    trajanje: "60 min",
     skupina: "pogosto",
     ikona: "prebava",
     seoNaslov: "Testiranje intolerance na hrano brez odvzema krvi",
@@ -140,7 +140,7 @@ export const terapije: Terapija[] = [
     naslov: "Odvajanje od kajenja",
     kratko:
       "Enkratna obravnava, ki je namenjena zmanjšanju telesne potrebe po nikotinu. Vključuje pogovor o sprožilcih in navodila za prve dni.",
-    trajanje: "40 min",
+    trajanje: "40 min",
     skupina: "pogosto",
     ikona: "dim",
     seoNaslov: "Odvajanje od kajenja z bioresonanco — Žalec, Celje",
@@ -192,7 +192,7 @@ export const terapije: Terapija[] = [
     naslov: "Bioresonanca za otroke",
     kratko:
       "Neboleča obravnava, prilagojena otrokom — pogoste okužbe, atopijski dermatitis, prebavne težave, sum na intolerance.",
-    trajanje: "45 min",
+    trajanje: "45 min",
     skupina: "pogosto",
     ikona: "otrok",
     seoNaslov: "Bioresonanca za otroke — neboleče testiranje v Žalcu",
@@ -245,7 +245,7 @@ export const terapije: Terapija[] = [
     naslov: "Kronična utrujenost in izgorelost",
     kratko:
       "Obravnava dolgotrajne izčrpanosti, motenj spanja in obdobij povečanega stresa.",
-    trajanje: "60 min",
+    trajanje: "60 min",
     skupina: "pogosto",
     ikona: "energija",
     seoNaslov: "Bioresonanca pri kronični utrujenosti in izgorelosti",
@@ -298,7 +298,7 @@ export const terapije: Terapija[] = [
     naslov: "Glavoboli in migrene",
     kratko:
       "Iskanje sprožilcev — živila, obremenitve iz okolja, napetost v vratni hrbtenici — in terapija po individualnem načrtu.",
-    trajanje: "45 min",
+    trajanje: "45 min",
     skupina: "pogosto",
     ikona: "glava",
     seoNaslov: "Bioresonanca pri migreni in glavobolih — Žalec",
@@ -351,7 +351,7 @@ export const terapije: Terapija[] = [
     naslov: "Kandida, glivice in bakterije",
     kratko:
       "Obravnava ponavljajočih se glivičnih obremenitev in podpora črevesni flori.",
-    trajanje: "45 min",
+    trajanje: "45 min",
     skupina: "ostalo",
     ikona: "val",
     seoNaslov: "Bioresonanca pri kandidi in glivičnih obremenitvah",
@@ -404,7 +404,7 @@ export const terapije: Terapija[] = [
     naslov: "Kožne težave",
     kratko:
       "Atopijski dermatitis, ekcemi, akne in srbeča koža — pogosto v povezavi s prehrano in prebavo.",
-    trajanje: "45 min",
+    trajanje: "45 min",
     skupina: "ostalo",
     ikona: "koza",
     seoNaslov: "Bioresonanca pri kožnih težavah in dermatitisu",
@@ -563,14 +563,14 @@ export const cenik: { skupina: string; postavke: Postavka[] }[] = [
       {
         naslov: "Testiranje in uvodna terapija — odrasli",
         opis: "Pogovor in anamneza, neboleče testiranje, prva terapija in pisna priporočila.",
-        trajanje: "90 min",
+        trajanje: "90 min",
         cena: 70,
         poudarjeno: true,
       },
       {
         naslov: "Testiranje in uvodna terapija — otroci",
         opis: "Enak potek, prilagojen otroku in v spremstvu staršev.",
-        trajanje: "90 min",
+        trajanje: "90 min",
         cena: 60,
       },
       {
@@ -587,25 +587,25 @@ export const cenik: { skupina: string; postavke: Postavka[] }[] = [
       {
         naslov: "Terapija — odrasli ali otroci",
         opis: "Obravnava po individualnem terapevtskem načrtu.",
-        trajanje: "60 min",
+        trajanje: "60 min",
         cena: 50,
       },
       {
         naslov: "Krajša terapija — odrasli ali otroci",
         opis: "Krajša obravnava, kadar načrt tega ne zahteva v celoti.",
-        trajanje: "30 min",
+        trajanje: "30 min",
         cena: 30,
       },
       {
         naslov: "Terapija — dojenčki",
         opis: "Prilagojena obravnava dojenčka v spremstvu staršev.",
-        trajanje: "60 min",
+        trajanje: "60 min",
         cena: 45,
       },
       {
         naslov: "Odvajanje od kajenja",
         opis: "Enkratna obravnava z navodili za prve dni.",
-        trajanje: "60 min",
+        trajanje: "60 min",
         cena: 50,
       },
     ],
@@ -615,14 +615,16 @@ export const cenik: { skupina: string; postavke: Postavka[] }[] = [
     postavke: [
       {
         naslov: "Paket 5 obravnav",
-        opis: "Nadaljnje obravnave, plačane vnaprej — 48 € na obravnavo namesto 50 €.",
-        trajanje: "5 × 60 min",
+        opis:
+          "Nadaljnje obravnave, plačane vnaprej — 48 € na obravnavo namesto 50 €.",
+        trajanje: "5 × 60 min",
         cena: 240,
       },
       {
         naslov: "Paket 10 obravnav",
-        opis: "Za daljše načrte obravnav — 48 € na obravnavo namesto 50 €.",
-        trajanje: "10 × 60 min",
+        opis:
+          "Za daljše načrte obravnav — 48 € na obravnavo namesto 50 €.",
+        trajanje: "10 × 60 min",
         cena: 480,
       },
     ],
@@ -663,16 +665,21 @@ export const prviObisk = cenik
   .flatMap((s) => s.postavke)
   .find((p) => p.poudarjeno);
 
-/** Cena prvega obiska, zapisana po slovensko: "70 €" */
+/**
+ * Cena prvega obiska, zapisana po slovensko: "70 €".
+ * Med številko in evrom je NEDELJIVI presledek (U+00A0), da se znak za
+ * evro nikoli ne prelomi sam v novo vrstico.
+ */
 export const cenaPrvegaObiska =
-  prviObisk?.cena != null ? `${prviObisk.cena} €` : null;
+  prviObisk?.cena != null ? `${prviObisk.cena} €` : null;
 
 // Tržni okvir — uporabljeno v pojasnilu, dokler cene niso potrjene.
+// Nedeljivi presledki pred € — da se znak ne prelomi sam v novo vrstico.
 export const trzniOkvir = {
-  prviObisk: "90–170 €",
-  terapija: "40–90 €",
-  otroci: "58–100 €",
-  povprecje: "okoli 63 € na obisk",
+  prviObisk: "90–170 €",
+  terapija: "40–90 €",
+  otroci: "58–100 €",
+  povprecje: "okoli 63 € na obisk",
 };
 
 // ---------- KAKO POTEKA ----------
@@ -682,25 +689,25 @@ export const koraki = [
     naslov: "Pogovor in anamneza",
     besedilo:
       "Najprej se pogovoriva. Zanima me, kaj vas teži, kako dolgo že, kaj ste do zdaj poskusili in kakšne izvide imate. Prinesite jih s seboj — tudi tiste, ki se vam zdijo nepomembni.",
-    trajanje: "15–20 min",
+    trajanje: "15–20 min",
   },
   {
     naslov: "Neboleče testiranje",
     besedilo:
       "Z elektrodami, ki jih držite v rokah ali so nameščene na koži, izmerimo odzive telesa na različne obremenitve in živila. Ne gre za odvzem krvi in ne za medicinsko diagnozo.",
-    trajanje: "20–30 min",
+    trajanje: "20–30 min",
   },
   {
     naslov: "Terapija",
     besedilo:
       "Napravo nastavim na izmerjene vrednosti. Vi med tem sproščeno sedite ali ležite. Večina ljudi ne čuti ničesar posebnega, nekateri rahlo toploto ali umirjenost.",
-    trajanje: "5–30 min",
+    trajanje: "5–30 min",
   },
   {
     naslov: "Priporočila in dogovor",
     besedilo:
       "Dobite pisna navodila glede prehrane in pitja vode ter predlog, koliko obiskov bi bilo smiselnih. Če menim, da bioresonanca za vašo težavo ni prava pot, vam to povem.",
-    trajanje: "10 min",
+    trajanje: "10 min",
   },
 ];
 
