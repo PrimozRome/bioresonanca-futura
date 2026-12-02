@@ -82,10 +82,13 @@ export function GlavaSekcije({
 }) {
   return (
     <Stack gap="3" {...p}>
-      {oznaka ? <Oznaka>{oznaka}</Oznaka> : null}
-      <Naslov raven={raven} maxW={raven === "h1" ? "20ch" : undefined}>
-        {naslov}
-      </Naslov>
+      {/* Nadnaslov in naslov sta ena enota, zato tesneje kot do uvoda. */}
+      <Stack gap="2">
+        {oznaka ? <Oznaka>{oznaka}</Oznaka> : null}
+        <Naslov raven={raven} maxW={raven === "h1" ? "20ch" : undefined}>
+          {naslov}
+        </Naslov>
+      </Stack>
       {uvod ? <Uvod>{uvod}</Uvod> : null}
     </Stack>
   );

@@ -274,6 +274,9 @@ const config = defineConfig({
           fontWeight: "700",
           letterSpacing: "0.14em",
           textTransform: "uppercase",
+          // Brez tega podeduje 1.65 iz telesa in pod nadnaslovom nastane
+          // nekaj pikslov prazne vrstice, ki ga odmakne od naslova.
+          lineHeight: "1.2",
         },
       },
       cena: {

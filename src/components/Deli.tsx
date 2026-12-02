@@ -296,10 +296,13 @@ export function NaslovStrani({
     <Box as="section" pt="6" pb={tesno ? { base: "5", md: "6" } : { base: "12", md: "16" }}>
       <Ovoj>
         <Stack gap="4">
-          {oznaka ? <Oznaka>{oznaka}</Oznaka> : null}
-          <Naslov raven="h1" maxW="20ch">
-            {naslov}
-          </Naslov>
+          {/* Nadnaslov in naslov sta ena enota, zato tesneje kot do uvoda. */}
+          <Stack gap="2">
+            {oznaka ? <Oznaka>{oznaka}</Oznaka> : null}
+            <Naslov raven="h1" maxW="20ch">
+              {naslov}
+            </Naslov>
+          </Stack>
           {uvod ? (
             <Text textStyle="uvod" maxW="uvod">
               {uvod}
