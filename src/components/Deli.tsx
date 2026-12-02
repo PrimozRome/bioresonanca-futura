@@ -235,40 +235,59 @@ export function Faq({
 // ---------- Drobtine ----------
 
 export function Drobtine({ pot }: { pot: { naslov: string; url?: string }[] }) {
+  // Domov je vedno prva drobtina, zadnja postavka je trenutna stran.
+  const vse = [{ naslov: "Domov", url: "/" }, ...pot];
+
   return (
-    <Box as="nav" aria-label="Drobtine" py="4" fontSize="0.85rem" color="tekstTiho">
+    <Box
+      as="nav"
+      aria-label="Drobtine"
+      bg="ploskevMirna"
+      borderBottomWidth="1px"
+      borderColor="obroba"
+      fontSize="0.85rem"
+    >
       <Ovoj>
-        <HStack as="ol" gap="2" flexWrap="wrap" listStyleType="none">
-          <Box as="li">
-            <ChakraLink
-              asChild
-              color="tekstMehko"
-              textDecoration="none"
-              _hover={{ textDecoration: "underline" }}
-            >
-              <NextLink href="/">Domov</NextLink>
-            </ChakraLink>
-          </Box>
-          {pot.map((p) => (
-            <Box
-              as="li"
-              key={p.naslov}
-              _before={{ content: '"/"', mr: "2", color: "obrobaKrepka" }}
-            >
-              {p.url ? (
-                <ChakraLink
-                  asChild
-                  color="tekstMehko"
-                  textDecoration="none"
-                  _hover={{ textDecoration: "underline" }}
-                >
-                  <NextLink href={p.url}>{p.naslov}</NextLink>
-                </ChakraLink>
-              ) : (
-                <Span>{p.naslov}</Span>
-              )}
-            </Box>
-          ))}
+        <HStack as="ol" gap="1.5" flexWrap="wrap" listStyleType="none" py="3">
+          {vse.map((p, i) => {
+            const zadnja = i === vse.length - 1;
+
+            return (
+              <Box
+                as="li"
+                key={p.naslov}
+                display="inline-flex"
+                alignItems="center"
+                gap="1.5"
+                _before={
+                  i > 0
+                    ? {
+                        content: '"\u203A"',
+                        color: "obrobaKrepka",
+                        fontSize: "1.05rem",
+                        lineHeight: "1",
+                        mt: "-1px",
+                      }
+                    : undefined
+                }
+              >
+                {p.url && !zadnja ? (
+                  <ChakraLink
+                    asChild
+                    color="tekstMehko"
+                    textDecoration="none"
+                    _hover={{ color: "primarna", textDecoration: "none" }}
+                  >
+                    <NextLink href={p.url}>{p.naslov}</NextLink>
+                  </ChakraLink>
+                ) : (
+                  <Span color="tekst" fontWeight="600" aria-current="page">
+                    {p.naslov}
+                  </Span>
+                )}
+              </Box>
+            );
+          })}
         </HStack>
       </Ovoj>
     </Box>
