@@ -23,7 +23,9 @@ import { faq as vsaVprasanja, type Vprasanje } from "@/lib/vsebina";
 export function Znacka({
   vrsta = "zelena",
   ...p
-}: BadgeProps & { vrsta?: "zelena" | "jantar" | "voda" | "nevtralna" | "obris" }) {
+}: BadgeProps & {
+  vrsta?: "zelena" | "jantar" | "voda" | "nevtralna" | "obris";
+}) {
   // Vse značke imajo enako obrobo — pri polnjenih je prosojna. Tako so
   // natanko enako velike, ne glede na varianto.
   const slog =
@@ -32,10 +34,18 @@ export function Znacka({
       : vrsta === "nevtralna"
         ? { bg: "ploskevTiha", color: "tekstMehko", borderColor: "transparent" }
         : vrsta === "jantar"
-          ? { bg: "jantar.muted", color: "jantar.fg", borderColor: "transparent" }
+          ? {
+              bg: "jantar.muted",
+              color: "jantar.fg",
+              borderColor: "transparent",
+            }
           : vrsta === "voda"
             ? { bg: "voda.muted", color: "voda.fg", borderColor: "transparent" }
-            : { bg: "hmelj.muted", color: "hmelj.fg", borderColor: "transparent" };
+            : {
+                bg: "hmelj.muted",
+                color: "hmelj.fg",
+                borderColor: "transparent",
+              };
 
   return (
     <Badge
@@ -70,7 +80,11 @@ export function Kartica({
       transition="box-shadow .18s, border-color .18s, transform .18s"
       _hover={
         pot
-          ? { boxShadow: "s2", borderColor: "hmelj.emphasized", transform: "translateY(-2px)" }
+          ? {
+              boxShadow: "s2",
+              borderColor: "hmelj.emphasized",
+              transform: "translateY(-2px)",
+            }
           : undefined
       }
       {...p}
@@ -163,7 +177,12 @@ export function Cta({
         bg="radial-gradient(circle, rgba(141,199,63,.3) 0%, transparent 68%)"
         pointerEvents="none"
       />
-      <Stack gap="3" align="flex-start" position="relative" maxW={{ md: "56%" }}>
+      <Stack
+        gap="3"
+        align="flex-start"
+        position="relative"
+        maxW={{ md: "56%" }}
+      >
         <Oznaka color="whiteAlpha.800">Žalec · Celje · Velenje</Oznaka>
         <Naslov raven="h2" color="white" maxW="22ch">
           {naslov}
@@ -172,7 +191,14 @@ export function Cta({
           {besedilo}
         </Text>
         <HStack gap="3" mt="3" flexWrap="wrap">
-          <Button asChild bg="white" color="hmelj.800" borderRadius="polno" px="7" _hover={{ bg: "hmelj.50" }}>
+          <Button
+            asChild
+            bg="white"
+            color="hmelj.800"
+            borderRadius="polno"
+            px="7"
+            _hover={{ bg: "hmelj.50" }}
+          >
             <NextLink href="/narocanje">Naročite se</NextLink>
           </Button>
           <Button
@@ -204,7 +230,9 @@ export function Faq({
   return (
     <Accordion.Root
       collapsible
-      defaultValue={odprtoPrvo && vprasanja.length ? [vprasanja[0].vprasanje] : undefined}
+      defaultValue={
+        odprtoPrvo && vprasanja.length ? [vprasanja[0].vprasanje] : undefined
+      }
       borderTopWidth="1px"
       borderColor="obroba"
     >
@@ -216,13 +244,24 @@ export function Faq({
           borderColor="obroba"
         >
           <Accordion.ItemTrigger py="4" cursor="pointer" gap="4">
-            <Span flex="1" fontWeight="700" fontSize="1.05rem" textAlign="start" color="tekst">
+            <Span
+              flex="1"
+              fontWeight="700"
+              fontSize="1.05rem"
+              textAlign="start"
+              color="tekst"
+            >
               {v.vprasanje}
             </Span>
             <Accordion.ItemIndicator color="hmelj.fg" />
           </Accordion.ItemTrigger>
           <Accordion.ItemContent>
-            <Accordion.ItemBody pb="5" color="tekstMehko" fontSize="0.98rem" maxW="66ch">
+            <Accordion.ItemBody
+              pb="5"
+              color="tekstMehko"
+              fontSize="0.98rem"
+              maxW="66ch"
+            >
               {v.odgovor}
             </Accordion.ItemBody>
           </Accordion.ItemContent>
@@ -312,7 +351,13 @@ export function NaslovStrani({
   tesno?: boolean;
 }) {
   return (
-    <Box as="section" pt="6" pb={tesno ? { base: "5", md: "6" } : { base: "12", md: "16" }}>
+    // Zračnost pod pasico z drobtinami — naslov strani se je prej prijemal
+    // njene spodnje obrobe.
+    <Box
+      as="section"
+      pt={{ base: "8", md: "10" }}
+      pb={tesno ? { base: "5", md: "6" } : { base: "12", md: "16" }}
+    >
       <Ovoj>
         <Stack gap="4">
           {/* Nadnaslov in naslov sta ena enota, zato tesneje kot do uvoda. */}
