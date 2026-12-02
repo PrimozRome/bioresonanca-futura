@@ -122,7 +122,7 @@ export default function Terapije() {
       <Sekcija ozja>
         <Ovoj>
           <Stack gap="5">
-            <Obvestilo naslov="Kako izbrati, kje začeti" vrsta="jantar">
+            <Obvestilo naslov="Kako izbrati, kje začeti" vrsta="opozorilo">
               Če imate več težav hkrati, se ne odločajte vnaprej. Prvi obisk se
               vedno začne s pogovorom in testiranjem — šele iz tega nastane
               načrt. Prinesite izvide, ki jih imate, tudi tiste, ki se vam zdijo

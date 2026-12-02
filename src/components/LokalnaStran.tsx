@@ -193,7 +193,7 @@ export default function LokalnaStran({ l }: { l: Lokacija }) {
           <Stack gap="8">
             <Naslov raven="h2">Vprašanja obiskovalcev {l.izKraja}</Naslov>
             <Faq vprasanja={[...l.faq]} />
-            <Obvestilo naslov="Bioresonanca je dopolnilna metoda" vrsta="jantar">
+            <Obvestilo naslov="Bioresonanca je dopolnilna metoda" vrsta="opozorilo">
               Obravnava ne nadomešča obiska pri zdravniku, ne predstavlja
               medicinske diagnoze in ni razlog za opustitev predpisane terapije.
             </Obvestilo>

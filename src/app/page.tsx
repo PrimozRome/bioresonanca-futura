@@ -275,7 +275,7 @@ export default function Domov() {
       {/* ---------- Poštenost ---------- */}
       <Sekcija>
         <Ovoj>
-          <SimpleGrid columns={{ base: 1, md: 2 }} gap={{ base: "10", lg: "16" }} alignItems="center">
+          <SimpleGrid columns={{ base: 1, md: 2 }} gap={{ base: "10", lg: "16" }} alignItems="start">
             <Stack gap="4">
               <Oznaka>Odkrito</Oznaka>
               <Naslov raven="h2">Česa bioresonanca ne more</Naslov>
@@ -296,13 +296,14 @@ export default function Domov() {
               </Telo>
             </Stack>
 
-            <Stack gap="4">
+            {/* Poravnano z NASLOVOM, ne z nadnaslovom — enako kot pri korakih. */}
+            <Stack gap="4" mt={{ base: "0", md: "1.4rem" }}>
               <Obvestilo naslov="Kdaj obravnave ne izvajamo">
                 Pri nosečnosti, pri osebah s srčnim spodbujevalnikom ali drugim
                 vsajenim elektronskim pripomočkom ter pri epilepsiji brez
                 predhodnega posveta z zdravnikom.
               </Obvestilo>
-              <Obvestilo naslov="Predpisanih zdravil ne opuščajte" vrsta="jantar">
+              <Obvestilo naslov="Predpisanih zdravil ne opuščajte" vrsta="opozorilo">
                 Nikoli na svojo roko in nikoli na podlagi tega, kar ste izvedeli
                 pri nas. O spremembah terapije se pogovorite z zdravnikom, ki
                 vam jo je predpisal.

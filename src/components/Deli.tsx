@@ -339,32 +339,37 @@ export function NaslovStrani({
 export function Obvestilo({
   naslov,
   children,
-  vrsta = "voda",
+  vrsta = "info",
 }: {
   naslov?: string;
   children: React.ReactNode;
-  vrsta?: "voda" | "jantar";
+  /** "info" je del besedila, "opozorilo" je varnostna opomba */
+  vrsta?: "info" | "opozorilo";
 }) {
-  const jantar = vrsta === "jantar";
-  const Ikona = jantar ? IkonaOpozorilo : IkonaInfo;
+  const opozorilo = vrsta === "opozorilo";
+  const Ikona = opozorilo ? IkonaOpozorilo : IkonaInfo;
 
+  // Namesto okvirja in polnega polnila samo navpična črta ob levem robu in
+  // zelo blago ozadje. Obvestilo tako bere kot del besedila, ne kot sistemsko
+  // sporočilo. Barva je iz znamke: zelena za pojasnila, jantar za opozorila.
   return (
     <HStack
       align="flex-start"
       gap="4"
-      p="6"
-      borderRadius="l"
-      borderWidth="1px"
-      borderColor={jantar ? "jantar.emphasized" : "voda.emphasized"}
-      bg={jantar ? "jantar.muted" : "voda.muted"}
-      color={jantar ? "jantar.fg" : "voda.fg"}
+      px="6"
+      py="5"
+      bg={opozorilo ? "jantar.muted" : "hmelj.muted"}
+      borderLeftWidth="3px"
+      borderLeftColor={opozorilo ? "jantar.solid" : "hmelj.solid"}
+      borderTopRightRadius="m"
+      borderBottomRightRadius="m"
     >
-      <Box flexShrink="0" mt="1">
-        <Ikona width={22} height={22} />
+      <Box flexShrink="0" mt="0.5" color={opozorilo ? "jantar.fg" : "hmelj.fg"}>
+        <Ikona width={20} height={20} />
       </Box>
-      <Text fontSize="0.95rem" maxW="66ch">
+      <Text fontSize="0.95rem" color="tekstMehko" maxW="66ch">
         {naslov ? (
-          <Text as="b" display="block" mb="1">
+          <Text as="b" display="block" mb="1" color="tekst">
             {naslov}
           </Text>
         ) : null}

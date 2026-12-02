@@ -88,7 +88,7 @@ export default function KakoPoteka() {
 
       <Sekcija ozja>
         <Ovoj>
-          <Obvestilo naslov="Kdaj obravnave ne izvajamo" vrsta="jantar">
+          <Obvestilo naslov="Kdaj obravnave ne izvajamo" vrsta="opozorilo">
             Med nosečnostjo, pri osebah s srčnim spodbujevalnikom ali drugim
             vsajenim elektronskim pripomočkom ter pri epilepsiji brez
             predhodnega posveta z zdravnikom. Če za katero od teh veste, nam

@@ -96,7 +96,7 @@ export default async function Terapija({ params }: Props) {
                 <Kljukice postavke={[...t.znaki]} mt="3" />
               </Kartica>
 
-              <Obvestilo naslov="Kdaj k zdravniku, ne k nam" vrsta="jantar">
+              <Obvestilo naslov="Kdaj k zdravniku, ne k nam" vrsta="opozorilo">
                 {t.opozorilo}
               </Obvestilo>
 

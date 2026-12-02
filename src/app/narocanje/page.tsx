@@ -79,7 +79,7 @@ export default function Narocanje() {
                 sporočilo in pokličem nazaj.
               </Obvestilo>
 
-              <Obvestilo naslov="Pred prvim obiskom" vrsta="jantar">
+              <Obvestilo naslov="Pred prvim obiskom" vrsta="opozorilo">
                 Povejte nam, če ste noseči, imate srčni spodbujevalnik ali drug
                 vsajen elektronski pripomoček, ali imate epilepsijo. V teh
                 primerih obravnave ne izvajamo oziroma je potreben predhoden

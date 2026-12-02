@@ -179,7 +179,7 @@ export default function Cenik() {
             </Stack>
 
             <Stack gap="4">
-              <Obvestilo naslov="Samoplačniška storitev" vrsta="jantar">
+              <Obvestilo naslov="Samoplačniška storitev" vrsta="opozorilo">
                 Obravnave niso krite iz obveznega ali dopolnilnega zdravstvenega
                 zavarovanja. Računa pri zavarovalnici ni mogoče uveljavljati.
               </Obvestilo>
