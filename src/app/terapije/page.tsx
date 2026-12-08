@@ -167,12 +167,9 @@ export default function Terapije() {
                 začeti.
               </Telo>
               <HStack gap="3" flexWrap="wrap" mt="2">
-                <Button
-                  asChild
-                  variant="outline"
-                  colorPalette="hmelj"
-                  borderRadius="polno"
-                >
+                {/* Cenik je primarni cilj te sekcije, zato polni gumb;
+                    sosednji ostane obrisni, da se hierarhija bere. */}
+                <Button asChild colorPalette="hmelj" borderRadius="polno" px="6">
                   <NextLink href="/cenik">Poglejte cenik</NextLink>
                 </Button>
                 <Button
