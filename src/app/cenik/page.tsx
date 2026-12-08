@@ -203,7 +203,7 @@ export default function Cenik() {
       <Sekcija ozja>
         <Ovoj>
           <Stack gap="4">
-            <Naslov raven="h2">Koliko obiskov je običajno potrebnih</Naslov>
+            <Naslov raven="h2">Koliko obiskov je običajno potrebnih?</Naslov>
             <Telo>
               Pri akutnih stanjih pogosto zadostujeta dva do trije obiski. Pri
               dolgotrajnih težavah načrt običajno obsega šest do deset obravnav,
