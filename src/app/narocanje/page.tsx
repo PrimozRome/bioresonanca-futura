@@ -94,11 +94,15 @@ export default function Narocanje() {
 
               <Text fontSize="0.95rem" color="tekstMehko" lineHeight="1.6">
                 Obravnavo bo vodila{" "}
-                <ChakraLink asChild color="primarna">
-                  <NextLink href="/o-terapevtki">{site.terapevtka}</NextLink>
-                </ChakraLink>
+                <Text as="strong" color="tekst">
+                  {site.terapevtka}
+                </Text>
                 . Kakšna je njena izobrazba, kje se je usposabljala in katere
-                licence ima, je zapisano na strani o terapevtki.
+                licence ima, piše{" "}
+                <ChakraLink asChild color="primarna">
+                  <NextLink href="/o-terapevtki">na strani o terapevtki</NextLink>
+                </ChakraLink>
+                .
               </Text>
             </Stack>
 
