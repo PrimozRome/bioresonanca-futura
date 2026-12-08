@@ -111,7 +111,7 @@ export default function OTerapevtki() {
                     ime={site.terapevtka}
                     vloga={`Terapevtka · obravnave z napravo ${site.aparat}`}
                   />
-                  <Oseba ime={site.asistentka} vloga="Asistentka · naročanje in sprejem" zadnja />
+                  <Oseba ime={site.asistentka} vloga="Asistentka" zadnja />
                 </Box>
               </Card.Root>
 
