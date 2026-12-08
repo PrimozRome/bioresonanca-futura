@@ -286,8 +286,10 @@ export function Drobtine({ pot }: { pot: { naslov: string; url?: string }[] }) {
       borderColor="obroba"
       fontSize="0.85rem"
     >
-      {/* Drobtinice so pasica tako kot glava, zato delijo njeno širino. */}
-      <Ovoj maxW="pasica">
+      {/* Ozadje pasice teče čez cel zaslon, besedilo drobtinic pa je
+          poravnano z vsebino strani — drobtinica spada k strani, ne h glavi,
+          in mora biti v isti levi liniji kot naslov pod njo. */}
+      <Ovoj>
         <HStack as="ol" gap="1.5" flexWrap="wrap" listStyleType="none" py="3">
           {vse.map((p, i) => {
             const zadnja = i === vse.length - 1;

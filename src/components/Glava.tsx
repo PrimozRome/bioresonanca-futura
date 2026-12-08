@@ -60,7 +60,7 @@ export default function Glava() {
       borderBottomWidth="1px"
       borderColor="obroba"
     >
-      <Container maxW="pasica" px="5">
+      <Container maxW="glava" px="5">
         <Flex align="center" justify="space-between" gap="4" minH="74px">
           <ChakraLink asChild aria-label={`${site.ime} — domov`} _hover={{ opacity: 0.85 }}>
             <NextLink href="/">
