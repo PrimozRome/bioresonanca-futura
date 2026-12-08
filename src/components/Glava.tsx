@@ -60,7 +60,7 @@ export default function Glava() {
       borderBottomWidth="1px"
       borderColor="obroba"
     >
-      <Container maxW="ovoj" px="5">
+      <Container maxW="glava" px="5">
         <Flex align="center" justify="space-between" gap="4" minH="74px">
           <ChakraLink asChild aria-label={`${site.ime} — domov`} _hover={{ opacity: 0.85 }}>
             <NextLink href="/">
@@ -70,12 +70,12 @@ export default function Glava() {
                 width={760}
                 height={168}
                 priority
-                style={{ width: "min(210px, 46vw)", height: "auto" }}
+                style={{ width: "min(235px, 46vw)", height: "auto" }}
               />
             </NextLink>
           </ChakraLink>
 
-          <HStack as="nav" aria-label="Glavna navigacija" gap="1" hideBelow="lg">
+          <HStack as="nav" aria-label="Glavna navigacija" gap="0.5" hideBelow="lg">
             {navigacija.map((p) => {
               const aktivna = jeAktivna(p, trenutna);
               return (
@@ -89,7 +89,7 @@ export default function Glava() {
                   color={aktivna ? "hmelj.fg" : "tekstMehko"}
                   bg={aktivna ? "hmelj.muted" : undefined}
                   textDecoration="none"
-                  px="3"
+                  px="2.5"
                   py="2"
                   borderRadius="polno"
                   whiteSpace="nowrap"
