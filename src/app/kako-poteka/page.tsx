@@ -1,4 +1,4 @@
-import { Button, SimpleGrid, Stack, Text } from "@chakra-ui/react";
+import { Button, Link as ChakraLink, SimpleGrid, Stack, Text } from "@chakra-ui/react";
 import type { Metadata } from "next";
 import NextLink from "next/link";
 import { Cta, Drobtine, Faq, Kartica, NaslovStrani, Obvestilo } from "@/components/Deli";
@@ -11,6 +11,7 @@ import {
   Sekcija,
 } from "@/components/Osnove";
 import { SchemaDrobtine, SchemaFaq } from "@/components/Schema";
+import { site } from "@/lib/site";
 import { faq, kajNi, koraki, poTerapiji, pripravaNaObisk } from "@/lib/vsebina";
 
 export const metadata: Metadata = {
@@ -43,7 +44,17 @@ export default function KakoPoteka() {
 
       <Sekcija ozja pt="0">
         <Ovoj>
-          <Koraki koraki={koraki} maxW="760px" />
+          <Stack gap="5" maxW="760px">
+            <Koraki koraki={koraki} />
+            <Text fontSize="0.98rem" color="tekstMehko" lineHeight="1.6">
+              Obravnavo vodi{" "}
+              <ChakraLink asChild color="primarna">
+                <NextLink href="/o-terapevtki">{site.terapevtka}</NextLink>
+              </ChakraLink>
+              , ki z bioresonanco dela od leta {site.terapevtkaOdLeta} in ima
+              licenco za zdravilsko dejavnost.
+            </Text>
+          </Stack>
         </Ovoj>
       </Sekcija>
 

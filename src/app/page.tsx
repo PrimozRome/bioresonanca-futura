@@ -253,6 +253,14 @@ export default function Domov() {
                 naslov="Kako poteka obravnava"
                 uvod="Prvi obisk traja od ene do poldrugo uro. Ni vam treba ničesar posebej pripraviti — prinesite le izvide, ki jih imate."
               />
+              <Text fontSize="0.98rem" color="tekstMehko" lineHeight="1.6">
+                Obravnavo vodi{" "}
+                <ChakraLink asChild color="primarna">
+                  <NextLink href="/o-terapevtki">{site.terapevtka}</NextLink>
+                </ChakraLink>
+                , ki z bioresonanco dela od leta {site.terapevtkaOdLeta} in ima
+                licenco za zdravilsko dejavnost.
+              </Text>
               <Button
                 asChild
                 variant="outline"

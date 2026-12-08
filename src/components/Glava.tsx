@@ -22,10 +22,12 @@ import { IkonaMeni, IkonaTelefon } from "./Ikone";
 import { navigacija, site, type NavPostavka } from "@/lib/site";
 
 // V predalu logotip ni v ospredju, zato je tam Domov naveden izrecno.
+// Tu so samo strani, ki jih glavna navigacija nima kot svojo postavko —
+// O terapevtki je od decembra 2026 v navigaciji in zato tu ne sme biti,
+// sicer bi se v predalu izpisala dvakrat.
 const mobilneDodatne = [
   { naslov: "Kako poteka obisk", pot: "/kako-poteka" },
   { naslov: "Pogosta vprašanja", pot: "/pogosta-vprasanja" },
-  { naslov: "O terapevtki", pot: "/o-terapevtki" },
 ];
 
 // Ali je pot trenutna ali njena nadrejena. Ker next.config doda zaključno

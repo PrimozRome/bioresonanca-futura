@@ -73,6 +73,13 @@ export default function OTerapevtki() {
                 dovoljenje {site.dovoljenje.izdajatelj}. Številki sta navedeni
                 desno; izvirnik je na vpogled v salonu.
               </Telo>
+              <Telo>
+                Za delo z napravo {site.aparat} ima {site.certifikat.naziv} za
+                leto {site.certifikat.leto} pod evidenčno številko{" "}
+                {site.certifikat.evidencna}. Izdaja ga{" "}
+                {site.certifikat.izdajatelj}, ekskluzivni pooblaščenec
+                proizvajalca naprave.
+              </Telo>
 
               <Obvestilo naslov="Kaj to pomeni in česa ne">
                 Zdravilska dejavnost je v Sloveniji urejena z Zakonom o
@@ -84,13 +91,13 @@ export default function OTerapevtki() {
 
               <Todo>
                 Še manjka: <b>1.</b> portretna fotografija ·{" "}
-                <b>2.</b> skeniran BICOM certifikat ·{" "}
-                <b>3.</b> približno število opravljenih obravnav.
+                <b>2.</b> približno število opravljenih obravnav.
                 <br />
                 <br />
-                Skenirane odločbe Ministrstva za zdravje <b>ne objavljamo</b> —
-                vsebuje datum rojstva in domači naslov terapevtke. Objavljeni
-                sta samo številki.
+                Skeniranih dokumentov <b>ne objavljamo</b>: odločba Ministrstva
+                za zdravje vsebuje datum rojstva in domači naslov terapevtke,
+                certifikat pa podpisa dveh tretjih oseb. Na strani so samo
+                podatki in številke, izvirniki pa na vpogled v salonu.
               </Todo>
             </Stack>
 
@@ -110,7 +117,7 @@ export default function OTerapevtki() {
 
               <Card.Root layerStyle="panel" p={{ base: "6", md: "8" }} gap="4">
                 <Naslov raven="h2" fontSize="1.25rem">
-                  Dovoljenje in licenca
+                  Dovoljenja in certifikat
                 </Naslov>
                 <Box>
                   <Oseba
@@ -120,6 +127,10 @@ export default function OTerapevtki() {
                   <Oseba
                     ime={`Licenca št. ${site.licenca.stevilka}`}
                     vloga={`Veljavna od ${site.licenca.veljaOd} do ${site.licenca.veljaDo}`}
+                  />
+                  <Oseba
+                    ime={`${site.certifikat.naziv} ${site.certifikat.leto}`}
+                    vloga={`${site.certifikat.izdajatelj} · evidenčna št. ${site.certifikat.evidencna}`}
                   />
                   <Oseba
                     ime="Področje"

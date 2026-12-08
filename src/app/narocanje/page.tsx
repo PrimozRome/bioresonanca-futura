@@ -3,11 +3,13 @@ import {
   Button,
   Card,
   HStack,
+  Link as ChakraLink,
   SimpleGrid,
   Stack,
   Text,
 } from "@chakra-ui/react";
 import type { Metadata } from "next";
+import NextLink from "next/link";
 import { Drobtine, NaslovStrani, Obvestilo } from "@/components/Deli";
 import { IkonaTelefon } from "@/components/Ikone";
 import Obrazec from "@/components/Obrazec";
@@ -89,6 +91,15 @@ export default function Narocanje() {
                 primerih obravnave ne izvajamo oziroma je potreben predhoden
                 posvet z zdravnikom.
               </Obvestilo>
+
+              <Text fontSize="0.95rem" color="tekstMehko" lineHeight="1.6">
+                Obravnavo bo vodila{" "}
+                <ChakraLink asChild color="primarna">
+                  <NextLink href="/o-terapevtki">{site.terapevtka}</NextLink>
+                </ChakraLink>
+                . Kakšna je njena izobrazba, kje se je usposabljala in katere
+                licence ima, je zapisano na strani o terapevtki.
+              </Text>
             </Stack>
 
             <Stack gap="5">

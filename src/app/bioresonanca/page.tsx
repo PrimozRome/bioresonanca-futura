@@ -1,8 +1,10 @@
-import { HStack, SimpleGrid, Stack, Text } from "@chakra-ui/react";
+import { HStack, Link as ChakraLink, SimpleGrid, Stack, Text } from "@chakra-ui/react";
 import type { Metadata } from "next";
+import NextLink from "next/link";
 import { Cta, Drobtine, Kartica, NaslovStrani, Obvestilo, Znacka } from "@/components/Deli";
 import { GlavaSekcije, Naslov, Ovoj, Sekcija, Telo } from "@/components/Osnove";
 import { SchemaDrobtine } from "@/components/Schema";
+import { site } from "@/lib/site";
 import { clanki, kajNi } from "@/lib/vsebina";
 
 export const metadata: Metadata = {
@@ -94,6 +96,14 @@ export default function Bioresonanca() {
               pogovoru občutek, da za vašo težavo ta pot ni prava, vam bomo to
               povedali sami — in vam po potrebi predlagali, na koga se obrniti.
             </Obvestilo>
+            <Telo>
+              Metodo pri nas izvaja{" "}
+              <ChakraLink asChild color="primarna">
+                <NextLink href="/o-terapevtki">{site.terapevtka}</NextLink>
+              </ChakraLink>
+              , ki ima za delo z napravo {site.aparat} certifikat, ki ga izdaja{" "}
+              {site.certifikat.izdajatelj}, in licenco za zdravilsko dejavnost.
+            </Telo>
           </Stack>
         </Ovoj>
       </Sekcija>

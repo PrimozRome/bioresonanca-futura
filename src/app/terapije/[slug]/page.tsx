@@ -142,15 +142,14 @@ export default async function Terapija({ params }: Props) {
           <Stack gap="8">
             <Naslov raven="h2">Pogosta vprašanja — {t.naslov.toLowerCase()}</Naslov>
             <Faq vprasanja={vsaVprasanja} />
-            <Button
-              asChild
-              variant="outline"
-              colorPalette="hmelj"
-              borderRadius="polno"
-              alignSelf="flex-start"
-            >
-              <NextLink href="/pogosta-vprasanja">Vsa vprašanja</NextLink>
-            </Button>
+            <HStack gap="3" flexWrap="wrap">
+              <Button asChild variant="outline" colorPalette="hmelj" borderRadius="polno">
+                <NextLink href="/pogosta-vprasanja">Vsa vprašanja</NextLink>
+              </Button>
+              <Button asChild variant="outline" colorPalette="hmelj" borderRadius="polno">
+                <NextLink href="/o-terapevtki">Kdo izvaja obravnave</NextLink>
+              </Button>
+            </HStack>
           </Stack>
         </Ovoj>
       </Sekcija>

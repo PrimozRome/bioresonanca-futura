@@ -33,7 +33,19 @@ export const site = {
   terapevtkaIzobrazba: "srednja medicinska sestra",
   /** Leto, ko je začela delati z bioresonanco */
   terapevtkaOdLeta: 2012,
-  terapevtkaUsposabljanje: "Institut za bioresonanco in regulativno medicino",
+  terapevtkaUsposabljanje: "Inštitut za bioresonanco in regulativno medicino",
+  /**
+   * Certifikat za BICOM terapevta (prejet 8. 12. 2026). Izdaja se za
+   * posamezno leto, zato leto izpišemo — ob obnovi ga je treba posodobiti.
+   * Skena ne objavljamo: vsebuje podpisa dveh tretjih oseb.
+   */
+  certifikat: {
+    naziv: "Certifikat za BICOM terapevta",
+    izdajatelj: "Inštitut za bioresonanco in regulativno medicino",
+    leto: 2026,
+    evidencna: "83",
+    pooblastitelj: "Regumed — Regulative Medizintechnik GmbH",
+  },
 
   // --- Dovoljenje in licenca --- (odločba MZ RS, 23. 9. 2026)
   // Na strani objavimo samo številke. Skenirana odločba vsebuje datum
@@ -135,8 +147,12 @@ export const navigacija: NavPostavka[] = [
     podmeni: [
       { naslov: "Kaj je bioresonanca", pot: "/bioresonanca" },
       { naslov: "Pogosta vprašanja", pot: "/pogosta-vprasanja" },
-      { naslov: "O terapevtki", pot: "/o-terapevtki" },
     ],
+  },
+  {
+    naslov: "O terapevtki",
+    pot: "/o-terapevtki",
+    opis: "Kdo izvaja obravnave, izobrazba in licenca",
   },
   { naslov: "Kontakt", pot: "/kontakt" },
 ];

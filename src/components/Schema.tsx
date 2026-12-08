@@ -293,6 +293,12 @@ export function SchemaOseba() {
             credentialCategory: "license",
             recognizedBy: { "@type": "GovernmentOrganization", name: site.dovoljenje.izdajatelj },
           },
+          {
+            "@type": "EducationalOccupationalCredential",
+            name: `${site.certifikat.naziv} ${site.certifikat.leto}, evidenčna št. ${site.certifikat.evidencna}`,
+            credentialCategory: "certificate",
+            recognizedBy: { "@type": "Organization", name: site.certifikat.izdajatelj },
+          },
         ],
         knowsLanguage: ["sl"],
         knowsAbout: [

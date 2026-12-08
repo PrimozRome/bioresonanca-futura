@@ -101,6 +101,16 @@ export default function SalonZalec() {
                 Vranskega, pa tudi iz Laškega in Šentjurja.
               </Telo>
 
+              <Telo>
+                Obravnave izvaja{" "}
+                <ChakraLink asChild color="primarna">
+                  <NextLink href="/o-terapevtki">{site.terapevtka}</NextLink>
+                </ChakraLink>
+                , ki z bioresonanco dela od leta {site.terapevtkaOdLeta}. V
+                salonu poteka en termin naenkrat, tako da za pogovor ostane
+                čas.
+              </Telo>
+
               <Naslov raven="h2" mt="4">
                 Dostop in parkiranje
               </Naslov>
