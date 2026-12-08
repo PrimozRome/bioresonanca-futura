@@ -132,12 +132,13 @@ const config = defineConfig({
 
       sizes: {
         ovoj: { value: "1140px" },
-        // Glava je namenoma širša od vsebine. Navigacija s šestimi
-        // postavkami, telefonom in gumbom potrebuje več prostora, kot ga
-        // ima tekoče besedilo, logotip pa ob tem dobi zrak okoli sebe.
-        // Če bi logotip vizualno preveč zbežal levo od naslova pod njim,
-        // znižaj na 1240px ali nazaj na isto vrednost kot "ovoj".
-        glava: { value: "1280px" },
+        // Pasici nad vsebino — glava in drobtinice — sta namenoma širši od
+        // vsebine. Navigacija s šestimi postavkami, telefonom in gumbom
+        // potrebuje več prostora, kot ga ima tekoče besedilo, logotip pa ob
+        // tem dobi zrak okoli sebe. Stran ima zato dve levi liniji: pasice
+        // pri "pasica", vsebino pri "ovoj". Kdor to razveljavi, naj nastavi
+        // isto vrednost kot "ovoj" — ne samo na enem od obeh mest.
+        pasica: { value: "1280px" },
         ozko: { value: "780px" },
         // Največja udobna dolžina vrstice za tekoče besedilo
         besedilo: { value: "68ch" },
