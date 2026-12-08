@@ -1,6 +1,6 @@
 import { Link as ChakraLink, Stack } from "@chakra-ui/react";
 import type { Metadata } from "next";
-import { Drobtine, NaslovStrani, Todo } from "@/components/Deli";
+import { Drobtine, NaslovStrani } from "@/components/Deli";
 import { Naslov, Ovoj, Sekcija, Telo } from "@/components/Osnove";
 import { SchemaDrobtine } from "@/components/Schema";
 import { site } from "@/lib/site";
@@ -27,13 +27,6 @@ export default function Zasebnost() {
       <Sekcija ozja pt="0">
         <Ovoj>
           <Stack gap="4" maxW="760px">
-            <Todo>
-              Osnutek. Pred objavo naj besedilo pregleda oseba, pristojna za
-              varstvo podatkov, in se dopolni z dejanskim rokom hrambe
-              zdravstvene dokumentacije ter s seznamom uporabljenih obdelovalcev
-              (gostovanje, e-pošta, rezervacijski sistem, analitika).
-            </Todo>
-
             <Naslov raven="h2" mt="4">
               Upravljavec podatkov
             </Naslov>
