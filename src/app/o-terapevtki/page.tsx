@@ -139,13 +139,6 @@ export default function OTerapevtki() {
                   />
                 </Box>
               </Card.Root>
-
-              <Obvestilo naslov="Zakaj je predstavitev pomembna">
-                Štirje od petih primerljivih centrov v Sloveniji izpostavljajo
-                ime terapevta, izobrazbo in licenco Ministrstva za zdravje.
-                Tisti, ki tega nimajo, se za lokalne poizvedbe uvrščajo bistveno
-                slabše.
-              </Obvestilo>
             </Stack>
           </SimpleGrid>
         </Ovoj>
