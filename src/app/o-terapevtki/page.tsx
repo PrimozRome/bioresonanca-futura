@@ -10,7 +10,7 @@ import {
 } from "@chakra-ui/react";
 import type { Metadata } from "next";
 import NextLink from "next/link";
-import { Cta, Drobtine, NaslovStrani, Obvestilo } from "@/components/Deli";
+import { Cta, Drobtine, NaslovStrani } from "@/components/Deli";
 import { GlavaSekcije, Kljukice, Naslov, Ovoj, Sekcija, Telo } from "@/components/Osnove";
 import { SchemaDrobtine, SchemaOseba } from "@/components/Schema";
 import { site, terapevtkaPot } from "@/lib/site";
@@ -170,6 +170,17 @@ export default function OTerapevtki() {
                 />
                 <Oseba ime="Področje" vloga={site.dovoljenje.dejavnost} zadnja />
               </Box>
+
+              {/* Obseg licence, zapisan kot navaden pripis pod seznamom, ne
+                  kot opomba v okvirju. Stran na enem mestu izpisuje stevilki
+                  odločb Ministrstva za zdravje; brez te vrstice bi bralec
+                  lahko sklepal na zdravstveno pooblastilo, ki ga licenca za
+                  zdravilsko dejavnost ne daje. */}
+              <Text fontSize="0.9rem" color="tekstTiho" lineHeight="1.6" maxW="62ch">
+                Licenca in dovoljenje potrjujeta izpolnjevanje predpisanih
+                pogojev za bioresonančno metodo po Zakonu o zdravilstvu; ne
+                vključujeta postavljanja diagnoz ali zdravljenja bolezni.
+              </Text>
             </Stack>
 
             <Stack gap="5">
@@ -216,19 +227,6 @@ export default function OTerapevtki() {
               </Card.Root>
             </Stack>
           </SimpleGrid>
-
-          {/* Opomba se nanaša na oba stolpca, zato stoji pod mrežo in se
-              razteza čez celotno širino ovoja. Odmik je večji od razmika
-              znotraj stolpcev, da se loči od seznama dovoljenj nad njo. */}
-          <Box mt={{ base: "10", lg: "14" }}>
-            <Obvestilo naslov="Kaj to pomeni in česa ne">
-              Zdravilska dejavnost je v Sloveniji urejena z Zakonom o
-              zdravilstvu in je ločena od zdravstvene dejavnosti. Licenca
-              potrjuje, da terapevtka izpolnjuje predpisane pogoje za
-              bioresonančno metodo — ni pa dovoljenje za postavljanje diagnoz
-              ali za zdravljenje bolezni.
-            </Obvestilo>
-          </Box>
         </Ovoj>
       </Sekcija>
 
