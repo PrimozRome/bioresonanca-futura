@@ -281,41 +281,56 @@ export default function Domov() {
         </Ovoj>
       </Sekcija>
 
-      {/* ---------- Omejitve metode ---------- */}
+      {/* ---------- Metoda ----------
+           Naročnica je želela težišče na tem, KAJ metoda je, ne na tem, česa
+           ne zmore. Razdelek o omejitvah je zato zamenjan z razlago metode,
+           status, kontraindikacije in razmerje do predpisanega zdravljenja pa
+           so strnjeni v eno nepoudarjeno opombo. Obširna obravnava statusa
+           metode ostaja na /bioresonanca, kamor po tako informacijo pride
+           tisti, ki jo išče. Opombe ne odstranjujemo: gre za varnostni
+           podatek pred storitvijo na področju zdravja. */}
       <Sekcija>
         <Ovoj>
           <SimpleGrid columns={{ base: 1, md: 2 }} gap={{ base: "10", lg: "16" }} alignItems="start">
             <Stack gap="4">
-              <Oznaka>Status metode</Oznaka>
-              <Naslov raven="h2">Omejitve metode</Naslov>
+              <Oznaka>Metoda</Oznaka>
+              <Naslov raven="h2">Kaj je bioresonanca</Naslov>
               <Telo>
-                Bioresonanca ni del uradne medicine. Nima obsega kliničnih
-                dokazov, kakršnega imajo uveljavljene medicinske metode, in se
-                v Sloveniji izvaja kot zdravilska dejavnost po Zakonu o
-                zdravilstvu.
+                Izhodišče metode je zamisel, da vsaka snov v telesu oddaja
+                značilno elektromagnetno nihanje in da je telo mogoče s
+                spremenjenim signalom spodbuditi k odzivu. Metoda se je začela
+                razvijati v sedemdesetih letih prejšnjega stoletja v Nemčiji.
               </Telo>
               <Telo>
-                Rezultat testiranja zato ni medicinski izvid in ni diagnoza. Za
-                simptome, ki zahtevajo zdravstveno obravnavo, je pristojen
-                osebni zdravnik.
+                S prevodnimi elektrodami se zajame signal z obravnavanega dela
+                telesa. Naprava {site.aparat} ga glede na cilj obravnave
+                oslabi, okrepi ali obrne in vrne nazaj. Postopek je neboleč,
+                poteka brez vbodov in brez odvzema krvi.
               </Telo>
               <Telo>
-                Po uvodnem pogovoru in testiranju terapevtka presodi, ali je
-                obravnava za posamezno težavo smiselna, in to pove pred
-                dogovorom o nadaljnjih terminih.
+                Bioresonanca spada med komplementarne oziroma alternativne
+                metode. V Sloveniji je urejena z Zakonom o zdravilstvu;
+                terapevtka ima zanjo licenco in dovoljenje{" "}
+                {site.dovoljenje.izdajatelj}.
               </Telo>
+              <HStack gap="3" flexWrap="wrap" mt="2">
+                <Button asChild variant="outline" colorPalette="hmelj" borderRadius="polno">
+                  <NextLink href="/bioresonanca">Podrobneje o metodi</NextLink>
+                </Button>
+                <Button asChild variant="outline" colorPalette="hmelj" borderRadius="polno">
+                  <NextLink href="/o-terapevtki">Licenca in izobrazba</NextLink>
+                </Button>
+              </HStack>
             </Stack>
 
             {/* Poravnano z NASLOVOM, ne z nadnaslovom — enako kot pri korakih. */}
             <Stack gap="4" mt={ZAMIK_POD_NADNASLOV}>
-              <Obvestilo naslov="Kontraindikacije">
+              <Obvestilo naslov="Pred obravnavo">
                 Obravnave ne izvajamo med nosečnostjo, pri osebah s srčnim
                 spodbujevalnikom ali drugim vsajenim elektronskim pripomočkom
                 ter pri epilepsiji brez predhodnega posveta z zdravnikom.
-              </Obvestilo>
-              <Obvestilo naslov="Razmerje do predpisanega zdravljenja" vrsta="opozorilo">
-                Metoda ne nadomešča predpisanega zdravljenja. O morebitnih
-                spremembah terapije odloča zdravnik, ki jo je predpisal.
+                Rezultat testiranja ni medicinski izvid in ni diagnoza, metoda
+                pa ne nadomešča predpisanega zdravljenja.
               </Obvestilo>
             </Stack>
           </SimpleGrid>
