@@ -82,7 +82,7 @@ export default function SalonZalec() {
 
       <NaslovStrani
         naslov="Naš salon v središču Žalca"
-        uvod="Majhen prostor, en terapevt, en termin naenkrat. Brez čakalnice, polne ljudi, in brez občutka, da ste na tekočem traku."
+        uvod="Salon je na Šlandrovem trgu v starem jedru Žalca. Dvanajst minut vožnje iz Celja, dvajset iz Velenja."
       />
 
       <Sekcija ozja pt="0">
@@ -90,14 +90,13 @@ export default function SalonZalec() {
           <SimpleGrid columns={{ base: 1, md: 2 }} gap={{ base: "10", lg: "16" }} alignItems="start">
             <Stack gap="5">
               <Telo>
-                Salon je na Šlandrovem trgu, v starem jedru Žalca. Prostor je
-                urejen za eno obravnavo naenkrat, kar pomeni, da za vas ostane
-                čas za pogovor — in da vas nihče ne priganja.
+                Salon je na Šlandrovem trgu, v starem jedru Žalca. Obravnave
+                potekajo po predhodnem dogovoru.
               </Telo>
               <Telo>
                 Žalec leži v Savinjski dolini, dvanajst minut vožnje iz Celja in
-                dvajset iz Velenja. Prav zaradi te lege k nam prihajajo ljudje
-                iz celotne doline — iz Šempetra, Braslovč, Polzele, Prebolda in
+                dvajset iz Velenja. Zaradi te lege obiskovalci prihajajo iz
+                celotne doline — iz Šempetra, Braslovč, Polzele, Prebolda in
                 Vranskega, pa tudi iz Laškega in Šentjurja.
               </Telo>
 
@@ -106,9 +105,7 @@ export default function SalonZalec() {
                 <ChakraLink asChild color="primarna">
                   <NextLink href="/o-terapevtki">{site.terapevtka}</NextLink>
                 </ChakraLink>
-                , ki z bioresonanco dela od leta {site.terapevtkaOdLeta}. V
-                salonu poteka en termin naenkrat, tako da za pogovor ostane
-                čas.
+                , ki z bioresonanco dela od leta {site.terapevtkaOdLeta}.
               </Telo>
 
               <Naslov raven="h2" mt="4">
@@ -119,7 +116,7 @@ export default function SalonZalec() {
                   "Parkiranje je urejeno v neposredni bližini Šlandrovega trga.",
                   "Avtobusna postaja Žalec je nekaj minut hoje od salona.",
                   "Iz smeri avtoceste A1 izvoz Šempeter, nato dobre tri minute do središča Žalca.",
-                  "Če boste prvič in ne najdete vhoda, pokličite — pridem pred vrata.",
+                  "Ob prvem obisku je ob iskanju vhoda na voljo telefonska pomoč.",
                 ]}
               />
 
@@ -196,7 +193,7 @@ export default function SalonZalec() {
           <Stack gap="8">
             <GlavaSekcije
               oznaka="Oddaljenost"
-              naslov="Koliko časa vas loči od salona"
+              naslov="Oddaljenost iz okoliških krajev"
               uvod="Kraji so urejeni po oddaljenosti od Šlandrovega trga."
             />
             <MrezaLokacij brezPovezaveNa="Žalec" />
@@ -211,8 +208,8 @@ export default function SalonZalec() {
             <Stack gap="5">
               <GlavaSekcije oznaka="Naprava" naslov="BICOM Optima" />
               <Telo>
-                Obravnave izvajamo z napravo BICOM Optima nemškega proizvajalca
-                Regumed. Gre za eno najbolj razširjenih naprav te vrste v
+                Obravnave se izvajajo z napravo BICOM Optima nemškega
+                proizvajalca Regumed, eno razširjenejših naprav te vrste v
                 Evropi.
               </Telo>
               <Telo>
@@ -223,8 +220,8 @@ export default function SalonZalec() {
 
               <Obvestilo naslov="Kaj naprava ni">
                 BICOM ni diagnostična medicinska naprava. Rezultat meritve ni
-                izvid in ni diagnoza — je podatek o tem, kako se je vaše telo
-                odzvalo med testiranjem.
+                izvid in ni diagnoza, temveč zapis odzivov, izmerjenih med
+                testiranjem.
               </Obvestilo>
 
               <Button

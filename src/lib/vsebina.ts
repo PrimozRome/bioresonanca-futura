@@ -163,7 +163,7 @@ export const terapije: Terapija[] = [
       "Telesna odvisnost od nikotina v grobem popusti v enem tednu. Navada ostane dlje, zato je prvi teden odločilen.",
     ],
     opozorilo:
-      "Metoda ne more sprejeti odločitve namesto vas. Ljudje, ki pridejo, ker jih pošilja partner, praviloma ne uspejo. To povem vnaprej, ker je pošteno.",
+      "Metoda ne more sprejeti odločitve namesto kadilca. Obravnava pri osebah, ki pridejo na pobudo nekoga drugega, praviloma ni uspešna.",
     faq: [
       {
         vprasanje: "Ali zadostuje en sam obisk?",
@@ -178,7 +178,7 @@ export const terapije: Terapija[] = [
       {
         vprasanje: "Kaj pa, če v prvem tednu pokadim eno cigareto?",
         odgovor:
-          "V veliki večini primerov to pomeni vrnitev na staro. Povem vnaprej, ker je pošteno — prvih sedem dni odloča.",
+          "V veliki večini primerov to pomeni vrnitev na staro. Prvih sedem dni je odločilnih.",
       },
       {
         vprasanje: "Ali deluje, če me na obravnavo pošilja partner?",
@@ -743,16 +743,6 @@ export const faq: Vprasanje[] = [
       "Odvisno od težave. Pri akutnih stanjih pogosto zadostujeta dva do trije obiski. Pri dolgotrajnih težavah terapevtski načrt običajno obsega od šest do deset obravnav, razporejenih čez več tednov. Natančnejšo oceno dobite po prvem obisku.",
   },
   {
-    vprasanje: "Ali bioresonanca nadomesti obisk pri zdravniku?",
-    odgovor:
-      "Ne. Bioresonanca je dopolnilna metoda. Ne postavljamo medicinskih diagnoz, ne predpisujemo zdravil in vam nikoli ne bomo odsvetovali terapije, ki vam jo je predpisal zdravnik. Če jemljete zdravila, jih brez posveta z zdravnikom ne opuščajte.",
-  },
-  {
-    vprasanje: "Ali je metoda znanstveno dokazana?",
-    odgovor:
-      "Bioresonanca ni del uradne medicine in nima enakega obsega kliničnih dokazov kot konvencionalne metode. Obstajajo posamezne študije in veliko izkušenj iz prakse, vendar bi bilo nepošteno trditi, da gre za znanstveno potrjeno zdravljenje. Povemo vam, kaj lahko pričakujete, in kaj ne.",
-  },
-  {
     vprasanje: "Je primerna za otroke?",
     odgovor:
       "Da. Obravnava je neboleča, zato jo otroci običajno dobro sprejmejo. Otroci so med obravnavo vedno v spremstvu starša ali skrbnika. Za najmlajše prilagodimo trajanje.",
@@ -788,9 +778,19 @@ export const faq: Vprasanje[] = [
       "Salon je na Šlandrovem trgu v središču Žalca. Iz Celja je približno 12 minut vožnje, iz Velenja približno 20, iz Šempetra pet in iz Laškega dobrih dvajset. Parkiranje je urejeno v neposredni bližini.",
   },
   {
+    vprasanje: "Ali bioresonanca nadomesti obisk pri zdravniku?",
+    odgovor:
+      "Ne. Bioresonanca je dopolnilna metoda. Medicinskih diagnoz ne postavljamo in zdravil ne predpisujemo. Metoda ne nadomešča predpisanega zdravljenja; o morebitnih spremembah terapije odloča zdravnik, ki jo je predpisal.",
+  },
+  {
+    vprasanje: "Ali je metoda znanstveno dokazana?",
+    odgovor:
+      "Bioresonanca ni del uradne medicine in nima obsega kliničnih dokazov, kakršnega imajo konvencionalne metode. Obstajajo posamezne študije in izkušnje iz prakse; za znanstveno potrjeno zdravljenje metoda ne velja.",
+  },
+  {
     vprasanje: "Kaj če se ne morem udeležiti termina?",
     odgovor:
-      "Prosimo, javite se vsaj en delovni dan prej. Termin bomo z veseljem prestavili, hkrati pa ga lahko ponudimo nekomu drugemu.",
+      "Odpoved sporočite vsaj en delovni dan prej. Termin prestavimo, sproščenega pa lahko ponudimo drugemu.",
   },
 ];
 
@@ -798,24 +798,24 @@ export const faq: Vprasanje[] = [
 
 export const kajNi = [
   {
-    naslov: "Ni medicinska diagnoza",
+    naslov: "Rezultat testiranja",
     besedilo:
-      "Rezultat testiranja ni izvid in ni diagnoza. Je podatek o tem, kako se je vaše telo odzvalo med meritvijo.",
+      "Rezultat testiranja ni laboratorijski izvid in ni medicinska diagnoza. Gre za zapis odzivov, izmerjenih med meritvijo.",
   },
   {
-    naslov: "Ni nadomestilo za zdravnika",
+    naslov: "Razmerje do zdravstvene obravnave",
     besedilo:
-      "Če imate simptome, ki vas skrbijo, je prvi naslov osebni zdravnik. Bioresonanca stoji ob strani, ne namesto.",
+      "Bioresonanca je dopolnilna metoda. Za simptome, ki zahtevajo zdravstveno obravnavo, je pristojen osebni zdravnik.",
   },
   {
-    naslov: "Ni zagotovilo za rezultat",
+    naslov: "Pričakovani učinek",
     besedilo:
-      "Nekaterim ljudem pomaga hitro, drugim manj ali nič. Kdor vam obljublja zagotovljen uspeh, vam ne govori resnice.",
+      "Učinek je individualen: pri nekaterih je hiter, pri drugih manjši ali ga ni. Zagotovila za rezultat metoda ne daje.",
   },
   {
-    naslov: "Ni razlog za opustitev zdravil",
+    naslov: "Predpisano zdravljenje",
     besedilo:
-      "Predpisane terapije nikoli ne opuščajte na svojo roko in nikoli na podlagi tega, kar ste izvedeli pri nas.",
+      "Predpisane terapije ne opuščajte samoiniciativno. O morebitnih spremembah odloča zdravnik, ki jo je predpisal.",
   },
 ];
 
@@ -969,7 +969,7 @@ export const clanki: Clanek[] = [
         naslov: "Prvih sedem dni",
         besedilo: [
           "Telesna odvisnost od nikotina v grobem popusti v enem tednu. Navada pa ostane dlje. Zato dobite navodila, kako v teh dneh ravnati: kaj piti, katere situacije prvi teden obiti in kaj narediti, ko pride želja.",
-          "Kdor v tem obdobju pokadi eno samo cigareto, se v veliki večini primerov vrne na staro. To povem vnaprej, ker je pošteno.",
+          "Kdor v tem obdobju pokadi eno samo cigareto, se v veliki večini primerov vrne na staro.",
         ],
       },
       {

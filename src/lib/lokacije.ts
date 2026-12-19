@@ -126,7 +126,7 @@ export const lokalneStrani: Lokacija[] = [
       {
         vprasanje: "Ali se splača voziti v Žalec, če je v Celju več ponudnikov?",
         odgovor:
-          "Odločite se po tem, kar vam ustreza. Pri nas dobite termin zase — en obisk naenkrat, brez prekrivanja — in ceno poveva po telefonu, preden se dogovorimo za termin.",
+          "Obravnave potekajo po individualnem dogovoru, cena pa je znana pred dogovorom o terminu. Izbira ponudnika je odvisna od tega, kaj vam bolj ustreza.",
       },
       {
         vprasanje: "Ali lahko pripeljem otroka po šoli?",

@@ -140,12 +140,12 @@ export default function LokalnaStran({ l }: { l: Lokacija }) {
         <Ovoj>
           <SimpleGrid columns={{ base: 1, md: 2 }} gap={{ base: "10", lg: "16" }} alignItems="start">
             <Stack gap="4">
-              <GlavaSekcije oznaka="Zakaj pridejo" naslov={`Najpogostejši razlogi ${l.izKraja}`} />
+              <GlavaSekcije oznaka="Področja obravnave" naslov={`Najpogostejši razlogi ${l.izKraja}`} />
               <Telo>
                 To so težave, s katerimi k nam najpogosteje prihajajo obiskovalci{" "}
-                {l.izKraja} in okolice. Seznam ni omejitev — če vaše težave ni
-                med njimi, pokličite in v nekaj minutah bova ugotovila, ali je
-                obisk smiseln.
+                {l.izKraja} in okolice. Seznam ni izključujoč; če vaše težave
+                ni med njimi, pokličite in po kratkem pogovoru boste izvedeli,
+                ali je obravnava smiselna.
               </Telo>
             </Stack>
             <Kljukice postavke={[...l.razlogi]} />
@@ -193,7 +193,7 @@ export default function LokalnaStran({ l }: { l: Lokacija }) {
           <Stack gap="8">
             <Naslov raven="h2">Vprašanja obiskovalcev {l.izKraja}</Naslov>
             <Faq vprasanja={[...l.faq]} />
-            <Obvestilo naslov="Bioresonanca je dopolnilna metoda" vrsta="opozorilo">
+            <Obvestilo naslov="Bioresonanca je dopolnilna metoda">
               Obravnava ne nadomešča obiska pri zdravniku, ne predstavlja
               medicinske diagnoze in ni razlog za opustitev predpisane terapije.
             </Obvestilo>

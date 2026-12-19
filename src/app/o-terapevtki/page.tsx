@@ -103,7 +103,7 @@ export default function OTerapevtki() {
       <NaslovStrani
         oznaka="Kdo vas bo obravnaval"
         naslov={site.terapevtka}
-        uvod="Pri izbiri terapevta je prav, da veste, kdo je oseba na drugi strani mize — kakšna je njena izobrazba, kje se je usposabljala in koliko časa to počne."
+        uvod="Izobrazba, usposabljanje in dovoljenja terapevtke, ki izvaja obravnave v centru Futura."
       />
 
       <Sekcija ozja pt="0">
@@ -115,18 +115,16 @@ export default function OTerapevtki() {
                 <Text as="strong" color="tekst">
                   {site.terapevtka}
                 </Text>
-                , ki dela z napravo {site.aparat}. Pri delu ji pomaga{" "}
+                 z napravo {site.aparat}. Za naročanje in sprejem skrbi{" "}
                 <Text as="strong" color="tekst">
                   {site.asistentka}
                 </Text>
-                , ki skrbi za naročanje in za to, da vas ob prihodu nekdo
-                pričaka.
+                .
               </Telo>
               <Telo>
-                Delo poteka po individualnem dogovoru, en termin naenkrat. To
-                pomeni, da za vsakega obiskovalca ostane čas za pogovor — in da
-                se načrt obravnav sestavi posebej za vas, ne po vnaprej
-                pripravljenem paketu.
+                Obravnave potekajo po individualnem dogovoru. Načrt obravnav se
+                sestavi za vsak primer posebej, na podlagi uvodnega pogovora in
+                testiranja.
               </Telo>
 
               <Naslov raven="h2" mt="4">
@@ -241,15 +239,15 @@ export default function OTerapevtki() {
       <Sekcija mirna>
         <Ovoj>
           <Stack gap="4" maxW="760px">
-            <GlavaSekcije naslov="Kako delamo" />
+            <GlavaSekcije naslov="Način dela" />
             <Kljukice
               postavke={[
-                "En termin naenkrat — brez prekrivanja obravnav.",
-                "Prvi obisk se vedno začne s pogovorom, ne z napravo.",
-                "Če presodimo, da obravnava za vašo težavo ni smiselna, vam to povemo — tudi če to pomeni, da ne pridete.",
-                "Prehranskih dopolnil ne prodajamo. Če kaj priporočimo, kupite kjer želite.",
-                "Nikoli vam ne bomo odsvetovali terapije, ki vam jo je predpisal zdravnik.",
-                "Ceno poveva po telefonu, preden se dogovorimo za termin — brez presenečenj ob odhodu.",
+                "Prvi obisk se začne s pogovorom in anamnezo, ne z napravo.",
+                "Načrt obravnav nastane na podlagi uvodnega testiranja.",
+                "Če obravnava za posamezno težavo ni smiselna, to povemo pred dogovorom o terminu.",
+                "Prehranskih dopolnil ne prodajamo.",
+                "Predpisanega zdravljenja ne odsvetujemo.",
+                "Cena obravnave je znana pred dogovorom o terminu.",
               ]}
             />
             <HStack gap="3" flexWrap="wrap" mt="2">

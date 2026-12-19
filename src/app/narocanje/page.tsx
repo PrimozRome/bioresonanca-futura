@@ -32,7 +32,7 @@ export default function Narocanje() {
       <NaslovStrani
         oznaka="Rezervacija termina"
         naslov="Naročite se na obravnavo"
-        uvod="Naročanje poteka po telefonu ali e-pošti. Prvi obisk traja 90 minut, nadaljnje obravnave uro."
+        uvod="Naročanje poteka po telefonu ali e-pošti. Prvi obisk traja 90 minut, nadaljnje obravnave 60 minut."
       />
 
       <Sekcija ozja pt="0">
@@ -70,7 +70,7 @@ export default function Narocanje() {
                   {
                     naslov: "Povejte, kaj vas teži",
                     besedilo:
-                      "V nekaj minutah ugotoviva, ali je obisk pri nas za vašo težavo sploh smiseln. Če ni, vam to povem.",
+                      "V kratkem pogovoru ugotovimo, ali je obravnava za vašo težavo smiselna, in se dogovorimo za termin.",
                   },
                   {
                     naslov: "Dogovoriva se za termin",

@@ -32,7 +32,7 @@ export default function Cenik() {
       <NaslovStrani
         oznaka="Cene in trajanje"
         naslov="Cenik bioresonance"
-        uvod="Cene obravnav v našem salonu v Žalcu. Pri vsaki postavki piše, kaj vključuje in koliko traja — da veste, za kaj plačate, preden pridete."
+        uvod="Cene obravnav v salonu v Žalcu. Pri vsaki postavki sta navedena vsebina obravnave in njeno trajanje."
       />
 
       <Sekcija ozja pt="0">
@@ -166,20 +166,20 @@ export default function Cenik() {
         <Ovoj>
           <SimpleGrid columns={{ base: 1, md: 2 }} gap={{ base: "10", lg: "16" }} alignItems="start">
             <Stack gap="4">
-              <GlavaSekcije oznaka="Dobro je vedeti" naslov="Kaj je v ceni in kaj ne" />
+              <GlavaSekcije oznaka="Vsebina cene" naslov="Kaj je v ceni in kaj ne" />
               <Telo>
                 Prvi obisk vključuje pogovor in anamnezo, neboleče testiranje,
-                prvo terapijo in pisna priporočila. Ni skritih doplačil za izvid
-                ali za razlago rezultatov.
+                prvo terapijo in pisna priporočila. Doplačil za izvid ali za
+                razlago rezultatov ni.
               </Telo>
               <Telo>
-                Prehranska dopolnila, če jih priporočimo, niso vključena v ceno
-                in jih ne prodajamo. Kupite jih, kjer želite, ali pa sploh ne.
+                Prehranska dopolnila niso vključena v ceno in jih ne
+                prodajamo; nabava je prepuščena obiskovalcu.
               </Telo>
             </Stack>
 
             <Stack gap="4">
-              <Obvestilo naslov="Samoplačniška storitev" vrsta="opozorilo">
+              <Obvestilo naslov="Samoplačniška storitev">
                 Obravnave niso krite iz obveznega ali dopolnilnega zdravstvenega
                 zavarovanja. Računa pri zavarovalnici ni mogoče uveljavljati.
               </Obvestilo>
@@ -191,9 +191,8 @@ export default function Cenik() {
                 Dobite ga v salonu ali po dogovoru po telefonu.
               </Obvestilo>
               <Obvestilo naslov="Odpoved termina">
-                Če se termina ne morete udeležiti, se javite vsaj en delovni dan
-                prej. Termin bomo z veseljem prestavili, hkrati pa ga lahko
-                ponudimo nekomu drugemu.
+                Odpoved sporočite vsaj en delovni dan prej. Termin prestavimo,
+                sproščenega pa lahko ponudimo drugemu.
               </Obvestilo>
             </Stack>
           </SimpleGrid>
@@ -207,13 +206,13 @@ export default function Cenik() {
             <Telo>
               Pri akutnih stanjih pogosto zadostujeta dva do trije obiski. Pri
               dolgotrajnih težavah načrt običajno obsega šest do deset obravnav,
-              razporejenih čez več tednov. Natančnejšo oceno — in oceno skupnega
-              stroška — dobite po prvem obisku, ne prej.
+              razporejenih čez več tednov. Oceno števila obravnav in skupnega
+              stroška dobite po prvem obisku.
             </Telo>
             <Telo>
-              Paketa sta namenjena prav temu: če se že po prvem obisku ve, da bo
-              obravnav več, je vnaprejšnje plačilo nekoliko ugodnejše. Ni pa
-              pogoj — obravnave lahko plačujete tudi sproti.
+              Paketa sta namenjena temu primeru: pri večjem številu obravnav je
+              vnaprejšnje plačilo ugodnejše. Plačilo posamezne obravnave sproti
+              je prav tako mogoče.
             </Telo>
             <HStack gap="3" flexWrap="wrap" mt="2">
               <Button asChild variant="outline" colorPalette="hmelj" borderRadius="polno">
@@ -230,8 +229,8 @@ export default function Cenik() {
       <Sekcija ozja>
         <Ovoj>
           <Cta
-            naslov="Ceno povemo, preden se dogovorimo za termin"
-            besedilo="Pokličite in povejte, kaj vas teži. Povem vam, koliko bo stalo in ali je obisk sploh smiseln."
+            naslov="Naročanje na obravnavo"
+            besedilo="Pokličite in opišite težavo. Povedali vam bomo ceno in predvideno trajanje obravnave ter ali je ta za vaš primer smiselna."
           />
         </Ovoj>
       </Sekcija>

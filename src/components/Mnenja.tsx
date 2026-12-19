@@ -32,7 +32,7 @@ export default function Mnenja({ mirna = true }: { mirna?: boolean }) {
           <GlavaSekcije
             oznaka="Mnenja"
             naslov="Kaj pravijo obiskovalci"
-            uvod="Mnenja so prepisana z našega profila na Googlu, kjer so javno objavljena in jih lahko preverite. Nismo jih urejali ne izbirali po ugodnosti."
+            uvod="Mnenja so prepisana z javnega profila na Googlu, kjer so dostopna v izvirniku."
           />
 
           <SimpleGrid columns={{ base: 1, md: 3 }} gap="5" alignItems="stretch">

@@ -21,7 +21,7 @@ export default function PogostaVprasanja() {
       <NaslovStrani
         oznaka="Odgovori"
         naslov="Pogosta vprašanja"
-        uvod="Vprašanja, ki jih slišimo najpogosteje — z odgovori, ki ne obljubljajo več, kot je res."
+        uvod="Najpogostejša vprašanja o poteku obravnave, trajanju, ceni in omejitvah metode."
       />
 
       <Sekcija ozja pt="0">
@@ -37,8 +37,8 @@ export default function PogostaVprasanja() {
           <Stack gap="4" maxW="820px">
             <Naslov raven="h2">Vprašanja ni na seznamu?</Naslov>
             <Telo>
-              Pokličite ali pišite. Na vprašanja odgovorimo tudi, če se na koncu
-              izkaže, da obravnava za vas ni prava pot.
+              Pokličite ali pišite po e-pošti. Odgovor dobite tudi v primeru,
+              ko se izkaže, da obravnava za vaš primer ni smiselna.
             </Telo>
             <HStack gap="3" flexWrap="wrap" mt="2">
               <Button asChild variant="outline" colorPalette="hmelj" borderRadius="polno">

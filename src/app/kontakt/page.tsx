@@ -68,8 +68,8 @@ export default function Kontakt() {
       <Drobtine pot={[{ naslov: "Kontakt" }]} />
 
       <NaslovStrani
-        naslov="Kontaktirajte nas"
-        uvod="Najhitreje je po telefonu. Če se ne oglasimo, smo sredi obravnave — pustite sporočilo ali pišite in vas pokličemo nazaj."
+        naslov="Kontakt in odpiralni čas"
+        uvod="Najhitrejša pot je telefon. Med obravnavo klica ni mogoče sprejeti; pustite sporočilo ali pišite po e-pošti in pokličemo nazaj."
       />
 
       <Sekcija ozja pt="0">

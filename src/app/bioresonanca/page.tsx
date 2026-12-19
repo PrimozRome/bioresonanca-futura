@@ -1,7 +1,7 @@
 import { HStack, Link as ChakraLink, SimpleGrid, Stack, Text } from "@chakra-ui/react";
 import type { Metadata } from "next";
 import NextLink from "next/link";
-import { Cta, Drobtine, Kartica, NaslovStrani, Obvestilo, Znacka } from "@/components/Deli";
+import { Cta, Drobtine, Kartica, NaslovStrani, Znacka } from "@/components/Deli";
 import { GlavaSekcije, Naslov, Ovoj, Sekcija, Telo } from "@/components/Osnove";
 import { SchemaDrobtine } from "@/components/Schema";
 import { site } from "@/lib/site";
@@ -31,18 +31,17 @@ export default function Bioresonanca() {
           <Stack gap="4" maxW="ozko">
             <Telo>
               Izhodišče metode je zamisel, da vsaka snov v telesu — tudi tista,
-              ki ga obremenjuje — oddaja značilno nihanje, in da lahko s
-              spremenjenim signalom telo spodbudimo k odzivu. Metoda se je
-              začela razvijati v sedemdesetih letih prejšnjega stoletja v
-              Nemčiji.
+              ki ga obremenjuje — oddaja značilno nihanje in da spremenjen
+              signal telo spodbudi k odzivu. Metoda se je začela razvijati v
+              sedemdesetih letih prejšnjega stoletja v Nemčiji.
             </Telo>
 
             <Naslov raven="h2" mt="6">
               Kaj naprava dejansko počne
             </Naslov>
             <Telo>
-              S prevodnimi elektrodami se zajame signal z dela telesa, ki ga
-              obravnavamo. Signal potuje po kablu v napravo, ki ga glede na cilj
+              S prevodnimi elektrodami se zajame signal z obravnavanega dela
+              telesa. Signal potuje po kablu v napravo, ki ga glede na cilj
               obravnave oslabi, okrepi ali obrne. Elektromagnetni separator
               lahko iz signala izloči posamezne dele.
             </Telo>
@@ -57,15 +56,14 @@ export default function Bioresonanca() {
               Kaj se meri pri testiranju
             </Naslov>
             <Telo>
-              Pri testiranju terapevt s posebnim postopkom preverja, kako se
-              telo odzove na različne vzorce — na primer na posamezna živila,
-              alergene ali obremenitve iz okolja. Iz teh odzivov nastane slika,
-              na podlagi katere se sestavi načrt obravnav.
+              Pri testiranju se preverja, kako se telo odzove na različne
+              vzorce — na primer na posamezna živila, alergene ali obremenitve
+              iz okolja. Iz teh odzivov nastane slika, na podlagi katere se
+              sestavi načrt obravnav.
             </Telo>
             <Telo>
-              Pomembno je razumeti, kaj ta slika je in kaj ni: je zapis odzivov,
-              izmerjenih med obravnavo. Ni laboratorijski izvid in ni medicinska
-              diagnoza.
+              Gre za zapis odzivov, izmerjenih med obravnavo. Ni laboratorijski
+              izvid in ni medicinska diagnoza.
             </Telo>
           </Stack>
         </Ovoj>
@@ -75,9 +73,9 @@ export default function Bioresonanca() {
         <Ovoj>
           <Stack gap="8">
             <GlavaSekcije
-              oznaka="Pošteno"
-              naslov="Kar je treba povedati naravnost"
-              uvod="Bioresonanca ni del uradne medicine in nima obsega kliničnih dokazov, kakršnega imajo uveljavljene metode. Obstajajo posamezne študije in veliko izkušenj iz prakse, vendar bi bilo nepošteno trditi, da gre za znanstveno potrjeno zdravljenje."
+              oznaka="Status metode"
+              naslov="Obseg in omejitve metode"
+              uvod="Bioresonanca ni del uradne medicine in nima obsega kliničnih dokazov, kakršnega imajo uveljavljene medicinske metode. Obstajajo posamezne študije in izkušnje iz prakse; za znanstveno potrjeno zdravljenje metoda ne velja."
             />
             <SimpleGrid columns={{ base: 1, sm: 2, lg: 4 }} gap="5">
               {kajNi.map((k) => (
@@ -91,11 +89,6 @@ export default function Bioresonanca() {
                 </Kartica>
               ))}
             </SimpleGrid>
-            <Obvestilo naslov="Zakaj to pišemo na svojo stran">
-              Ker bi radi, da veste, kam prihajate. Če boste imeli po prvem
-              pogovoru občutek, da za vašo težavo ta pot ni prava, vam bomo to
-              povedali sami — in vam po potrebi predlagali, na koga se obrniti.
-            </Obvestilo>
             <Telo>
               Metodo pri nas izvaja{" "}
               <ChakraLink asChild color="primarna">
@@ -114,7 +107,7 @@ export default function Bioresonanca() {
             <GlavaSekcije
               oznaka="Članki"
               naslov="Preberite več"
-              uvod="Podrobneje o posameznih temah — brez žargona in brez obljub."
+              uvod="Podrobneje o posameznih temah."
             />
             <SimpleGrid columns={{ base: 1, md: 2 }} gap="5">
               {clanki.map((c) => (

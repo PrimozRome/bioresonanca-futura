@@ -27,9 +27,9 @@ import {
 } from "@/lib/vsebina";
 
 export const metadata: Metadata = {
-  title: "Terapije — pri katerih težavah bioresonanca pomaga",
+  title: "Terapije — področja bioresonančne obravnave",
   description:
-    "Področja bioresonančne obravnave v Žalcu: alergije, intolerance na hrano, odvajanje od kajenja, otroci, utrujenost, migrene. Neboleče in brez vbodov.",
+    "Področja bioresonančne obravnave v Žalcu: alergije, intolerance na hrano, odvajanje od kajenja, otroci, utrujenost, migrene. Neinvazivno, brez vbodov.",
   alternates: { canonical: "/terapije/" },
 };
 
@@ -69,9 +69,9 @@ export default function Terapije() {
       <Drobtine pot={[{ naslov: "Terapije" }]} />
 
       <NaslovStrani
-        oznaka="Področja obravnave"
-        naslov="Pri katerih težavah pomagamo"
-        uvod="Bioresonanca ni namenjena eni sami težavi. Spodaj so področja, zaradi katerih ljudje najpogosteje pridejo — vsako s svojim opisom, potekom in poštenim opozorilom, kdaj je pravi naslov zdravnik."
+        oznaka="Terapije"
+        naslov="Področja bioresonančne obravnave"
+        uvod="Spodaj so področja, zaradi katerih obiskovalci najpogosteje pridejo. Vsako ima svoj opis, potek obravnave in navedbo, kdaj je pristojen zdravnik."
       />
 
       <Sekcija ozja pt="0">
@@ -105,7 +105,7 @@ export default function Terapije() {
             <GlavaSekcije
               oznaka="Poleg naštetega"
               naslov="Obravnavamo tudi"
-              uvod="Ta področja nimajo svoje podstrani, so pa del rednega dela. Če vaše težave ni na seznamu, pokličite — v nekaj minutah bova ugotovila, ali je obisk sploh smiseln."
+              uvod="Ta področja nimajo svoje podstrani, so pa del rednega dela. Če vaše težave ni na seznamu, pokličite; po kratkem pogovoru boste izvedeli, ali je obravnava smiselna."
             />
             <SimpleGrid
               columns={{ base: 1, md: 2, lg: 3 }}
@@ -136,7 +136,7 @@ export default function Terapije() {
               alignItems="start"
             >
               <Stack gap="4">
-                <GlavaSekcije oznaka="Pošteno" naslov={neprevzemamo.naslov} />
+                <GlavaSekcije oznaka="Omejitve" naslov={neprevzemamo.naslov} />
                 <Telo>{neprevzemamo.pojasnilo}</Telo>
               </Stack>
               <Stack
@@ -169,14 +169,13 @@ export default function Terapije() {
             <Stack gap="4">
               <Naslov raven="h2">Kako izbrati, kje začeti</Naslov>
               <Telo>
-                Če imate več težav hkrati, se ne odločajte vnaprej. Prvi obisk
-                se vedno začne s pogovorom in testiranjem — šele iz tega nastane
-                načrt obravnav.
+                Pri več hkratnih težavah izbira področja vnaprej ni potrebna.
+                Prvi obisk se začne s pogovorom in testiranjem; načrt obravnav
+                nastane šele na podlagi ugotovitev.
               </Telo>
               <Telo>
-                Prinesite izvide, ki jih imate, tudi tiste, ki se vam zdijo
-                nepomembni. Pogosto se prav iz njih pokaže, kje je smiselno
-                začeti.
+                S seboj prinesite zdravniške izvide, ki jih imate, tudi starejše
+                — pogosto so izhodišče za odločitev, kje začeti.
               </Telo>
               <HStack gap="3" flexWrap="wrap" mt="2">
                 {/* Povezava na potek obiska je zdaj na vrhu strani, zato tu
