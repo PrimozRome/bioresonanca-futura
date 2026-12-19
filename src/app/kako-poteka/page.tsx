@@ -1,7 +1,7 @@
 import { Button, Link as ChakraLink, SimpleGrid, Stack, Text } from "@chakra-ui/react";
 import type { Metadata } from "next";
 import NextLink from "next/link";
-import { Cta, Drobtine, Faq, Kartica, NaslovStrani, Obvestilo } from "@/components/Deli";
+import { Cta, Drobtine, Faq, NaslovStrani, Obvestilo } from "@/components/Deli";
 import {
   GlavaSekcije,
   Kljukice,
@@ -12,7 +12,7 @@ import {
 } from "@/components/Osnove";
 import { SchemaDrobtine, SchemaFaq } from "@/components/Schema";
 import { site } from "@/lib/site";
-import { faq, kajNi, koraki, poTerapiji, pripravaNaObisk } from "@/lib/vsebina";
+import { faq, koraki, poTerapiji, pripravaNaObisk } from "@/lib/vsebina";
 
 export const metadata: Metadata = {
   title: "Kako poteka obisk — korak za korakom",
@@ -39,7 +39,7 @@ export default function KakoPoteka() {
       <NaslovStrani
         oznaka="Prvi obisk"
         naslov="Kako poteka obravnava"
-        uvod="Prvi obisk traja od ene do poldrugo uro. Spodaj je zapisano natanko to, kar se bo zgodilo — brez presenečenj."
+        uvod="Prvi obisk traja 90 minut. V nadaljevanju je potek obravnave opisan po korakih."
       />
 
       <Sekcija ozja pt="0">
@@ -73,38 +73,28 @@ export default function KakoPoteka() {
         </Ovoj>
       </Sekcija>
 
-      <Sekcija>
-        <Ovoj>
-          <Stack gap="8">
-            <GlavaSekcije
-              oznaka="Odkrito"
-              naslov="Česa bioresonanca ne more"
-              uvod="To piše na naši strani, ker bi radi, da veste, kam prihajate. Kdor vam obljublja zagotovljen rezultat, vam ne govori resnice."
-            />
-            <SimpleGrid columns={{ base: 1, sm: 2, lg: 4 }} gap="5">
-              {kajNi.map((k) => (
-                <Kartica key={k.naslov}>
-                  <Naslov raven="h3" fontSize="1.12rem">
-                    {k.naslov}
-                  </Naslov>
-                  <Text fontSize="0.95rem" color="tekstMehko" lineHeight="1.55">
-                    {k.besedilo}
-                  </Text>
-                </Kartica>
-              ))}
-            </SimpleGrid>
-          </Stack>
-        </Ovoj>
-      </Sekcija>
-
+      {/* Razdelek o omejitvah metode je bil tu podvojen z /bioresonanca in
+          vsebinsko ni sodil na stran o poteku obiska. Ostaja na strani o
+          metodi, tu je nanjo le povezava. Kontraindikacije ostajajo: stran o
+          poteku obiska je mesto, kjer jih obiskovalec pred naročilom
+          potrebuje. */}
       <Sekcija ozja>
         <Ovoj>
-          <Obvestilo naslov="Kdaj obravnave ne izvajamo" vrsta="opozorilo">
-            Med nosečnostjo, pri osebah s srčnim spodbujevalnikom ali drugim
-            vsajenim elektronskim pripomočkom ter pri epilepsiji brez
-            predhodnega posveta z zdravnikom. Če za katero od teh veste, nam
-            povejte že ob naročanju.
-          </Obvestilo>
+          <Stack gap="4" maxW="760px">
+            <Obvestilo naslov="Kontraindikacije">
+              Obravnave ne izvajamo med nosečnostjo, pri osebah s srčnim
+              spodbujevalnikom ali drugim vsajenim elektronskim pripomočkom ter
+              pri epilepsiji brez predhodnega posveta z zdravnikom. Na navedeno
+              nas opozorite že ob naročanju.
+            </Obvestilo>
+            <Text fontSize="0.95rem" color="tekstMehko" lineHeight="1.6">
+              Obseg metode in njene omejitve so opisani na strani{" "}
+              <ChakraLink asChild color="primarna">
+                <NextLink href="/bioresonanca">Kaj je bioresonanca</NextLink>
+              </ChakraLink>
+              .
+            </Text>
+          </Stack>
         </Ovoj>
       </Sekcija>
 
