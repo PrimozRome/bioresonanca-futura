@@ -237,8 +237,8 @@ export default function OTerapevtki() {
           <Stack gap="8" maxW="760px">
             <GlavaSekcije
               oznaka="Od leta 2003 do danes"
-              naslov="Strokovna pot"
-              uvod="Izobrazba, delovne izkušnje in pridobljene licence po letnicah. Zdravstvena izobrazba je navedena zaradi preglednosti — obravnava v centru Futura je zdravilska in ne zdravstvena dejavnost."
+              naslov="Moja strokovna pot"
+              uvod={`Z bioresonanco delam od leta ${site.terapevtkaOdLeta}, lasten center vodim od ${site.terapevtkaCenterOdLeta}. Pred tem sem se izobraževala in delala v zdravstvu. Spodaj so po letnicah zbrani izobrazba, delovne izkušnje ter pridobljene licence in certifikati.`}
             />
             <Stack gap="0">
               {terapevtkaPot.map((m, i) => (
