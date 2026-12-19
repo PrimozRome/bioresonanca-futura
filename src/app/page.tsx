@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     absolute: "Bioresonanca Celje, Velenje in Žalec | Bioresonanca Futura",
   },
   description:
-    "Bioresonančne obravnave z napravo BICOM Optima v Žalcu — 12 minut iz Celja, 20 iz Velenja. Alergije, intolerance na hrano, odvajanje od kajenja. Brez vbodov.",
+    "Bioresonančne obravnave z napravo BICOM Optima v Žalcu — 12 minut iz Celja, 20 iz Velenja. Preobčutljivosti, intolerance na hrano, odvajanje od kajenja. Neinvazivna metoda.",
   alternates: { canonical: "/" },
 };
 
@@ -120,14 +120,14 @@ export default function Domov() {
             <Stack gap="6">
               <Naslov raven="h1">Bioresonanca v Savinjski dolini</Naslov>
               <Uvod>
-                Neboleča obravnava z napravo {site.aparat}, ki išče obremenitve,
-                zaradi katerih se telo ne umiri samo. Brez vbodov, brez odvzema
-                krvi in brez obljub, ki jih ne moremo izpolniti.
+                Neinvazivna obravnava z napravo {site.aparat}, brez vbodov in
+                brez odvzema krvi. Metoda se uporablja pri preobčutljivostih,
+                prebavnih težavah in odvajanju od kajenja.
               </Uvod>
               <HStack gap="2" flexWrap="wrap" css={{ "& > *": { px: "2.5", fontSize: "0.72rem" } }}>
-                <Znacka>Brez vbodov</Znacka>
+                <Znacka>Neinvazivno</Znacka>
                 <Znacka>Brez odvzema krvi</Znacka>
-                <Znacka vrsta="voda">Izkušnje od {site.terapevtkaOdLeta}</Znacka>
+                <Znacka vrsta="voda">V praksi od {site.terapevtkaOdLeta}</Znacka>
                 <Znacka vrsta="nevtralna">{site.aparat}</Znacka>
               </HStack>
               <HStack gap="3" flexWrap="wrap">
@@ -149,7 +149,7 @@ export default function Domov() {
 
             <Card.Root as="aside" layerStyle="panel" p={{ base: "6", md: "8" }} gap="4">
               <Naslov raven="h2" fontSize="1.25rem">
-                Kje nas najdete
+                Salon in kontakt
               </Naslov>
               <Box>
                 <Podatek
@@ -200,9 +200,9 @@ export default function Domov() {
         <Ovoj>
           <Stack gap="8">
             <GlavaSekcije
-              oznaka="Pri čem pomagamo"
+              oznaka="Področja obravnave"
               naslov="Najpogostejši razlogi za obisk"
-              uvod="Vsaka obravnava se začne s pogovorom in testiranjem. Šele nato se odločimo, ali in kako nadaljevati."
+              uvod="Vsaka obravnava se začne s pogovorom in testiranjem; nadaljnji potek se določi šele na podlagi ugotovitev."
             />
 
             <SimpleGrid columns={{ base: 1, sm: 2, lg: 3 }} gap="5">
@@ -251,7 +251,7 @@ export default function Domov() {
               <GlavaSekcije
                 oznaka="Prvi obisk"
                 naslov="Kako poteka obravnava"
-                uvod="Prvi obisk traja od ene do poldrugo uro. Ni vam treba ničesar posebej pripraviti — prinesite le izvide, ki jih imate."
+                uvod="Prvi obisk traja 90 minut. Posebna priprava ni potrebna; s seboj prinesite morebitne zdravniške izvide."
               />
               <Text fontSize="0.98rem" color="tekstMehko" lineHeight="1.6">
                 Obravnavo vodi{" "}
@@ -281,41 +281,41 @@ export default function Domov() {
         </Ovoj>
       </Sekcija>
 
-      {/* ---------- Poštenost ---------- */}
+      {/* ---------- Omejitve metode ---------- */}
       <Sekcija>
         <Ovoj>
           <SimpleGrid columns={{ base: 1, md: 2 }} gap={{ base: "10", lg: "16" }} alignItems="start">
             <Stack gap="4">
-              <Oznaka>Odkrito</Oznaka>
-              <Naslov raven="h2">Česa bioresonanca ne more</Naslov>
+              <Oznaka>Status metode</Oznaka>
+              <Naslov raven="h2">Omejitve metode</Naslov>
               <Telo>
-                Marsikje boste prebrali obljube o zagotovljenem ozdravljenju. Pri
-                nas jih ne boste. Bioresonanca ni del uradne medicine in nima
-                obsega kliničnih dokazov, kakršnega imajo uveljavljene metode.
+                Bioresonanca ni del uradne medicine. Nima obsega kliničnih
+                dokazov, kakršnega imajo uveljavljene medicinske metode, in se
+                v Sloveniji izvaja kot zdravilska dejavnost po Zakonu o
+                zdravilstvu.
               </Telo>
               <Telo>
-                To pomeni dvoje. Prvič: rezultat testiranja ni medicinski izvid
-                in ni diagnoza. Drugič: če imate simptome, ki vas skrbijo, je
-                prvi naslov osebni zdravnik — ne mi.
+                Rezultat testiranja zato ni medicinski izvid in ni diagnoza. Za
+                simptome, ki zahtevajo zdravstveno obravnavo, je pristojen
+                osebni zdravnik.
               </Telo>
               <Telo>
-                Kar lahko obljubimo, je, da vam po prvem pogovoru odkrito
-                povemo, ali je obravnava za vašo težavo sploh smiselna. Če ni,
-                vam tega ne bomo prodajali.
+                Po uvodnem pogovoru in testiranju terapevtka presodi, ali je
+                obravnava za posamezno težavo smiselna, in to pove pred
+                dogovorom o nadaljnjih terminih.
               </Telo>
             </Stack>
 
             {/* Poravnano z NASLOVOM, ne z nadnaslovom — enako kot pri korakih. */}
             <Stack gap="4" mt={ZAMIK_POD_NADNASLOV}>
-              <Obvestilo naslov="Kdaj obravnave ne izvajamo">
-                Pri nosečnosti, pri osebah s srčnim spodbujevalnikom ali drugim
-                vsajenim elektronskim pripomočkom ter pri epilepsiji brez
-                predhodnega posveta z zdravnikom.
+              <Obvestilo naslov="Kontraindikacije">
+                Obravnave ne izvajamo med nosečnostjo, pri osebah s srčnim
+                spodbujevalnikom ali drugim vsajenim elektronskim pripomočkom
+                ter pri epilepsiji brez predhodnega posveta z zdravnikom.
               </Obvestilo>
-              <Obvestilo naslov="Predpisanih zdravil ne opuščajte" vrsta="opozorilo">
-                Nikoli na svojo roko in nikoli na podlagi tega, kar ste izvedeli
-                pri nas. O spremembah terapije se pogovorite z zdravnikom, ki
-                vam jo je predpisal.
+              <Obvestilo naslov="Razmerje do predpisanega zdravljenja" vrsta="opozorilo">
+                Metoda ne nadomešča predpisanega zdravljenja. O morebitnih
+                spremembah terapije odloča zdravnik, ki jo je predpisal.
               </Obvestilo>
             </Stack>
           </SimpleGrid>
@@ -328,8 +328,8 @@ export default function Domov() {
           <Stack gap="8">
             <GlavaSekcije
               oznaka="Dostop"
-              naslov="Iz katerega kraja prihajate"
-              uvod="Salon je v središču Žalca, na Šlandrovem trgu. Parkiranje je urejeno v neposredni bližini. Kraji so urejeni po oddaljenosti."
+              naslov="Dostop iz okoliških krajev"
+              uvod="Salon je v središču Žalca, na Šlandrovem trgu; parkiranje je urejeno v neposredni bližini. Kraji so navedeni po oddaljenosti."
             />
 
             <MrezaLokacij />
@@ -351,7 +351,7 @@ export default function Domov() {
       <Sekcija>
         <Ovoj>
           <Stack gap="8">
-            <GlavaSekcije oznaka="Pogosta vprašanja" naslov="Kar ljudi najpogosteje zanima" />
+            <GlavaSekcije oznaka="Odgovori" naslov="Pogosta vprašanja" />
             <Faq vprasanja={faq.slice(0, 6)} />
             <Button
               asChild

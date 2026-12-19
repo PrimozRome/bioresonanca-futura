@@ -114,8 +114,8 @@ export function Kartica({
 // ---------- Poziv k dejanju ----------
 
 export function Cta({
-  naslov = "Prvi korak je pogovor, ne terapija",
-  besedilo = "Pokličite in v nekaj minutah bova ugotovila, ali je bioresonanca za vašo težavo sploh smiselna. Če ni, vam to povem.",
+  naslov = "Prvi obisk se začne s pogovorom",
+  besedilo = "Pokličite za dogovor o terminu. Po uvodnem pogovoru in testiranju boste izvedeli, ali je obravnava za vašo težavo smiselna in kako bi potekala.",
   slika = true,
 }: {
   naslov?: string;
