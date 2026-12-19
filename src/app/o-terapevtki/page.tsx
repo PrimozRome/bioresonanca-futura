@@ -152,7 +152,7 @@ export default function OTerapevtki() {
 
               {/* Prej kartica v desnem stolpcu; naročnica je želela seznam
                   takoj pod besedilom o izobrazbi, kamor vsebinsko sodi. */}
-              <Naslov raven="h3" fontSize="1.1rem" mt="2">
+              <Naslov raven="h2" mt="4">
                 Dovoljenja in certifikati
               </Naslov>
               <Box>
