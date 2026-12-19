@@ -1,9 +1,10 @@
-import { HStack, Link as ChakraLink, SimpleGrid, Stack, Text } from "@chakra-ui/react";
+import { Box, HStack, Link as ChakraLink, SimpleGrid, Stack, Text } from "@chakra-ui/react";
 import type { Metadata } from "next";
 import NextLink from "next/link";
 import { Cta, Drobtine, Kartica, NaslovStrani, Znacka } from "@/components/Deli";
 import { GlavaSekcije, Naslov, Ovoj, Sekcija, Telo } from "@/components/Osnove";
 import { SchemaDrobtine } from "@/components/Schema";
+import ShemaSignala from "@/components/ShemaSignala";
 import { site } from "@/lib/site";
 import { clanki, kajNi } from "@/lib/vsebina";
 
@@ -50,11 +51,18 @@ export default function Bioresonanca() {
             <Telo>
               Tako spremenjen signal se po drugem kablu vrne v elektrodo, ki je
               običajno nameščena na hrbtu. Zamisel je, da telo ta dražljaj
-              sprejme in se nanj odzove. Postopek je neboleč in traja od pet do
-              trideset minut.
+              sprejme in se nanj odzove.
             </Telo>
+          </Stack>
 
-            <Naslov raven="h2" mt="6">
+          {/* Shema sme biti širša od besedila: pri 780 px bi bile tri kartice
+              po 240 px, kar je za opis preozko. */}
+          <Box mt={{ base: "8", lg: "10" }}>
+            <ShemaSignala />
+          </Box>
+
+          <Stack gap="4" maxW="ozko" mt={{ base: "10", lg: "14" }}>
+            <Naslov raven="h2">
               Kaj se meri pri testiranju
             </Naslov>
             <Telo>
