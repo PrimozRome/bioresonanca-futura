@@ -1031,6 +1031,216 @@ export const clanki: Clanek[] = [
       },
     ],
   },
+  {
+    slug: "ali-bioresonanca-pomaga",
+    naslov: "Ali bioresonanca pomaga",
+    opis:
+      "Odkrit pogled na to, kaj je o metodi znano, kaj opažamo v praksi in kako sami presodite, ali je obravnava za vas smiselna.",
+    datum: "2026-12-19",
+    branje: "6 min",
+    odstavki: [
+      {
+        besedilo: [
+          "To je najpogostejše vprašanje, ki ga slišimo po telefonu, in si zasluži odgovor brez olepševanja. Kratek odgovor: pri nekaterih težavah ljudje redno poročajo o izboljšanju, pri drugih ne, zagotovila pa metoda ne daje nikomur.",
+        ],
+      },
+      {
+        naslov: "Kaj je o metodi znano",
+        besedilo: [
+          "Bioresonanca ni del uradne medicine. Obsežnih kliničnih raziskav, kakršne stojijo za uveljavljenimi medicinskimi postopki, zanjo ni. Obstajajo posamezne študije različne kakovosti in veliko zapisanih izkušenj iz prakse, vendar to ni isto kot dokazana učinkovitost.",
+          "Kdor vam zatrjuje nasprotno, vam ne govori resnice. Metoda se v Sloveniji izvaja kot zdravilska dejavnost po Zakonu o zdravilstvu in je po tem zakonu ločena od zdravstvene dejavnosti.",
+        ],
+      },
+      {
+        naslov: "Kaj opažamo v praksi",
+        besedilo: [
+          "Po več tisoč obravnavah se da reči, pri katerih težavah se ljudje najpogosteje vračajo in poročajo o izboljšanju: sezonske alergije, sumi na intolerance na hrano, dolgotrajna utrujenost brez pojasnjenega vzroka in odvajanje od kajenja.",
+          "Hkrati je treba povedati tudi to: iz posamezne izkušnje ni mogoče ločiti učinka metode od poteka težave same, od spremembe prehrane, ki jo obravnava običajno prinese, in od pričakovanja. Pošteno je priznati, da vse troje deluje hkrati.",
+        ],
+      },
+      {
+        naslov: "Kdaj ne pomaga",
+        besedilo: [
+          "Pri akutnih stanjih, ki zahtevajo zdravniško obravnavo, in pri boleznih, za katere obstaja uveljavljeno zdravljenje. V teh primerih obisk odsvetujemo in povemo, kam se obrniti.",
+          "Pri odvajanju od kajenja brez lastne odločitve. Kdor pride, ker ga pošilja nekdo drug, praviloma ne uspe — tega ne moremo nadomestiti.",
+          "Kadar človek pričakuje, da bo ena obravnava odpravila težavo, ki traja leta. Načrt obravnav se sestavi po prvem obisku in pri dolgotrajnih težavah obsega več tednov.",
+        ],
+      },
+      {
+        naslov: "Kako presodite sami",
+        besedilo: [
+          "Pred prvim obiskom si zapišite, kaj bi za vas pomenilo izboljšanje — koliko noči na teden prespite brez prebujanja, kolikokrat na mesec se pojavi glavobol, kako pogosto potrebujete antihistaminik. Konkretno število je edino, kar se da čez nekaj tednov pošteno primerjati.",
+          "Dogovorite se za omejeno število obravnav in se po njih ustavite ter primerjajte z izhodiščem. Če ni premika, nadaljnje obravnave nimajo smisla in vam to povemo tudi sami.",
+          "Predpisanega zdravljenja med tem ne opuščajte. O vsaki spremembi terapije odloča zdravnik, ki vam jo je predpisal.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "bioresonanca-dojencki",
+    naslov: "Bioresonanca pri dojenčkih in majhnih otrocih",
+    opis:
+      "Kaj starše najpogosteje pripelje, kako obravnava poteka pri najmlajših in kje je meja, pri kateri je pristojen pediater.",
+    datum: "2026-12-19",
+    branje: "5 min",
+    odstavki: [
+      {
+        besedilo: [
+          "Starši dojenčkov in malčkov so med previdnejšimi obiskovalci in prav je tako. Spodaj je zapisano, kaj obravnava pri najmlajših zajema, česa ne, in kdaj je edini pravi naslov pediater.",
+        ],
+      },
+      {
+        naslov: "Zakaj starši pridejo",
+        besedilo: [
+          "Najpogosteje zaradi ponavljajočih se kožnih sprememb, nemirnega spanja, napenjanja in sumov, da otrok katerega od živil ne prenaša dobro. Pogosto pridejo po tem, ko je pediater resne vzroke že izključil, težava pa ostaja.",
+          "Prav ta vrstni red je pravi. Bioresonančna obravnava ni prvi korak pri otroku, ampak šele tisti po zdravniškem pregledu.",
+        ],
+      },
+      {
+        naslov: "Kako poteka pri najmlajših",
+        besedilo: [
+          "Postopek je neboleč in brez vbodov. Elektrode se položijo na kožo, majhen otrok pa je ves čas v naročju ali v spremstvu starša. Trajanje prilagodimo starosti — pri najmlajših je obravnava bistveno krajša kot pri odraslih.",
+          "Pri dojenih otrocih se pogovor in prehranska priporočila pogosto nanašajo na mamo, ne na otroka.",
+          "Od katere starosti je obravnava smiselna, se dogovorimo po telefonu pred naročilom. Starost otroka povejte ob prvem klicu.",
+        ],
+      },
+      {
+        naslov: "Kdaj je pristojen pediater",
+        besedilo: [
+          "Takoj in brez odlašanja pri vročini, pri izpuščaju z vročino, pri težkem dihanju, pri nenadnem poslabšanju stanja in pri slabem pridobivanju telesne teže.",
+          "Prav tako pri vsakem sumu na alergijo z močnim odzivom. Če je otroku kdaj predpisan antihistaminik ali inhalator, ga imejte s seboj ne glede na potek obravnave.",
+        ],
+      },
+      {
+        naslov: "Česa ne pričakujte",
+        besedilo: [
+          "Rezultat testiranja pri otroku ni alergološki izvid in ni diagnoza. Ne nadomešča pregleda pri pediatru in ne pomeni, da uvedenega zdravljenja ni več treba izvajati.",
+          "Če se ob uvodnem pogovoru pokaže, da za otrokovo težavo obravnava ni smiselna, to povemo pred dogovorom o terminu.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "atopijski-dermatitis",
+    naslov: "Atopijski dermatitis in bioresonanca",
+    opis:
+      "Zakaj pri kožnih težavah sprašujemo o prebavi, kaj obravnava zajema in kje je meja, pri kateri je pristojen dermatolog.",
+    datum: "2026-12-19",
+    branje: "5 min",
+    odstavki: [
+      {
+        besedilo: [
+          "Atopijski dermatitis je kronična vnetna kožna bolezen, ki se izmenjuje v obdobjih izbruhov in umiritve. Pogosto se pojavlja skupaj z alergijskim nahodom ali astmo, zato ga stroka obravnava kot del širše atopijske nagnjenosti.",
+        ],
+      },
+      {
+        naslov: "Zakaj sprašujemo o prebavi in prehrani",
+        besedilo: [
+          "Obiskovalce pogosto preseneti, da se pogovor o koži začne pri prehrani in prebavi. Razlog je preprost: pri delu obiskovalcev se izbruhi ponavljajo v obdobjih, ko so v jedilniku določena živila, in prav to je tisto, kar lahko skupaj poiščemo.",
+          "To ne pomeni, da je vzrok atopijskega dermatitisa v hrani. Pomeni, da pri posamezniku obstajajo sprožilci, ki potek poslabšajo, in da je njihovo prepoznavanje smiselno.",
+        ],
+      },
+      {
+        naslov: "Kaj zajema obravnava",
+        besedilo: [
+          "Uvodni pogovor in anamneza: kdaj so izbruhi, kje na telesu, kaj jih je doslej umirilo. Testiranje odzivov na posamezna živila in na obremenitve iz okolja, kot so pršica, plesni in živalska dlaka. Nato pisna priporočila in po potrebi načrt izločanja.",
+          "Priporočamo tudi vodenje dnevnika. Pri koži se odziv pogosto pokaže z nekajdnevnim zamikom, zato brez zapiskov povezave skoraj ni mogoče najti.",
+        ],
+      },
+      {
+        naslov: "Predpisanih zdravil ne opuščajte",
+        besedilo: [
+          "Kreme s kortikosteroidi, lokalni imunomodulatorji in druga predpisana terapija ostanejo v uporabi tako, kot je določil dermatolog. Obravnava jih ne nadomešča in ni razlog za njihovo opuščanje.",
+          "O vsakem zmanjšanju ali ukinitvi odloča zdravnik, ki je terapijo predpisal.",
+        ],
+      },
+      {
+        naslov: "Kdaj je pristojen dermatolog",
+        besedilo: [
+          "Pri znakih okužbe kože — mokrenju, rumenkastih krastah, bolečini, vročini. Pri nenadnem obsežnem poslabšanju. Pri spremembah, ki se ne odzovejo na predpisano terapijo. Pri vsaki novi kožni spremembi, ki ne izgine.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "luskavica",
+    naslov: "Luskavica: kaj je pri njej drugače",
+    opis:
+      "Luskavica je kronična avtoimunska bolezen. Kaj to pomeni za bioresonančno obravnavo in česa od nje ne gre pričakovati.",
+    datum: "2026-12-19",
+    branje: "4 min",
+    odstavki: [
+      {
+        besedilo: [
+          "Luskavica ni navadna kožna težava. Gre za kronično avtoimunsko bolezen, pri kateri imunski sistem pospeši obnovo kožnih celic; zadebeljene luskaste plošče so posledica tega procesa. Bolezen poteka v zagonih in umiritvah in je pri večini ljudi vseživljenjska.",
+        ],
+      },
+      {
+        naslov: "Zakaj je drugačna od drugih kožnih težav",
+        besedilo: [
+          "Pri luskavici gre za delovanje imunskega sistema, ne za preobčutljivost na posamezno snov. Zato tu ne velja pristop, ki se uporablja pri sumu na intolerance: iskanje sprožilnega živila pri luskavici praviloma ne razreši poteka bolezni.",
+          "Luskavica je pogosto povezana tudi z drugimi stanji, med njimi z vnetjem sklepov. Prav zato spada njeno vodenje v roke dermatologa.",
+        ],
+      },
+      {
+        naslov: "Česa obravnava ne more",
+        besedilo: [
+          "Ne more ozdraviti luskavice in ne more nadomestiti sistemske ali biološke terapije. Kdor vam pri luskavici obljublja ozdravitev, vam ne govori resnice.",
+          "Rezultat testiranja ni dermatološki izvid. Obravnave ne sprejmemo kot nadomestilo za zdravljenje, ki ga vodi zdravnik.",
+        ],
+      },
+      {
+        naslov: "Kdaj je pristojen dermatolog",
+        besedilo: [
+          "Pri postavitvi diagnoze, pri vsakem zagonu, pri bolečinah ali oteklinah sklepov in pri odločanju o terapiji. To so odločitve, ki jih zdravilska dejavnost po zakonu ne sme prevzeti.",
+          "Če se za obravnavo kljub temu odločite, predpisanega zdravljenja ne opuščajte in o obisku obvestite svojega dermatologa.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "reakcije-po-obravnavi",
+    naslov: "Kaj je po obravnavi običajno",
+    opis:
+      "Utrujenost, žeja, občasno kratkotrajno poslabšanje — kaj je v prvih dneh pričakovano, kaj pomaga in kdaj je treba poklicati.",
+    datum: "2026-12-19",
+    branje: "4 min",
+    odstavki: [
+      {
+        besedilo: [
+          "Obravnava sama je neboleča in večina ljudi med njo ne čuti ničesar posebnega. Vprašanja se pojavijo pozneje — naslednji dan ali dva. Spodaj je zapisano, kaj je pričakovano in kaj ni.",
+        ],
+      },
+      {
+        naslov: "Kaj je v prvih dneh običajno",
+        besedilo: [
+          "Izrazitejša utrujenost in zgodnejša potreba po spanju. Povečana žeja. Pogostejše uriniranje. Pri nekaterih blaga glavobol ali občutek teže v glavi. Te reakcije običajno minejo v dnevu ali dveh.",
+          "Pri obravnavah, usmerjenih v prebavo, se lahko za kratek čas spremeni ritem odvajanja.",
+        ],
+      },
+      {
+        naslov: "Kratkotrajno poslabšanje",
+        besedilo: [
+          "Pri delu obiskovalcev se znaki, zaradi katerih so prišli, prvi dan ali dva nekoliko okrepijo, nato pa se umirijo. Pri kožnih težavah je to med pogostejšimi opažanji.",
+          "To ni razlog za opustitev načrta, je pa razlog, da nas pokličete in poveste. Naslednjo obravnavo lahko prestavimo ali prilagodimo.",
+        ],
+      },
+      {
+        naslov: "Kaj pomaga",
+        besedilo: [
+          "Pijte več vode kot običajno, zlasti prvi dan. Načrtujte mirnejši večer brez napornega treninga. Izogibajte se alkoholu v prvem dnevu. Jejte lažje obroke.",
+          "Če ste dobili pisna priporočila glede prehrane, so prvi dnevi tisti, ko se jih je najbolj smiselno držati.",
+        ],
+      },
+      {
+        naslov: "Kdaj pokličite zdravnika, ne nas",
+        besedilo: [
+          "Vročina, težko dihanje, oteklina obraza ali ustnic, močan izpuščaj, hudo ali nenadno poslabšanje stanja — to niso pričakovane reakcije po obravnavi. V teh primerih se obrnite na zdravnika ali na nujno medicinsko pomoč.",
+          "Enako velja za vsak znak, ki vas resno skrbi. Presoja o tem, ali gre za nujno stanje, ni v pristojnosti zdravilske dejavnosti.",
+        ],
+      },
+    ],
+  },
 ];
 
 // ---------- LOKACIJE ----------
