@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     title: "Bioresonanca Celje, Velenje in Žalec | Bioresonanca Futura",
     description:
       "Bioresonančne obravnave z napravo BICOM Optima v središču Žalca.",
-    images: ["/og.png"],
+    images: [{ url: "/og.png", alt: site.ime }],
   },
   robots: { index: true, follow: true },
 };
