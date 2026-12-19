@@ -83,6 +83,18 @@ export default function Terapije() {
                 <KarticaTerapije key={t.slug} t={t} />
               ))}
             </SimpleGrid>
+            {/* Obiskovalec, ki pride sem iz junaka na domači strani, se
+                orientira tu — zato je povezava na potek obiska na vrhu
+                strani in ne šele na dnu. */}
+            <Button
+              asChild
+              variant="outline"
+              colorPalette="hmelj"
+              borderRadius="polno"
+              alignSelf="flex-start"
+            >
+              <NextLink href="/kako-poteka">Kako poteka prvi obisk</NextLink>
+            </Button>
           </Stack>
         </Ovoj>
       </Sekcija>
@@ -167,18 +179,10 @@ export default function Terapije() {
                 začeti.
               </Telo>
               <HStack gap="3" flexWrap="wrap" mt="2">
-                {/* Cenik je primarni cilj te sekcije, zato polni gumb;
-                    sosednji ostane obrisni, da se hierarhija bere. */}
+                {/* Povezava na potek obiska je zdaj na vrhu strani, zato tu
+                    ostane samo cenik — primarni cilj te sekcije. */}
                 <Button asChild colorPalette="hmelj" borderRadius="polno" px="6">
                   <NextLink href="/cenik">Poglejte cenik</NextLink>
-                </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                  colorPalette="hmelj"
-                  borderRadius="polno"
-                >
-                  <NextLink href="/kako-poteka">Kako poteka obisk</NextLink>
                 </Button>
               </HStack>
             </Stack>

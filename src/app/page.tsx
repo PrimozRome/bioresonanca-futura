@@ -142,7 +142,7 @@ export default function Domov() {
                   borderRadius="polno"
                   px="7"
                 >
-                  <NextLink href="/kako-poteka">Kako poteka prvi obisk</NextLink>
+                  <NextLink href="/terapije">Terapije</NextLink>
                 </Button>
               </HStack>
             </Stack>
