@@ -78,32 +78,113 @@ export default function Glava() {
           <HStack as="nav" aria-label="Glavna navigacija" gap="0.5" hideBelow="lg">
             {navigacija.map((p) => {
               const aktivna = jeAktivna(p, trenutna);
+              const ima = (p.podmeni ?? []).length > 0;
               return (
-                <ChakraLink
+                // Ovoj nosi spustni meni. Odpre se ob lebdenju IN ob fokusu
+                // znotraj, zato je dosegljiv tudi s tipkovnico: tabulator na
+                // nadrejeno povezavo odpre seznam, naslednji tabulator stopi
+                // vanj. Zato tu ni JavaScripta.
+                <Box
                   key={p.pot}
-                  asChild
-                  fontSize="0.95rem"
-                  // Trenutna stran je zelena in polnjena, lebdenje pa samo
-                  // nevtralno sivo — tako se stanji ne moreta zamenjati.
-                  fontWeight={aktivna ? "700" : "600"}
-                  color={aktivna ? "hmelj.fg" : "tekstMehko"}
-                  bg={aktivna ? "hmelj.muted" : undefined}
-                  textDecoration="none"
-                  px="2.5"
-                  py="2"
-                  borderRadius="polno"
-                  whiteSpace="nowrap"
-                  transition="background-color .15s, color .15s"
-                  _hover={
-                    aktivna
-                      ? { textDecoration: "none" }
-                      : { bg: "ploskevTiha", color: "tekst", textDecoration: "none" }
+                  position="relative"
+                  css={
+                    ima
+                      ? {
+                          "&:hover > [data-podmeni], &:focus-within > [data-podmeni]": {
+                            opacity: 1,
+                            visibility: "visible",
+                            pointerEvents: "auto",
+                          },
+                        }
+                      : undefined
                   }
                 >
-                  <NextLink href={p.pot} aria-current={aktivna ? "page" : undefined}>
-                    {p.naslov}
-                  </NextLink>
-                </ChakraLink>
+                  <ChakraLink
+                    asChild
+                    fontSize="0.95rem"
+                    // Trenutna stran je zelena in polnjena, lebdenje pa samo
+                    // nevtralno sivo — tako se stanji ne moreta zamenjati.
+                    fontWeight={aktivna ? "700" : "600"}
+                    color={aktivna ? "hmelj.fg" : "tekstMehko"}
+                    bg={aktivna ? "hmelj.muted" : undefined}
+                    textDecoration="none"
+                    px="2.5"
+                    py="2"
+                    borderRadius="polno"
+                    whiteSpace="nowrap"
+                    display="inline-flex"
+                    alignItems="center"
+                    gap="1"
+                    transition="background-color .15s, color .15s"
+                    _hover={
+                      aktivna
+                        ? { textDecoration: "none" }
+                        : { bg: "ploskevTiha", color: "tekst", textDecoration: "none" }
+                    }
+                  >
+                    <NextLink href={p.pot} aria-current={aktivna ? "page" : undefined}>
+                      {p.naslov}
+                      {ima ? (
+                        <Text as="span" aria-hidden="true" fontSize="0.6rem" opacity="0.7">
+                          ▼
+                        </Text>
+                      ) : null}
+                    </NextLink>
+                  </ChakraLink>
+
+                  {ima ? (
+                    <Box
+                      data-podmeni=""
+                      position="absolute"
+                      top="100%"
+                      left="0"
+                      // Odmik je hkrati most za miško: brez njega bi se meni
+                      // zaprl, ko kazalec zapusti nadrejeno povezavo.
+                      pt="2"
+                      zIndex="60"
+                      opacity="0"
+                      visibility="hidden"
+                      pointerEvents="none"
+                      transition="opacity .12s"
+                    >
+                      <Stack
+                        gap="0"
+                        minW="15rem"
+                        py="2"
+                        bg="ploskev"
+                        borderWidth="1px"
+                        borderColor="obroba"
+                        borderRadius="m"
+                        boxShadow="lg"
+                      >
+                        {(p.podmeni ?? []).map((s) => {
+                          const podAktivna = zadene(s.pot, trenutna);
+                          return (
+                            <ChakraLink
+                              key={s.pot}
+                              asChild
+                              px="4"
+                              py="2"
+                              fontSize="0.92rem"
+                              fontWeight={podAktivna ? "700" : "600"}
+                              color={podAktivna ? "hmelj.fg" : "tekstMehko"}
+                              textDecoration="none"
+                              whiteSpace="nowrap"
+                              _hover={{ bg: "ploskevTiha", color: "tekst", textDecoration: "none" }}
+                            >
+                              <NextLink
+                                href={s.pot}
+                                aria-current={podAktivna ? "page" : undefined}
+                              >
+                                {s.naslov}
+                              </NextLink>
+                            </ChakraLink>
+                          );
+                        })}
+                      </Stack>
+                    </Box>
+                  ) : null}
+                </Box>
               );
             })}
           </HStack>

@@ -15,9 +15,12 @@ import { site } from "@/lib/site";
 import { faq, koraki, poTerapiji, pripravaNaObisk } from "@/lib/vsebina";
 
 export const metadata: Metadata = {
-  title: "Kako poteka obisk — korak za korakom",
+  // Ciljna ključna beseda: "kako poteka bioresonanca" (20 iskanj/mes,
+  // težavnost 0 po Semrush, baza SI). Naslovni predložek v layout.tsx doda
+  // " | Bioresonanca Futura", zato je title namenoma kratek.
+  title: "Kako poteka bioresonanca — potek prvega obiska",
   description:
-    "Kaj se zgodi na prvem obisku bioresonance: pogovor, neboleče testiranje, terapija in priporočila. Kako se pripraviti in kaj prinesti s seboj.",
+    "Kako poteka bioresonanca v praksi: uvodni pogovor, neboleče testiranje z napravo BICOM Optima, terapija in priporočila. Prvi obisk traja 90 minut.",
   alternates: { canonical: "/kako-poteka/" },
 };
 
@@ -38,7 +41,7 @@ export default function KakoPoteka() {
 
       <NaslovStrani
         oznaka="Prvi obisk"
-        naslov="Kako poteka obravnava"
+        naslov="Kako poteka bioresonanca"
         uvod="Prvi obisk traja 90 minut. V nadaljevanju je potek obravnave opisan po korakih."
       />
 
