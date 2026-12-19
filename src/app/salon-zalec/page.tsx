@@ -11,7 +11,7 @@ import {
 import type { Metadata } from "next";
 import Image from "next/image";
 import NextLink from "next/link";
-import { Cta, Drobtine, NaslovStrani, Obvestilo } from "@/components/Deli";
+import { Cta, Drobtine, NaslovStrani } from "@/components/Deli";
 import { IkonaCena, IkonaLokacija, IkonaNaprava, IkonaTelefon, IkonaUra } from "@/components/Ikone";
 import { GlavaSekcije, Kljukice, Naslov, Ovoj, Sekcija, Telo } from "@/components/Osnove";
 import MrezaLokacij from "@/components/MrezaLokacij";
@@ -248,11 +248,21 @@ export default function SalonZalec() {
                 vključuje vbodov ali odvzema krvi.
               </Telo>
 
-              <Obvestilo naslov="Kaj naprava ni">
-                BICOM ni diagnostična medicinska naprava. Rezultat meritve ni
-                izvid in ni diagnoza, temveč zapis odzivov, izmerjenih med
-                testiranjem.
-              </Obvestilo>
+              <Naslov raven="h3" fontSize="1.12rem" mt="2">
+                Testne ampule
+              </Naslov>
+              <Telo>
+                Pri testiranju se uporablja komplet zaprtih steklenih ampul.
+                Vsaka vsebuje vzorec posamezne snovi — živila, alergena ali
+                obremenitve iz okolja — in se vstavi v za to namenjen predal
+                naprave.
+              </Telo>
+              <Telo>
+                Ampula ostane zaprta: vsebina se ne zaužije in ne pride v stik
+                s kožo. Naprava ob vsakem vzorcu preveri, kako se telo odzove,
+                terapevtka pa odzive sproti zapisuje. Komplet obsega živila,
+                cvetni prah, pršico, živalsko dlako in plesni.
+              </Telo>
 
               <Button
                 asChild
