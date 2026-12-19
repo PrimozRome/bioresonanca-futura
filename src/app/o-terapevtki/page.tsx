@@ -261,6 +261,16 @@ export default function OTerapevtki() {
         <Ovoj>
           <Stack gap="4" maxW="760px">
             <GlavaSekcije naslov="Način dela" />
+            <Telo>
+              Na prvem obisku si vzamem čas za pogovor. Zanima me, kaj vas je
+              pripeljalo, kaj ste doslej poskusili in kako težava vpliva na
+              vsakdan — prvi obisk zato traja 90 minut.
+            </Telo>
+            <Telo>
+              Ljudje pridejo z različnimi pričakovanji in z različnimi
+              izkušnjami z dosedanjim zdravljenjem. Vsakemu skušam dati jasno
+              sliko tega, kaj sledi in zakaj.
+            </Telo>
             <Kljukice
               postavke={[
                 "Prvi obisk se začne s pogovorom in anamnezo, ne z napravo.",
@@ -274,6 +284,12 @@ export default function OTerapevtki() {
             <HStack gap="3" flexWrap="wrap" mt="2">
               <Button asChild variant="outline" colorPalette="hmelj" borderRadius="polno">
                 <NextLink href="/kako-poteka">Kako poteka obisk</NextLink>
+              </Button>
+              <Button asChild variant="outline" colorPalette="hmelj" borderRadius="polno">
+                <NextLink href="/terapije">Naše terapije</NextLink>
+              </Button>
+              <Button asChild variant="outline" colorPalette="hmelj" borderRadius="polno">
+                <NextLink href="/cenik">Cenik</NextLink>
               </Button>
               <Button asChild variant="outline" colorPalette="hmelj" borderRadius="polno">
                 <NextLink href="/bioresonanca">Kaj je bioresonanca</NextLink>
