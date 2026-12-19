@@ -42,8 +42,8 @@ export const lokalneStrani: Lokacija[] = [
       "Bioresonančne obravnave za Velenje in Šaleško dolino. Salon je v Žalcu, 20 minut vožnje. Alergije, intolerance na hrano, odvajanje od kajenja.",
     naslovStrani: "Bioresonanca za Velenje in Šaleško dolino",
     uvod: [
-      "V Velenju ni salona za bioresonanco, zato ljudje iz Šaleške doline pot najpogosteje ubirajo proti Savinjski. Do nas je dvajset minut vožnje — manj, kot marsikdo porabi za pot čez Ljubljano.",
-      "Prav zato je pri nas precej obiskovalcev iz Velenja, Šoštanja in Šmartnega ob Paki. Termine za popoldne razporedimo tako, da ujamete pot domov z dela.",
+      "V Velenju salona za bioresonanco ni, zato obiskovalci iz Šaleške doline pot najpogosteje ubirajo proti Savinjski. Vožnja do Žalca traja približno dvajset minut.",
+      "Precej obiskovalcev prihaja iz Velenja, Šoštanja in Šmartnega ob Paki. Na voljo so tudi popoldanski termini.",
     ],
     poti: [
       {
@@ -95,8 +95,8 @@ export const lokalneStrani: Lokacija[] = [
       "Bioresonančne obravnave za Celje in okolico. Salon je v Žalcu, 12 minut vožnje po Ljubljanski cesti. Alergije, intolerance, odvajanje od kajenja.",
     naslovStrani: "Bioresonanca za Celje in okolico",
     uvod: [
-      "Iz Celja je do nas dvanajst minut vožnje — po Ljubljanski cesti naravnost, brez ovinkov in brez cestnine. Za marsikoga je to bližje kot pot čez mesto v konici.",
-      "Celjani so med našimi najpogostejšimi obiskovalci, zato so tudi termini prilagojeni: zgodnji jutranji pred službo in pozni popoldanski po njej.",
+      "Iz Celja je do Žalca dvanajst minut vožnje po Ljubljanski cesti, brez cestnine.",
+      "Obiskovalci iz Celja so med najpogostejšimi. Na voljo so zgodnji jutranji in pozni popoldanski termini.",
     ],
     poti: [
       {

@@ -58,10 +58,10 @@ export const terapije: Terapija[] = [
       "Dobite pisna priporočila za obdobje cvetenja — kdaj prezračiti, kdaj ne, in kaj pri prehrani pomaga.",
     ],
     opozorilo:
-      "Če imate astmo ali ste kdaj doživeli hudo alergijsko reakcijo, predpisanih zdravil ne opuščajte. Antihistaminike in inhalatorje imejte pri sebi ne glede na to, kaj počnemo pri nas.",
+      "Če imate astmo ali ste kdaj doživeli hudo alergijsko reakcijo, predpisanih zdravil ne opuščajte. Antihistaminike in inhalatorje imejte pri sebi ne glede na potek bioresonančne obravnave.",
     faq: [
       {
-        vprasanje: "Kdaj naj začnem, če me vsako pomlad zbije breza?",
+        vprasanje: "Kdaj začeti pri sezonski alergiji na brezo?",
         odgovor:
           "Štiri do šest tednov pred pričakovanim začetkom cvetenja. V Savinjski dolini to pomeni konec februarja oziroma v začetku marca. Če pridete sredi sezone, je telo že v polnem odzivu in vsak ukrep deluje slabše.",
       },
@@ -176,12 +176,12 @@ export const terapije: Terapija[] = [
           "Cigarete, ki jih trenutno kadite. Uporabijo se med testiranjem.",
       },
       {
-        vprasanje: "Kaj pa, če v prvem tednu pokadim eno cigareto?",
+        vprasanje: "Kaj pomeni ena cigareta v prvem tednu?",
         odgovor:
           "V veliki večini primerov to pomeni vrnitev na staro. Prvih sedem dni je odločilnih.",
       },
       {
-        vprasanje: "Ali deluje, če me na obravnavo pošilja partner?",
+        vprasanje: "Ali obravnava deluje brez lastne odločitve?",
         odgovor:
           "Praviloma ne. Ljudje, ki se odločijo sami, imajo bistveno boljše možnosti. Odločitve metoda ne more sprejeti namesto vas.",
       },
@@ -216,7 +216,7 @@ export const terapije: Terapija[] = [
       "Pisna priporočila za starše — kaj spremeniti v prehrani in na kaj biti pozoren v naslednjih tednih.",
     ],
     opozorilo:
-      "Pri vročini, izpuščaju z vročino, težkem dihanju ali nenadnem poslabšanju stanja otroka je edini pravi naslov pediater — takoj, ne pri nas.",
+      "Pri vročini, izpuščaju z vročino, težkem dihanju ali nenadnem poslabšanju stanja otroka je pristojen pediater, in sicer takoj.",
     faq: [
       {
         vprasanje: "Od katere starosti naprej?",
@@ -287,7 +287,7 @@ export const terapije: Terapija[] = [
           "Načrt najpogosteje obsega šest do deset obravnav čez več tednov. Pri tej težavi rezultati prihajajo počasneje kot pri akutnih stanjih.",
       },
       {
-        vprasanje: "Kaj pa, če gre za depresijo ali tesnobo?",
+        vprasanje: "Ali obravnavate depresijo ali tesnobo?",
         odgovor:
           "Če imate občutek, da gre za to, se posvetujte s strokovnjakom za duševno zdravje. Bioresonanca tega ne obravnava in ne nadomešča.",
       },
@@ -706,7 +706,7 @@ export const koraki = [
   {
     naslov: "Priporočila in dogovor",
     besedilo:
-      "Dobite pisna navodila glede prehrane in pitja vode ter predlog, koliko obiskov bi bilo smiselnih. Če menim, da bioresonanca za vašo težavo ni prava pot, vam to povem.",
+      "Dobite pisna navodila glede prehrane in pitja vode ter predlog, koliko obiskov bi bilo smiselnih. Če obravnava za vašo težavo ni primerna, to povemo ob zaključku prvega obiska.",
     trajanje: "10 min",
   },
 ];
@@ -903,8 +903,8 @@ export const clanki: Clanek[] = [
       {
         naslov: "Za koga je smiselna",
         besedilo: [
-          "Najpogosteje k nam pridejo ljudje s sezonskimi alergijami, dolgotrajno utrujenostjo, prebavnimi težavami in sumom na intolerance na hrano. Pogosta je tudi želja po prenehanju kajenja.",
-          "Če ob prvem pogovoru presodim, da za vašo težavo obravnava ni smiselna, vam to povem — in vam po potrebi predlagam, na koga se obrniti.",
+          "Najpogostejša področja obravnave so sezonske alergije, dolgotrajna utrujenost, prebavne težave in sum na intolerance na hrano. Pogosto je tudi odvajanje od kajenja.",
+          "Če se ob uvodnem pogovoru pokaže, da obravnava za vašo težavo ni smiselna, to povemo in po potrebi predlagamo, na koga se obrniti.",
         ],
       },
     ],
@@ -930,14 +930,14 @@ export const clanki: Clanek[] = [
         ],
       },
       {
-        naslov: "Kdaj k zdravniku, ne k nam",
+        naslov: "Kdaj je pristojen zdravnik",
         besedilo: [
           "Če opažate kri v blatu, nepojasnjeno izgubo teže, vročino ali močne bolečine, to niso znaki intolerance. V teh primerih je pravi naslov osebni zdravnik, in to takoj.",
           "Prav tako je pri sumu na celiakijo smiselno opraviti krvni test in po potrebi endoskopijo — te preiskave bioresonanca ne nadomesti.",
         ],
       },
       {
-        naslov: "Kaj naredimo pri nas",
+        naslov: "Kaj zajema obravnava",
         besedilo: [
           "Z nebolečim testiranjem preverimo odzive na skupine živil in posamezna živila. Rezultat dobite zapisan, skupaj s predlogom, katera živila za nekaj tednov izpustiti in kako jih nato postopoma vrniti.",
           "Prav ta drugi del je pogosto pomembnejši od samega testa — dosleden izločevalni poskus pove več kot katerakoli meritev.",
@@ -1010,7 +1010,7 @@ export const clanki: Clanek[] = [
       {
         naslov: "Pomembno opozorilo",
         besedilo: [
-          "Če imate astmo ali ste kdaj doživeli hudo alergijsko reakcijo, predpisanih zdravil ne opuščajte. Antihistaminike in inhalatorje imejte pri sebi ne glede na to, kaj počnemo pri nas.",
+          "Če imate astmo ali ste kdaj doživeli hudo alergijsko reakcijo, predpisanih zdravil ne opuščajte. Antihistaminike in inhalatorje imejte pri sebi ne glede na potek bioresonančne obravnave.",
         ],
       },
     ],
