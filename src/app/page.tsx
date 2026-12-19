@@ -311,7 +311,9 @@ export default function Domov() {
                 Bioresonanca spada med komplementarne oziroma alternativne
                 metode. V Sloveniji je urejena z Zakonom o zdravilstvu;
                 terapevtka ima zanjo licenco in dovoljenje{" "}
-                {site.dovoljenje.izdajatelj}.
+                {site.dovoljenje.izdajatelj}. Rezultat testiranja ni medicinski
+                izvid in ni diagnoza, metoda pa ne nadomešča predpisanega
+                zdravljenja.
               </Telo>
               <HStack gap="3" flexWrap="wrap" mt="2">
                 <Button asChild variant="outline" colorPalette="hmelj" borderRadius="polno">
@@ -325,12 +327,10 @@ export default function Domov() {
 
             {/* Poravnano z NASLOVOM, ne z nadnaslovom — enako kot pri korakih. */}
             <Stack gap="4" mt={ZAMIK_POD_NADNASLOV}>
-              <Obvestilo naslov="Pred obravnavo">
+              <Obvestilo naslov="Kdaj vas ne moremo obravnavati">
                 Obravnave ne izvajamo med nosečnostjo, pri osebah s srčnim
                 spodbujevalnikom ali drugim vsajenim elektronskim pripomočkom
                 ter pri epilepsiji brez predhodnega posveta z zdravnikom.
-                Rezultat testiranja ni medicinski izvid in ni diagnoza, metoda
-                pa ne nadomešča predpisanega zdravljenja.
               </Obvestilo>
             </Stack>
           </SimpleGrid>
