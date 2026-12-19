@@ -11,7 +11,7 @@ import {
 import type { Metadata } from "next";
 import Image from "next/image";
 import NextLink from "next/link";
-import { Cta, Drobtine, NaslovStrani, Obvestilo, Todo } from "@/components/Deli";
+import { Cta, Drobtine, NaslovStrani, Obvestilo } from "@/components/Deli";
 import { IkonaCena, IkonaLokacija, IkonaNaprava, IkonaTelefon, IkonaUra } from "@/components/Ikone";
 import { GlavaSekcije, Kljukice, Naslov, Ovoj, Sekcija, Telo } from "@/components/Osnove";
 import MrezaLokacij from "@/components/MrezaLokacij";
@@ -120,24 +120,31 @@ export default function SalonZalec() {
                 ]}
               />
 
-              <Todo>
-                Manjkajo še fotografije: vhod s Šlandrovega trga, čakalnica in
-                prostor za obravnavo. Naravna svetloba, brez bliskavice.
-                Datoteke shranite v <code>public/salon/</code>.
-                <br />
-                <br />
-                Pri sliki naprave je treba razrešiti dvoje: ima <b>vodni žig</b>{" "}
-                v zgornjem desnem kotu, kar kaže, da ni naša, in je{" "}
-                <b>nizke ločljivosti</b> (602 × 332), zato je ostra le do
-                približno 300 px širine.
-                <br />
-                <br />
-                Tudi fotografija s testnimi ampulami je videti{" "}
-                <b>proizvajalčeva</b> in prikazuje različico{" "}
-                <b>BICOM optima Mobil</b>, ne naprave, ki jo imamo v salonu.
-                Preverite, ali jo smemo uporabljati. Obe bi bilo najbolje
-                zamenjati z lastnima posnetkoma.
-              </Todo>
+              {/* ZAČASNA SLIKA — posnetek Google Street View, obrezan tako, da
+                  na njem ni Googlovih gradnikov; vtisnjen napis "© Google" v
+                  sami sliki je obvezen in mora ostati. Zamenjati z lastnim
+                  posnetkom vhoda, takrat odstrani tudi pripis pod sliko.
+
+                  ODPRTO tudi pri obeh slikah naprave nižje na strani:
+                  bicom-optima.webp ima vodni žig in je nizke ločljivosti
+                  (602 × 332), bicom-testiranje.webp pa je videti
+                  proizvajalčeva in prikazuje BICOM optima Mobil, ne naprave
+                  iz salona. Preveriti pravico do uporabe. */}
+              <Stack gap="2" mt="2">
+                <Okvir>
+                  <Image
+                    src="/salon/vhod.webp"
+                    alt="Šlandrov trg v starem jedru Žalca, kjer je salon Bioresonanca Futura"
+                    width={1600}
+                    height={899}
+                    sizes="(max-width: 48em) 100vw, 520px"
+                    style={{ width: "100%", height: "auto", display: "block" }}
+                  />
+                </Okvir>
+                <Text fontSize="0.86rem" color="tekstTiho" lineHeight="1.55">
+                  Šlandrov trg v središču Žalca. Posnetek: Google Street View.
+                </Text>
+              </Stack>
             </Stack>
 
             <Card.Root as="aside" layerStyle="panel" p={{ base: "6", md: "8" }} gap="4">
@@ -235,8 +242,21 @@ export default function SalonZalec() {
               </Button>
             </Stack>
 
-            {/* Desno dve fotografiji: naprava in testiranje z ampulami */}
+            {/* Desno fotografije: prostor, naprava in testiranje z ampulami */}
             <Stack gap="4">
+              {/* ZAČASNA SLIKA — ni posnetek tega salona. Zamenjati z lastnim
+                  posnetkom prostora za obravnavo, preden gre stran v živo. */}
+              <Okvir>
+                <Image
+                  src="/salon/prostor.webp"
+                  alt="Obravnava z bioresonančno napravo — elektrodi v rokah obiskovalke"
+                  width={570}
+                  height={320}
+                  sizes="(max-width: 48em) 100vw, 520px"
+                  style={{ width: "100%", height: "auto", display: "block" }}
+                />
+              </Okvir>
+
               <Okvir>
                 <Image
                   src="/salon/bicom-optima.webp"
