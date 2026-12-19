@@ -31,8 +31,11 @@ export const site = {
   asistentka: "Barbara Pirh",
   /** Formalna izobrazba terapevtke */
   terapevtkaIzobrazba: "srednja medicinska sestra",
-  /** Leto, ko je začela delati z bioresonanco */
+  /** Leto, ko je začela delati z bioresonanco (kot medicinska sestra v tujem centru) */
   terapevtkaOdLeta: 2012,
+  /** Leto, ko je odprla lasten center */
+  terapevtkaCenterOdLeta: 2014,
+  terapevtkaUsposabljanjeUrl: "https://www.institut-brm.si/",
   terapevtkaUsposabljanje: "Inštitut za bioresonanco in regulativno medicino",
   /**
    * Certifikat za BICOM terapevta (prejet 8. 12. 2026). Izdaja se za
@@ -55,6 +58,8 @@ export const site = {
     datum: "23. 9. 2026",
     izdajatelj: "Ministrstvo za zdravje Republike Slovenije",
     dejavnost: "zdravilska metoda — bioresonančna metoda",
+    /** Uradna razlaga licence in dovoljenja na portalu gov.si */
+    url: "https://www.gov.si/zbirke/storitve/opravljanje-zdravilske-dejavnosti-licenca-in-dovoljenje/",
   },
   licenca: {
     stevilka: "1612-120/2024-2711-4",
@@ -106,6 +111,90 @@ export const site = {
   aparat: "BICOM Optima",
   proizvajalec: "Regumed",
 } as const;
+
+// ============================================================
+//  Strokovna pot terapevtke
+// ============================================================
+
+export type Mejnik = {
+  obdobje: string;
+  naslov: string;
+  opis: string;
+  /** Zunanja povezava, izpisana pod opisom */
+  povezava?: { besedilo: string; url: string };
+};
+
+/**
+ * Posredovala naročnica 19. 12. 2026.
+ *
+ * Pozor na izrazje: inštitut izdaja LETNE CERTIFIKATE za BICOM terapevta,
+ * licenco za zdravilsko dejavnost pa podeljuje izključno Ministrstvo za
+ * zdravje. Naročnica je certifikate poimenovala "letne licence"; tu sta
+ * pojma namenoma ločena, da se bralcu ne zamešata.
+ *
+ * TODO: številka PRVE zdravilske licence iz leta 2017 nam ni znana —
+ * imamo le drugo (2024–2031). Dokler je ne dobimo, letnica stoji brez nje.
+ */
+export const terapevtkaPot: Mejnik[] = [
+  {
+    obdobje: "2003–2007",
+    naslov: "Srednja zdravstvena šola",
+    opis: "Štiriletni program za poklic srednje medicinske sestre.",
+  },
+  {
+    obdobje: "2010",
+    naslov: "Pripravništvo",
+    opis: "Zdravstveni dom Celje in Splošna bolnišnica Celje.",
+  },
+  {
+    obdobje: "2011",
+    naslov: "Strokovni izpit",
+    opis: "Opravljen strokovni izpit za poklic medicinske sestre.",
+  },
+  {
+    obdobje: "2012–2013",
+    naslov: "Prvo delo z bioresonanco",
+    opis: "Delo medicinske sestre v Bioresonančnem centru Divina v Celju, kjer se je prvič srečala z metodo.",
+  },
+  {
+    obdobje: "2014",
+    naslov: "Odprtje centra Bioresonanca Futura",
+    opis: "Začetek samostojnega dela v Žalcu.",
+  },
+  {
+    obdobje: "2014–2015",
+    naslov: "Trije temeljni seminarji",
+    opis: "Seminarji v obsegu 35, 75 in 80 ur — skupaj 190 ur — vsi zaključeni s preverjanjem znanja.",
+  },
+  {
+    obdobje: "Od 2014",
+    naslov: "Redno izpopolnjevanje",
+    opis: "Seminarji in delavnice na inštitutu ter vsakoletni certifikat za BICOM terapevta; zadnji velja za leto 2026, evidenčna številka 83.",
+    povezava: {
+      besedilo: "Inštitut za bioresonanco in regulativno medicino",
+      url: "https://www.institut-brm.si/",
+    },
+  },
+  {
+    obdobje: "2017",
+    naslov: "Prva zdravilska licenca",
+    opis: "Ministrstvo za zdravje je podelilo prvo licenco za opravljanje zdravilske dejavnosti.",
+    povezava: {
+      besedilo: "Kaj sta zdravilska licenca in dovoljenje — gov.si",
+      url: "https://www.gov.si/zbirke/storitve/opravljanje-zdravilske-dejavnosti-licenca-in-dovoljenje/",
+    },
+  },
+  {
+    obdobje: "2024–2031",
+    naslov: "Druga zdravilska licenca",
+    opis: `Licenca št. ${site.licenca.stevilka}, veljavna od ${site.licenca.veljaOd} do ${site.licenca.veljaDo}.`,
+  },
+  {
+    obdobje: "2026",
+    naslov: "Dovoljenje za opravljanje zdravilske dejavnosti",
+    opis: `Odločba št. ${site.dovoljenje.stevilka} z dne ${site.dovoljenje.datum}.`,
+  },
+];
 
 // ============================================================
 //  Navigacija

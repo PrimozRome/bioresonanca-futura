@@ -1,10 +1,19 @@
-import { Box, Button, Card, HStack, SimpleGrid, Stack, Text } from "@chakra-ui/react";
+import {
+  Box,
+  Button,
+  Card,
+  HStack,
+  Link as ChakraLink,
+  SimpleGrid,
+  Stack,
+  Text,
+} from "@chakra-ui/react";
 import type { Metadata } from "next";
 import NextLink from "next/link";
 import { Cta, Drobtine, NaslovStrani, Obvestilo, Todo } from "@/components/Deli";
 import { GlavaSekcije, Kljukice, Naslov, Ovoj, Sekcija, Telo } from "@/components/Osnove";
 import { SchemaDrobtine, SchemaOseba } from "@/components/Schema";
-import { site } from "@/lib/site";
+import { site, terapevtkaPot } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "O terapevtki — Dijana Tratnik",
@@ -22,6 +31,66 @@ function Oseba({ ime, vloga, zadnja }: { ime: string; vloga: string; zadnja?: bo
       <Text fontSize="0.9rem" color="tekstMehko">
         {vloga}
       </Text>
+    </Box>
+  );
+}
+
+/** Ena postaja na časovnici. Črta teče po levem robu, pika označuje letnico. */
+function Mejnik({
+  obdobje,
+  naslov,
+  opis,
+  povezava,
+  zadnji,
+}: {
+  obdobje: string;
+  naslov: string;
+  opis: string;
+  povezava?: { besedilo: string; url: string };
+  zadnji?: boolean;
+}) {
+  return (
+    <Box
+      position="relative"
+      borderLeftWidth="1px"
+      borderColor="obroba"
+      pl={{ base: "5", sm: "7" }}
+      pb={zadnji ? "0" : "7"}
+    >
+      <Box
+        aria-hidden="true"
+        position="absolute"
+        left="0"
+        top="0.3rem"
+        transform="translateX(-50%)"
+        w="9px"
+        h="9px"
+        borderRadius="full"
+        bg="primarna"
+      />
+      <Text textStyle="oznaka" color="hmelj.fg">
+        {obdobje}
+      </Text>
+      <Text fontWeight="700" fontSize="1.02rem" mt="1.5">
+        {naslov}
+      </Text>
+      <Text fontSize="0.95rem" color="tekstMehko" lineHeight="1.6" mt="1" maxW="62ch">
+        {opis}
+      </Text>
+      {povezava ? (
+        <ChakraLink
+          href={povezava.url}
+          target="_blank"
+          rel="noopener"
+          color="primarna"
+          fontSize="0.9rem"
+          fontWeight="600"
+          mt="1.5"
+          display="inline-block"
+        >
+          {povezava.besedilo} ↗
+        </ChakraLink>
+      ) : null}
     </Box>
   );
 }
@@ -65,8 +134,9 @@ export default function OTerapevtki() {
               </Naslov>
               <Telo>
                 Dijana Tratnik je po izobrazbi {site.terapevtkaIzobrazba}. Z
-                bioresonanco dela od leta {site.terapevtkaOdLeta}, usposabljala
-                pa se je na ustanovi {site.terapevtkaUsposabljanje}.
+                bioresonanco dela od leta {site.terapevtkaOdLeta}, od leta{" "}
+                {site.terapevtkaCenterOdLeta} pa vodi lasten center. Celotna
+                strokovna pot z letnicami je navedena nižje na strani.
               </Telo>
               <Telo>
                 Za opravljanje zdravilske dejavnosti ima veljavno licenco in
@@ -141,6 +211,30 @@ export default function OTerapevtki() {
               </Card.Root>
             </Stack>
           </SimpleGrid>
+        </Ovoj>
+      </Sekcija>
+
+      <Sekcija>
+        <Ovoj>
+          <Stack gap="8" maxW="760px">
+            <GlavaSekcije
+              oznaka="Od leta 2003 do danes"
+              naslov="Strokovna pot"
+              uvod="Izobrazba, delovne izkušnje in pridobljene licence po letnicah. Zdravstvena izobrazba je navedena zaradi preglednosti — obravnava v centru Futura je zdravilska in ne zdravstvena dejavnost."
+            />
+            <Stack gap="0">
+              {terapevtkaPot.map((m, i) => (
+                <Mejnik
+                  key={m.obdobje + m.naslov}
+                  obdobje={m.obdobje}
+                  naslov={m.naslov}
+                  opis={m.opis}
+                  povezava={m.povezava}
+                  zadnji={i === terapevtkaPot.length - 1}
+                />
+              ))}
+            </Stack>
+          </Stack>
         </Ovoj>
       </Sekcija>
 

@@ -299,6 +299,11 @@ export function SchemaOseba() {
             credentialCategory: "certificate",
             recognizedBy: { "@type": "Organization", name: site.certifikat.izdajatelj },
           },
+          {
+            "@type": "EducationalOccupationalCredential",
+            name: "Strokovni izpit za poklic medicinske sestre (2011)",
+            credentialCategory: "certification",
+          },
         ],
         knowsLanguage: ["sl"],
         knowsAbout: [
