@@ -789,6 +789,11 @@ export const faq: Vprasanje[] = [
       "Salon je na Šlandrovem trgu v središču Žalca. Iz Celja je približno 12 minut vožnje, iz Velenja približno 20, iz Šempetra pet in iz Laškega dobrih dvajset. Parkiranje je urejeno v neposredni bližini.",
   },
   {
+    vprasanje: "Ali izvajate obravnave na živalih?",
+    odgovor:
+      "Ne. Obravnave izvajamo samo pri ljudeh. Za vprašanja o zdravju živali je pristojen veterinar.",
+  },
+  {
     vprasanje: "Ali bioresonanca nadomesti obisk pri zdravniku?",
     odgovor:
       "Ne. Bioresonanca je dopolnilna metoda. Medicinskih diagnoz ne postavljamo in zdravil ne predpisujemo. Metoda ne nadomešča predpisanega zdravljenja; o morebitnih spremembah terapije odloča zdravnik, ki jo je predpisal.",

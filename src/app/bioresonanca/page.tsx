@@ -36,8 +36,10 @@ export default function Bioresonanca() {
               sedemdesetih letih prejšnjega stoletja v Nemčiji.
             </Telo>
 
+            {/* Natančno ujemanje s poizvedbo "kako deluje bioresonanca"
+                (20 iskanj/mes, težavnost 0 po Semrush, baza SI). */}
             <Naslov raven="h2" mt="6">
-              Kaj naprava dejansko počne
+              Kako bioresonanca deluje
             </Naslov>
             <Telo>
               S prevodnimi elektrodami se zajame signal z obravnavanega dela
