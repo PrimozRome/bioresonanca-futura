@@ -170,14 +170,6 @@ export default function OTerapevtki() {
                 />
                 <Oseba ime="Področje" vloga={site.dovoljenje.dejavnost} zadnja />
               </Box>
-
-              <Obvestilo naslov="Kaj to pomeni in česa ne">
-                Zdravilska dejavnost je v Sloveniji urejena z Zakonom o
-                zdravilstvu in je ločena od zdravstvene dejavnosti. Licenca
-                potrjuje, da terapevtka izpolnjuje predpisane pogoje za
-                bioresonančno metodo — ni pa dovoljenje za postavljanje
-                diagnoz ali za zdravljenje bolezni.
-              </Obvestilo>
             </Stack>
 
             <Stack gap="5">
@@ -224,6 +216,19 @@ export default function OTerapevtki() {
               </Card.Root>
             </Stack>
           </SimpleGrid>
+
+          {/* Opomba se nanaša na oba stolpca, zato stoji pod mrežo in se
+              razteza čez celotno širino ovoja. Odmik je večji od razmika
+              znotraj stolpcev, da se loči od seznama dovoljenj nad njo. */}
+          <Box mt={{ base: "10", lg: "14" }}>
+            <Obvestilo naslov="Kaj to pomeni in česa ne">
+              Zdravilska dejavnost je v Sloveniji urejena z Zakonom o
+              zdravilstvu in je ločena od zdravstvene dejavnosti. Licenca
+              potrjuje, da terapevtka izpolnjuje predpisane pogoje za
+              bioresonančno metodo — ni pa dovoljenje za postavljanje diagnoz
+              ali za zdravljenje bolezni.
+            </Obvestilo>
+          </Box>
         </Ovoj>
       </Sekcija>
 
