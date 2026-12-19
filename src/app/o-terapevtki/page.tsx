@@ -236,7 +236,7 @@ export default function OTerapevtki() {
             <GlavaSekcije
               oznaka="Od leta 2003 do danes"
               naslov="Moja strokovna pot"
-              uvod={`Z bioresonanco delam od leta ${site.terapevtkaOdLeta}, lasten center vodim od ${site.terapevtkaCenterOdLeta}. Pred tem sem se izobraževala in delala v zdravstvu. Spodaj so po letnicah zbrani izobrazba, delovne izkušnje ter pridobljene licence in certifikati.`}
+              uvod={`Z bioresonanco delam od leta ${site.terapevtkaOdLeta}, lasten center vodim od ${site.terapevtkaCenterOdLeta}. Pred tem sem se izobraževala in delala v zdravstvu — ob delu s pacienti sem se naučila poslušati in si vzeti čas za človeka, ki je zaskrbljen. To je ostalo temelj vsakega uvodnega pogovora. Spodaj so po letnicah zbrani izobrazba, delovne izkušnje in pridobljene licence.`}
             />
             <Stack gap="0">
               {terapevtkaPot.map((m, i) => (
