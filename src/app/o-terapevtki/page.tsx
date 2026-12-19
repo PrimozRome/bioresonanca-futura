@@ -232,13 +232,16 @@ export default function OTerapevtki() {
 
       <Sekcija mirna>
         <Ovoj>
-          <Stack gap="8" maxW="760px">
+          <Stack gap={{ base: "10", md: "12" }} maxW="760px">
             <GlavaSekcije
               oznaka="Od leta 2003 do danes"
               naslov="Moja strokovna pot"
               uvod={`Z bioresonanco delam od leta ${site.terapevtkaOdLeta}, lasten center vodim od ${site.terapevtkaCenterOdLeta}. Pred tem sem se izobraževala in delala v zdravstvu — ob delu s pacienti sem se naučila poslušati in si vzeti čas za človeka, ki je zaskrbljen. To je ostalo temelj vsakega uvodnega pogovora. Spodaj so po letnicah zbrani izobrazba, delovne izkušnje in pridobljene licence.`}
             />
-            <Stack gap="0">
+            {/* Pika je sredinjena na navpični črti, zato bi brez tega
+                odmika segala 4,5 px čez levi rob ovoja. Zamik za polovico
+                pike poravna njen levi rob z besedilom nad časovnico. */}
+            <Stack gap="0" pl="4.5px">
               {terapevtkaPot.map((m, i) => (
                 <Mejnik
                   key={m.obdobje + m.naslov}
