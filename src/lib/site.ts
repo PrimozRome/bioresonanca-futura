@@ -59,7 +59,8 @@ export const site = {
     stevilka: "1612-142/2026-2711-2",
     datum: "23. 9. 2026",
     izdajatelj: "Ministrstvo za zdravje Republike Slovenije",
-    dejavnost: "zdravilska metoda — bioresonančna metoda",
+    /** Izpiše se kot samostojna vrstica, zato z veliko začetnico */
+    dejavnost: "Zdravilska metoda — bioresonančna metoda",
     /** Uradna razlaga licence in dovoljenja na portalu gov.si */
     url: "https://www.gov.si/zbirke/storitve/opravljanje-zdravilske-dejavnosti-licenca-in-dovoljenje/",
   },
