@@ -731,6 +731,17 @@ export const poTerapiji = [
 
 export type Vprasanje = { vprasanje: string; odgovor: string };
 
+/**
+ * Stanja, pri katerih obravnave ne izvajamo. Izpisano kot seznam na
+ * /kako-poteka; drugod (domača stran, naročanje, FAQ) je isto povedano v
+ * besedilu — ob spremembi preveri tudi tam.
+ */
+export const kontraindikacije = [
+  "Nosečnost.",
+  "Srčni spodbujevalnik ali drug vsajen elektronski pripomoček.",
+  "Epilepsija brez predhodnega posveta z zdravnikom.",
+] as const;
+
 export const faq: Vprasanje[] = [
   {
     vprasanje: "Ali je bioresonanca boleča?",

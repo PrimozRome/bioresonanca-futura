@@ -1,7 +1,15 @@
-import { Button, Link as ChakraLink, SimpleGrid, Stack, Text } from "@chakra-ui/react";
+import {
+  Box,
+  Button,
+  Link as ChakraLink,
+  HStack,
+  SimpleGrid,
+  Stack,
+  Text,
+} from "@chakra-ui/react";
 import type { Metadata } from "next";
 import NextLink from "next/link";
-import { Cta, Drobtine, Faq, NaslovStrani, Obvestilo } from "@/components/Deli";
+import { Cta, Drobtine, Faq, NaslovStrani } from "@/components/Deli";
 import {
   GlavaSekcije,
   Kljukice,
@@ -9,10 +17,11 @@ import {
   Naslov,
   Ovoj,
   Sekcija,
+  Telo,
 } from "@/components/Osnove";
 import { SchemaDrobtine, SchemaFaq } from "@/components/Schema";
 import { site } from "@/lib/site";
-import { faq, koraki, poTerapiji, pripravaNaObisk } from "@/lib/vsebina";
+import { faq, kontraindikacije, koraki, poTerapiji, pripravaNaObisk } from "@/lib/vsebina";
 
 export const metadata: Metadata = {
   // Ciljna ključna beseda: "kako poteka bioresonanca" (20 iskanj/mes,
@@ -83,13 +92,34 @@ export default function KakoPoteka() {
           potrebuje. */}
       <Sekcija ozja>
         <Ovoj>
-          <Stack gap="4" maxW="760px">
-            <Obvestilo naslov="Kontraindikacije">
-              Obravnave ne izvajamo med nosečnostjo, pri osebah s srčnim
-              spodbujevalnikom ali drugim vsajenim elektronskim pripomočkom ter
-              pri epilepsiji brez predhodnega posveta z zdravnikom. Na navedeno
-              nas opozorite že ob naročanju.
-            </Obvestilo>
+          <Stack gap="5" maxW="760px">
+            {/* Prej opomba v okvirju. Zdaj samostojen razdelek z naslovom:
+                vsebina je navodilo pred naročilom, ne stranska pripomba.
+                Črtica namesto kljukice — gre za izključitve, ne za
+                naštevanje prednosti. */}
+            <GlavaSekcije
+              oznaka="Pred naročilom"
+              naslov="Kdaj vas ne moremo obravnavati"
+            />
+            <Stack as="ul" gap="2.5" listStyleType="none">
+              {kontraindikacije.map((k) => (
+                <HStack as="li" key={k} align="flex-start" gap="3">
+                  <Box
+                    aria-hidden="true"
+                    flexShrink="0"
+                    mt="2.5"
+                    w="8px"
+                    h="2px"
+                    borderRadius="polno"
+                    bg="obrobaKrepka"
+                  />
+                  <Text fontSize="0.97rem" color="tekstMehko">
+                    {k}
+                  </Text>
+                </HStack>
+              ))}
+            </Stack>
+            <Telo>Na navedeno nas opozorite že ob naročanju.</Telo>
             <Text fontSize="0.95rem" color="tekstMehko" lineHeight="1.6">
               Obseg metode in njene omejitve so opisani na strani{" "}
               <ChakraLink asChild color="primarna">
