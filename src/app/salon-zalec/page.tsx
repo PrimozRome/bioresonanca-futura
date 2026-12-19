@@ -119,32 +119,6 @@ export default function SalonZalec() {
                   "Ob prvem obisku je ob iskanju vhoda na voljo telefonska pomoč.",
                 ]}
               />
-
-              {/* ZAČASNA SLIKA — posnetek Google Street View, obrezan tako, da
-                  na njem ni Googlovih gradnikov; vtisnjen napis "© Google" v
-                  sami sliki je obvezen in mora ostati. Zamenjati z lastnim
-                  posnetkom vhoda, takrat odstrani tudi pripis pod sliko.
-
-                  ODPRTO tudi pri obeh slikah naprave nižje na strani:
-                  bicom-optima.webp ima vodni žig in je nizke ločljivosti
-                  (602 × 332), bicom-testiranje.webp pa je videti
-                  proizvajalčeva in prikazuje BICOM optima Mobil, ne naprave
-                  iz salona. Preveriti pravico do uporabe. */}
-              <Stack gap="2" mt="2">
-                <Okvir>
-                  <Image
-                    src="/salon/vhod.webp"
-                    alt="Šlandrov trg v starem jedru Žalca, kjer je salon Bioresonanca Futura"
-                    width={1600}
-                    height={899}
-                    sizes="(max-width: 48em) 100vw, 520px"
-                    style={{ width: "100%", height: "auto", display: "block" }}
-                  />
-                </Okvir>
-                <Text fontSize="0.86rem" color="tekstTiho" lineHeight="1.55">
-                  Šlandrov trg v središču Žalca. Posnetek: Google Street View.
-                </Text>
-              </Stack>
             </Stack>
 
             <Card.Root as="aside" layerStyle="panel" p={{ base: "6", md: "8" }} gap="4">
@@ -192,6 +166,55 @@ export default function SalonZalec() {
               </Button>
             </Card.Root>
           </SimpleGrid>
+
+          {/* ZAČASNI SLIKI — posnetka Google Street View, obrezana tako, da na
+              njiju ni Googlovih gradnikov; vtisnjen napis "© Google" v sami
+              sliki je obvezen in mora ostati. Zamenjati z lastnima posnetkoma,
+              takrat odstrani tudi pripis o viru pod njima.
+
+              ODPRTO tudi pri obeh slikah naprave nižje na strani:
+              bicom-optima.webp ima vodni žig in je nizke ločljivosti
+              (602 × 332), bicom-testiranje.webp pa je videti proizvajalčeva in
+              prikazuje BICOM optima Mobil, ne naprave iz salona. Preveriti
+              pravico do uporabe. */}
+          <Stack gap="3" mt={{ base: "10", lg: "14" }}>
+            <SimpleGrid columns={{ base: 1, sm: 2 }} gap={{ base: "4", lg: "5" }}>
+              <Stack gap="2">
+                <Okvir>
+                  <Image
+                    src="/salon/vhod.webp"
+                    alt="Šlandrov trg v starem jedru Žalca, kjer je salon Bioresonanca Futura"
+                    width={1600}
+                    height={899}
+                    sizes="(max-width: 48em) 100vw, 540px"
+                    style={{ width: "100%", height: "auto", display: "block" }}
+                  />
+                </Okvir>
+                <Text fontSize="0.86rem" color="tekstTiho" lineHeight="1.55">
+                  Šlandrov trg v starem jedru Žalca.
+                </Text>
+              </Stack>
+
+              <Stack gap="2">
+                <Okvir>
+                  <Image
+                    src="/salon/parkiranje.webp"
+                    alt="Parkirna mesta ob Šlandrovem trgu v Žalcu, nekaj korakov od salona"
+                    width={1600}
+                    height={900}
+                    sizes="(max-width: 48em) 100vw, 540px"
+                    style={{ width: "100%", height: "auto", display: "block" }}
+                  />
+                </Okvir>
+                <Text fontSize="0.86rem" color="tekstTiho" lineHeight="1.55">
+                  Parkiranje ob Šlandrovem trgu, nekaj korakov od salona.
+                </Text>
+              </Stack>
+            </SimpleGrid>
+            <Text fontSize="0.82rem" color="tekstTiho">
+              Posnetka: Google Street View.
+            </Text>
+          </Stack>
         </Ovoj>
       </Sekcija>
 
