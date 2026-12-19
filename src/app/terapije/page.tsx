@@ -124,67 +124,71 @@ export default function Terapije() {
         </Ovoj>
       </Sekcija>
 
+      {/* Dva ločena razdelka z lastnima ozadjema. Prej sta bila v isti
+          sekciji, ker je med njima pri dveh sekcijskih odmikih nastala
+          vrzel; ta pa je bila moteča samo zato, ker sta bila na istem
+          ozadju. Ob prehodu barve se isti odmik bere kot meja razdelkov,
+          ne kot luknja. Stran tako nadaljuje izmenjavo: kartice (svetlo),
+          Obravnavamo tudi (mirno), Česa ne prevzamemo (svetlo),
+          Kako izbrati (mirno), poziv k dejanju (svetlo). */}
       <Sekcija ozja>
         <Ovoj>
-          {/* Opomba in gumbi spadajo k temu razdelku, zato sta v isti
-              sekciji — ne v svoji, kjer je med njima nastala vrzel
-              dveh sekcijskih odmikov. */}
-          <Stack gap={{ base: "12", lg: "20" }}>
-            <SimpleGrid
-              columns={{ base: 1, md: 2 }}
-              gap={{ base: "8", lg: "16" }}
-              alignItems="start"
-            >
-              <Stack gap="4">
-                <GlavaSekcije oznaka="Omejitve" naslov={neprevzemamo.naslov} />
-                <Telo>{neprevzemamo.pojasnilo}</Telo>
-              </Stack>
-              <Stack
-                as="ul"
-                gap="2.5"
-                listStyleType="none"
-                mt={ZAMIK_POD_NADNASLOV}
-              >
-                {neprevzemamo.postavke.map((p) => (
-                  <HStack as="li" key={p} align="flex-start" gap="3">
-                    <Box
-                      aria-hidden="true"
-                      flexShrink="0"
-                      mt="2.5"
-                      w="8px"
-                      h="2px"
-                      borderRadius="polno"
-                      bg="obrobaKrepka"
-                    />
-                    <Text fontSize="0.97rem" color="tekstMehko">
-                      {p}
-                    </Text>
-                  </HStack>
-                ))}
-              </Stack>
-            </SimpleGrid>
-
-            {/* Samostojen razdelek z naslovom, ne opomba v okvirju —
-                vsebina je navodilo, ne stranska pripomba. */}
+          <SimpleGrid
+            columns={{ base: 1, md: 2 }}
+            gap={{ base: "8", lg: "16" }}
+            alignItems="start"
+          >
             <Stack gap="4">
-              <Naslov raven="h2">Kako izbrati, kje začeti</Naslov>
-              <Telo>
-                Pri več hkratnih težavah izbira področja vnaprej ni potrebna.
-                Prvi obisk se začne s pogovorom in testiranjem; načrt obravnav
-                nastane šele na podlagi ugotovitev.
-              </Telo>
-              <Telo>
-                S seboj prinesite zdravniške izvide, ki jih imate, tudi starejše
-                — pogosto so izhodišče za odločitev, kje začeti.
-              </Telo>
-              <HStack gap="3" flexWrap="wrap" mt="2">
-                {/* Povezava na potek obiska je zdaj na vrhu strani, zato tu
-                    ostane samo cenik — primarni cilj te sekcije. */}
-                <Button asChild colorPalette="hmelj" borderRadius="polno" px="6">
-                  <NextLink href="/cenik">Poglejte cenik</NextLink>
-                </Button>
-              </HStack>
+              <GlavaSekcije oznaka="Omejitve" naslov={neprevzemamo.naslov} />
+              <Telo>{neprevzemamo.pojasnilo}</Telo>
             </Stack>
+            <Stack
+              as="ul"
+              gap="2.5"
+              listStyleType="none"
+              mt={ZAMIK_POD_NADNASLOV}
+            >
+              {neprevzemamo.postavke.map((p) => (
+                <HStack as="li" key={p} align="flex-start" gap="3">
+                  <Box
+                    aria-hidden="true"
+                    flexShrink="0"
+                    mt="2.5"
+                    w="8px"
+                    h="2px"
+                    borderRadius="polno"
+                    bg="obrobaKrepka"
+                  />
+                  <Text fontSize="0.97rem" color="tekstMehko">
+                    {p}
+                  </Text>
+                </HStack>
+              ))}
+            </Stack>
+          </SimpleGrid>
+        </Ovoj>
+      </Sekcija>
+
+      <Sekcija ozja mirna>
+        <Ovoj>
+          <Stack gap="4" maxW="760px">
+            <GlavaSekcije oznaka="Pred prvim obiskom" naslov="Kako izbrati, kje začeti" />
+            <Telo>
+              Pri več hkratnih težavah izbira področja vnaprej ni potrebna.
+              Prvi obisk se začne s pogovorom in testiranjem; načrt obravnav
+              nastane šele na podlagi ugotovitev.
+            </Telo>
+            <Telo>
+              S seboj prinesite zdravniške izvide, ki jih imate, tudi starejše
+              — pogosto so izhodišče za odločitev, kje začeti.
+            </Telo>
+            <HStack gap="3" flexWrap="wrap" mt="2">
+              {/* Povezava na potek obiska je na vrhu strani, zato tu ostane
+                  samo cenik — primarni cilj tega razdelka. */}
+              <Button asChild colorPalette="hmelj" borderRadius="polno" px="6">
+                <NextLink href="/cenik">Poglejte cenik</NextLink>
+              </Button>
+            </HStack>
           </Stack>
         </Ovoj>
       </Sekcija>
