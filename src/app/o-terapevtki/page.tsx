@@ -140,7 +140,7 @@ export default function OTerapevtki() {
               <Telo>
                 Za opravljanje zdravilske dejavnosti ima veljavno licenco in
                 dovoljenje {site.dovoljenje.izdajatelj}. Številki sta navedeni
-                desno; izvirnik je na vpogled v salonu.
+                spodaj; izvirnika sta na vpogled v salonu.
               </Telo>
               <Telo>
                 Za delo z napravo {site.aparat} ima {site.certifikat.naziv} za
@@ -149,6 +149,27 @@ export default function OTerapevtki() {
                 {site.certifikat.izdajatelj}, ekskluzivni pooblaščenec
                 proizvajalca naprave.
               </Telo>
+
+              {/* Prej kartica v desnem stolpcu; naročnica je želela seznam
+                  takoj pod besedilom o izobrazbi, kamor vsebinsko sodi. */}
+              <Naslov raven="h3" fontSize="1.1rem" mt="2">
+                Dovoljenja in certifikati
+              </Naslov>
+              <Box>
+                <Oseba
+                  ime={`Dovoljenje št. ${site.dovoljenje.stevilka}`}
+                  vloga={`${site.dovoljenje.izdajatelj}, ${site.dovoljenje.datum}`}
+                />
+                <Oseba
+                  ime={`Licenca št. ${site.licenca.stevilka}`}
+                  vloga={`Veljavna od ${site.licenca.veljaOd} do ${site.licenca.veljaDo}`}
+                />
+                <Oseba
+                  ime={`${site.certifikat.naziv} ${site.certifikat.leto}`}
+                  vloga={`${site.certifikat.izdajatelj} · evidenčna št. ${site.certifikat.evidencna}`}
+                />
+                <Oseba ime="Področje" vloga={site.dovoljenje.dejavnost} zadnja />
+              </Box>
 
               <Obvestilo naslov="Kaj to pomeni in česa ne">
                 Zdravilska dejavnost je v Sloveniji urejena z Zakonom o
@@ -201,37 +222,12 @@ export default function OTerapevtki() {
                   <Oseba ime={site.asistentka} vloga="Asistentka" zadnja />
                 </Box>
               </Card.Root>
-
-              <Card.Root layerStyle="panel" p={{ base: "6", md: "8" }} gap="4">
-                <Naslov raven="h2" fontSize="1.25rem">
-                  Dovoljenja in certifikat
-                </Naslov>
-                <Box>
-                  <Oseba
-                    ime={`Dovoljenje št. ${site.dovoljenje.stevilka}`}
-                    vloga={`${site.dovoljenje.izdajatelj}, ${site.dovoljenje.datum}`}
-                  />
-                  <Oseba
-                    ime={`Licenca št. ${site.licenca.stevilka}`}
-                    vloga={`Veljavna od ${site.licenca.veljaOd} do ${site.licenca.veljaDo}`}
-                  />
-                  <Oseba
-                    ime={`${site.certifikat.naziv} ${site.certifikat.leto}`}
-                    vloga={`${site.certifikat.izdajatelj} · evidenčna št. ${site.certifikat.evidencna}`}
-                  />
-                  <Oseba
-                    ime="Področje"
-                    vloga={site.dovoljenje.dejavnost}
-                    zadnja
-                  />
-                </Box>
-              </Card.Root>
             </Stack>
           </SimpleGrid>
         </Ovoj>
       </Sekcija>
 
-      <Sekcija>
+      <Sekcija mirna>
         <Ovoj>
           <Stack gap="8" maxW="760px">
             <GlavaSekcije
@@ -255,7 +251,7 @@ export default function OTerapevtki() {
         </Ovoj>
       </Sekcija>
 
-      <Sekcija mirna>
+      <Sekcija>
         <Ovoj>
           <Stack gap="4" maxW="760px">
             <GlavaSekcije naslov="Način dela" />
