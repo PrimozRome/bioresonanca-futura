@@ -10,7 +10,7 @@ import {
 } from "@chakra-ui/react";
 import type { Metadata } from "next";
 import NextLink from "next/link";
-import { Cta, Drobtine, NaslovStrani, Obvestilo, Todo } from "@/components/Deli";
+import { Cta, Drobtine, NaslovStrani, Obvestilo } from "@/components/Deli";
 import { GlavaSekcije, Kljukice, Naslov, Ovoj, Sekcija, Telo } from "@/components/Osnove";
 import { SchemaDrobtine, SchemaOseba } from "@/components/Schema";
 import { site, terapevtkaPot } from "@/lib/site";
@@ -114,8 +114,8 @@ export default function OTerapevtki() {
                 Obravnave v centru Futura izvaja{" "}
                 <Text as="strong" color="tekst">
                   {site.terapevtka}
-                </Text>
-                 z napravo {site.aparat}. Za naročanje in sprejem skrbi{" "}
+                </Text>{" "}
+                z napravo {site.aparat}. Za naročanje in sprejem skrbi{" "}
                 <Text as="strong" color="tekst">
                   {site.asistentka}
                 </Text>
@@ -133,8 +133,9 @@ export default function OTerapevtki() {
               <Telo>
                 Dijana Tratnik je po izobrazbi {site.terapevtkaIzobrazba}. Z
                 bioresonanco dela od leta {site.terapevtkaOdLeta}, od leta{" "}
-                {site.terapevtkaCenterOdLeta} pa vodi lasten center. Celotna
-                strokovna pot z letnicami je navedena nižje na strani.
+                {site.terapevtkaCenterOdLeta} pa vodi lasten center. Doslej je
+                opravila več kot {site.terapevtkaSteviloObravnav} obravnav.
+                Celotna strokovna pot z letnicami je navedena nižje na strani.
               </Telo>
               <Telo>
                 Za opravljanje zdravilske dejavnosti ima veljavno licenco in
@@ -156,20 +157,38 @@ export default function OTerapevtki() {
                 bioresonančno metodo — ni pa dovoljenje za postavljanje
                 diagnoz ali za zdravljenje bolezni.
               </Obvestilo>
-
-              <Todo>
-                Še manjka: <b>1.</b> portretna fotografija ·{" "}
-                <b>2.</b> približno število opravljenih obravnav.
-                <br />
-                <br />
-                Skeniranih dokumentov <b>ne objavljamo</b>: odločba Ministrstva
-                za zdravje vsebuje datum rojstva in domači naslov terapevtke,
-                certifikat pa podpisa dveh tretjih oseb. Na strani so samo
-                podatki in številke, izvirniki pa na vpogled v salonu.
-              </Todo>
             </Stack>
 
             <Stack gap="5">
+              {/* Začasni nadomestek do prejema portreta. Ko fotografija pride:
+                  shrani jo kot public/terapevtka.webp (priporočeno 800 × 1000,
+                  razmerje 4 : 5, naravna svetloba) in ta blok zamenjaj z
+                  <Image src="/terapevtka.webp" alt="Dijana Tratnik" ... />.
+                  Črtkana obroba je namenoma — da se nadomestek loči od
+                  dokončane vsebine. */}
+              <Box
+                aspectRatio="4 / 5"
+                borderWidth="1px"
+                borderStyle="dashed"
+                borderColor="obrobaKrepka"
+                borderRadius="m"
+                bg="ploskevMirna"
+                display="flex"
+                alignItems="center"
+                justifyContent="center"
+                textAlign="center"
+                px="6"
+              >
+                <Stack gap="1">
+                  <Text fontWeight="700" fontSize="0.95rem" color="tekstMehko">
+                    Fotografija terapevtke
+                  </Text>
+                  <Text fontSize="0.85rem" color="tekstTiho">
+                    Nadomestek do prejema portreta
+                  </Text>
+                </Stack>
+              </Box>
+
               <Card.Root layerStyle="panel" p={{ base: "6", md: "8" }} gap="4">
                 <Naslov raven="h2" fontSize="1.25rem">
                   Ekipa

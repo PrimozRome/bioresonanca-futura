@@ -36,6 +36,8 @@ export const site = {
   /** Leto, ko je odprla lasten center */
   terapevtkaCenterOdLeta: 2014,
   terapevtkaUsposabljanjeUrl: "https://www.institut-brm.si/",
+  /** Približno število opravljenih obravnav (potrdila naročnica) */
+  terapevtkaSteviloObravnav: "5.000",
   terapevtkaUsposabljanje: "Inštitut za bioresonanco in regulativno medicino",
   /**
    * Certifikat za BICOM terapevta (prejet 8. 12. 2026). Izdaja se za
