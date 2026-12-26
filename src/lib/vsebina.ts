@@ -889,6 +889,24 @@ export const mnenja: Mnenje[] = [
   },
   {
     besedilo:
+      "Z bioresonančno terapijo sem se prvič srečala pred nekaj leti, ko smo iskali pomoč za hčerko zaradi težav z alergijo. Tudi sama se danes na gospo Dijano obrnem predvsem v stresnih in zahtevnejših življenjskih situacijah. S svojo toplino, razumevanjem in profesionalnim pristopom mi pomaga, da se lažje soočam z izzivi, se umirim in ponovno najdem notranje ravnovesje. Iskreno cenim njen osebni pristop, prijaznost in občutek, da si v varnih rokah ter da si resnično slišan in razumljen.",
+    avtor: "Barbara Mesarec Jakopič",
+    leto: "2026",
+  },
+  {
+    besedilo:
+      "Z veseljem priporočam! Zelo prijetna, srčna in strokovna oseba, ki se resnično posveti vsakemu posamezniku. Pri njej se vedno počutim dobrodošlo, sproščeno in predvsem slišano. Všeč mi je njen celosten pristop, potrpežljivost in iskrena želja pomagati. Vsak obisk je prijetna izkušnja, saj svoje delo opravlja z veliko predanosti in pozitivne energije.",
+    avtor: "Eva Brzović Šturm",
+    leto: "2026",
+  },
+  {
+    besedilo:
+      "Z bioresonanco Futura sem izjemno zadovoljna. Terapevtka je odlična, strokovna, prijazna in predana svojemu delu. Vedno se počutim prijetno in v dobrih rokah. Toplo priporočam!",
+    avtor: "Simona Jan",
+    leto: "2026",
+  },
+  {
+    besedilo:
       "Obiskovanje bioresonance mi zelo pomaga pri zdravju in počutju. Že po nekaj obiskih sem opazila občutno izboljšanje. Pristop je zelo profesionalen in prijazen. Zato jih toplo priporočam vsakomur.",
     avtor: "Tatjana Hribernik",
     leto: "2026",

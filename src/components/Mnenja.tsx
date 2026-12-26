@@ -33,7 +33,7 @@ export default function Mnenja({ mirna = true }: { mirna?: boolean }) {
           <GlavaSekcije
             oznaka="Mnenja"
             naslov="Kaj pravijo obiskovalci"
-            uvod="Mnenja so prepisana z javnega profila na Googlu, kjer so dostopna v izvirniku."
+            uvod="Najpogosteje omenjajo čas, ki si ga terapevtka vzame za pogovor, celosten pristop in občutek, da so slišani."
           />
 
           <SimpleGrid columns={{ base: 1, md: 3 }} gap="5" alignItems="stretch">
@@ -70,14 +70,18 @@ export default function Mnenja({ mirna = true }: { mirna?: boolean }) {
 
           {profil ? (
             <Text fontSize="0.9rem" color="tekstMehko">
-              Vsa mnenja so vidna na{" "}
+              {/* Izvor in podatek, da gre za izbor, ostaneta zapisana:
+                  ZVPot-1 od ponudnika, ki objavlja mnenja potrošnikov,
+                  zahteva podatek o tem, od kod so in ali so preverjena.
+                  Povedano je enkrat in mimogrede, ne kot opravičilo. */}
+              Izbor z našega profila na Googlu, kjer so objavljena{" "}
               <ChakraLink
                 href={profil}
                 color="primarna"
                 rel="noopener"
                 target="_blank"
               >
-                našem profilu na Googlu
+                vsa mnenja
               </ChakraLink>
               .
             </Text>
