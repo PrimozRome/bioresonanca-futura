@@ -101,8 +101,18 @@ export const site = {
     facebook: "",
     instagram: "",
     // Trajna oblika s cid — kratke povezave maps.app.goo.gl so le preusmeritve.
+    // Uporablja se v schemi (sameAs) kot naslov profila.
     googleBusiness: "https://maps.google.com/?cid=14465279952487331769",
+    /**
+     * Neposredno na seznam mnenj, ne na profil. Googlova kanonična oblika
+     * za vsa mnenja nekega kraja; placeid je stalen in se ne spreminja
+     * ob preimenovanju podjetja (preverjeno 26. 12. 2026).
+     */
+    googleMnenja:
+      "https://search.google.com/local/reviews?placeid=ChIJ0QSQSCRvZUcRuTeW-Hn_vsg",
   },
+  /** Google Place ID — stalna oznaka kraja, uporabna tudi za druga orodja */
+  placeId: "ChIJ0QSQSCRvZUcRuTeW-Hn_vsg",
 
   // --- Območje delovanja (za lokalni SEO in schema areaServed) ---
   obmocje: [

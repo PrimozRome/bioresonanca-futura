@@ -23,7 +23,8 @@ function Narekovaj() {
 }
 
 export default function Mnenja({ mirna = true }: { mirna?: boolean }) {
-  const profil = site.socialna.googleBusiness;
+  // Povezava vodi naravnost na seznam mnenj, ne na profil kraja.
+  const profil = site.socialna.googleMnenja || site.socialna.googleBusiness;
 
   return (
     <Sekcija mirna={mirna}>
