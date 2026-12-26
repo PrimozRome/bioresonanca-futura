@@ -859,20 +859,39 @@ export type Mnenje = {
 export const mnenja: Mnenje[] = [
   {
     besedilo:
-      "Z bioresonanco sem se srečal prvič. Iskreno sem bil najprej precej skeptičen ampak na koncu neverjetno presenečen. Čez vse faze zdravljenja me je vodilo strokovno podkovano osebje, ki se res zavzame. Na koncu lahko rečem, da je bila izbira bioresonance Futura ena mojih najboljših odločitev.",
-    avtor: "Dancdanc1",
-    leto: "2024",
+      "Zelo strokovna in celostna obravnava v prijetnem, umirjenem ambientu. Profesionalen pristop ter sposobnost vzpostavljanja pristnega, zaupanja vrednega odnosa. Prijaznost, empatija in razumevanje ustvarjajo občutek varnosti, sprejetosti in domačnosti, zaradi česar terapija poteka v toplem in spodbudnem okolju. Na terapije hodim že leto in pol. Vključitev v tovrstno obravnavo je pomembno prispevala h kakovosti mojega življenja. Iskreno priporočam vsem, ki si želijo strokovne pomoči, podprte s človečnostjo in razumevanjem.",
+    avtor: "Samantha P.",
+    leto: "2026",
   },
   {
     besedilo:
-      "Sprva skeptičen, a bioresonanca mi je zelo pomagala pri podkrepitvi imunskega sistema in izločanjem kandide. Zelo zadovoljen s terapevtko ki je z profesionalnim a sproščenim odnosom zelo lepo pripomogla k rezultatom. Od takrat se vračam redno.",
-    avtor: "Primož Rome",
-    leto: "2025",
+      "Bioresonanco obiskujem že vrsto let zaradi različnih zdravstvenih težav, krepitve dobrega počutja in podpore pri okrevanju. Moje izkušnje so izjemno pozitivne, saj sem po številnih obravnavah opazila občutne izboljšave in dobre rezultate, zaradi katerih se vedno znova z zaupanjem vračam. K mojemu dolgoletnemu zadovoljstvu zagotovo veliko prispeva tudi terapevtka Dijana, ki s svojo strokovnostjo, srčnostjo in iskreno predanostjo svojemu delu ustvarja prijetno in zaupanja vredno okolje. Vedno si vzame čas, prisluhne in se posveti človeku kot celoti.",
+    avtor: "Polona Pulko",
+    leto: "2026",
   },
   {
-    besedilo: "Same pohvale.",
-    avtor: "Marija Božnik",
-    leto: "2023",
+    besedilo:
+      "Z bioresonanco sem imela res lepo in pozitivno izkušnjo. Sprva sem bila malo skeptična, vendar sem se po terapiji počutila veliko bolj sproščeno, umirjeno in lahkotno. Zelo mi je bil všeč tudi prijazen in oseben pristop. Vesela sem, da sem se odločila poskusiti in bi izkušnjo z veseljem priporočila tudi drugim.",
+    avtor: "Sanja Šobar",
+    leto: "2026",
+  },
+  {
+    besedilo:
+      "Moja izkušnja je odlična, tako zame kot za moža. Terapevtka Dijana je strokovna, prijazna, predana svojemu delu. Po terapiji se počutim prijetno. Zato jo priporočam tudi drugim.",
+    avtor: "Darinka Grešak",
+    leto: "2026",
+  },
+  {
+    besedilo:
+      "Z veseljem jo priporočam vsem, ki iščete nekoga, ki resnično ve, kaj dela. Je srčna, sočutna in razumna oseba, ki zna prisluhniti in človeka obravnavati s spoštovanjem in razumevanjem. Pri njej začutiš, da ji je iskreno mar in da svojega dela ne opravlja samo strokovno, ampak tudi s srcem. Takšnih ljudi danes ni samoumevno srečati. Toplo priporočam!",
+    avtor: "Mojca",
+    leto: "2026",
+  },
+  {
+    besedilo:
+      "Obiskovanje bioresonance mi zelo pomaga pri zdravju in počutju. Že po nekaj obiskih sem opazila občutno izboljšanje. Pristop je zelo profesionalen in prijazen. Zato jih toplo priporočam vsakomur.",
+    avtor: "Tatjana Hribernik",
+    leto: "2026",
   },
 ];
 
